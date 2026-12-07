@@ -21,11 +21,6 @@ hash = "21347d7f9c96cebacb7238dbef2670e2906a11572606016c8184e9485947dacc"
 metafile = true
 
 [[files]]
-file = "mods/asphodel-api.pw.toml"
-hash = "c8130f5ec873d0ebe3a401f875e8c3d267459747b1b226ab0777a9ee584c2941"
-metafile = true
-
-[[files]]
 file = "mods/balm.pw.toml"
 hash = "a680f13dea4ffe89f04607877ea30ed670097500ca16ecbfaa72af8b4f547ea7"
 metafile = true
@@ -116,11 +111,6 @@ hash = "73360e397134d238ee8fd21d33fd7f9275e9441f74f8f1b6ed92278877c0b9f1"
 metafile = true
 
 [[files]]
-file = "mods/field-guide.pw.toml"
-hash = "889ccb6eeb5726e77940271a9077f421a1e3bfff6c5f5fe9d14972505a97ac55"
-metafile = true
-
-[[files]]
 file = "mods/fragmentum.pw.toml"
 hash = "54eed6cea4cc28e8859b7b4ed926b88cbf1e156e54af6936379712e5ef3222f9"
 metafile = true
@@ -146,11 +136,6 @@ hash = "4601b9be31b6e131dca8a148c974d015444bcac7c82fcb66fbd8751a67933a5d"
 metafile = true
 
 [[files]]
-file = "mods/immersive-overlays.pw.toml"
-hash = "d6c090ce1b846baf5262827a3d3735b1341ba223a71303209cda66455275301e"
-metafile = true
-
-[[files]]
 file = "mods/inventory-profiles-next.pw.toml"
 hash = "ab503e89461dff879ee793253e173625b6ab868f570a371323ef725e567cf5ea"
 metafile = true
@@ -158,11 +143,6 @@ metafile = true
 [[files]]
 file = "mods/iris.pw.toml"
 hash = "db1c1e6382878b78e994dba1b9026935f8d1c5ca685c89d2437858e0a0dcab58"
-metafile = true
-
-[[files]]
-file = "mods/item-descriptions.pw.toml"
-hash = "dc180833cf8fadd0b755210f8c8d2a712a013241a8dfd20aa0f1164727305eb5"
 metafile = true
 
 [[files]]
