@@ -56,6 +56,11 @@ hash = "c7f15ebcab95f04c71940715f09ced4caad2775a91ef34389431f91bc1c7be71"
 metafile = true
 
 [[files]]
+file = "mods/collective.pw.toml"
+hash = "1860d795273f5878cfd2f80b3bd1214b82aa538fb1dea125992181be010cd5fd"
+metafile = true
+
+[[files]]
 file = "mods/controlling.pw.toml"
 hash = "457183ffa57dbc41080df031a87117e511b6d5fa5c488bf21bbd2c02cb0c919b"
 metafile = true
@@ -273,6 +278,11 @@ metafile = true
 [[files]]
 file = "mods/towns-and-towers.pw.toml"
 hash = "e3b27c73f9e913c5707f391e78beec82e0f5b2699f84182652f2392db6eb4672"
+metafile = true
+
+[[files]]
+file = "mods/tree-harvester.pw.toml"
+hash = "97a8c5685f86d95c5c67ff282757f00dfd5654ebf0d1d5fb44bbee791114abd7"
 metafile = true
 
 [[files]]

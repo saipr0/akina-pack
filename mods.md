@@ -35,6 +35,7 @@ Use this page as context when answering questions about the mods on this server.
 | [GraveStone Mod](https://modrinth.com/mod/gravestone-mod) | Your items wait in a grave when you die | Server and players |
 | [Carry On](https://modrinth.com/mod/carry-on) | Pick up chests and animals | Server and players |
 | [RightClickHarvest](https://modrinth.com/mod/rightclickharvest) | Right click crops to harvest and replant | Server only |
+| [Tree Harvester](https://modrinth.com/mod/tree-harvester) | Crouch and chop one log to fell the whole tree | Server only |
 | [AppleSkin](https://modrinth.com/mod/appleskin) | Shows food and hunger values | Server and players |
 | [Jade 🔍](https://modrinth.com/mod/jade) | Shows what you are looking at | Server and players |
 | [Just Enough Items (JEI)](https://modrinth.com/mod/jei) | Look up any recipe | Players only |
@@ -60,7 +61,7 @@ Use this page as context when answering questions about the mods on this server.
 | [Chunky](https://modrinth.com/mod/chunky) | Pregenerates the world | Server only |
 | [spark](https://modrinth.com/mod/spark) | Performance reports | Server only |
 
-Libraries, installed automatically for the mods above: Architectury API, Balm, Cloth Config API, CreativeCore, Cristel Lib, FAUNA Engine, Fragmentum, Geckolib, GlitchCore, JamLib, Kotlin for Forge, libIPN, Lithostitched, MezzConfig, Resourceful Config, Searchables, Sophisticated Core, TerraBlender, YetAnotherConfigLib (YACL), YUNG's API.
+Libraries, installed automatically for the mods above: Architectury API, Balm, Cloth Config API, Collective, CreativeCore, Cristel Lib, FAUNA Engine, Fragmentum, Geckolib, GlitchCore, JamLib, Kotlin for Forge, libIPN, Lithostitched, MezzConfig, Resourceful Config, Searchables, Sophisticated Core, TerraBlender, YetAnotherConfigLib (YACL), YUNG's API.
 
 ## Mod details
 
@@ -1328,6 +1329,135 @@ FAQ
 For any questions not listed above, please join the Discord by clicking on the banner below.
 
 Please report any bugs to the GitHub page.
+
+### Tree Harvester
+Quality of life. Server only. https://modrinth.com/mod/tree-harvester
+
+*🌲 Harvest full trees and huge mushrooms instantly with an axe. Includes fast leaf decay and sapling placement.*
+
+Tree Harvester allows harvesting trees, warped trees and huge mushrooms instantly by chopping down one base block. This can be any part of the tree. The sapling will automatically be replaced, by using what the tree drops. There are many checks in the mod, from preventing accidental harvesting of houses made from logs to what leaves should decay.
+
+By default the harvesting only works when holding the crouch button, but this can be toggled in the config. For more feature examples see below. There are lots of config options to tweak the mod exactly to your liking. Playing with huge modded trees? The amount of logs broken in one harvest can be limited in the config as well.
+
+Developed to work alongside my Ore Harvester mod.
+
+Features with the default configuration settings:
+◉&nbsp; &nbsp;All trees, vanilla and modded, can be harvested quickly by crouching and chopping down one block.
+◉&nbsp; &nbsp;The time it takes to chop down a tree is determined by the amount of logs in it.
+◉&nbsp; &nbsp;Leaves will decay very quickly after harvesting a tree.
+◉&nbsp; &nbsp;Saplings will be replaced after the last leaf has been decayed.
+◉&nbsp; &nbsp;Warped trees, in the nether, can be harvested quickly.
+◉&nbsp; &nbsp;Huge mushrooms can also be harvested quickly
+◉&nbsp; &nbsp;Certain axe types can be exempted from harvesting trees via the config, with an in-game axe picker.
+◉&nbsp; &nbsp;Paxels and other modded tools that aren't detected as an axe can be added in the config.
+◉&nbsp; &nbsp;Blocks that should never be felled as a tree can be set in the config.
+◉&nbsp; &nbsp;Many checks to determine what is a tree and what isn't. No accidental destroying of houses.
+◉&nbsp; &nbsp;Logs placed by players are never felled together with a tree.
+◉&nbsp; &nbsp;When two types of trees are next to each other, only the leaves of the tree broken will decay.
+◉&nbsp; &nbsp;Your axe won't break halfway through a tree. It stops at 1 durability, and needs a repair before it can harvest trees again.
+◉&nbsp; &nbsp;Leaves drop as if broken with your axe, so a silk touch axe gives leaf blocks.
+◉&nbsp; &nbsp;Every felled log triggers a block break event, so mods like Project MMO see each one.
+◉&nbsp; &nbsp;Compatible with other mods.
+
+&nbsp;&nbsp;&nbsp;All available config options:
+Show Spoiler
+mustHoldAxeForTreeHarvest&nbsp;&nbsp;default true
+If enabled, tree harvesting only works when a player is holding an axe in the main hand.
+
+axeWhitelist&nbsp;&nbsp;default "easy_emerald:*_paxel,piercingpaxels:*_paxel,randomisfits:*_multitool,tetra:modular_double"
+A comma separated list of item ids that can harvest trees too, for modded tools that are not detected as an axe, like paxels and multitools. Use * as a wildcard. An id without a namespace matches items of every mod. Applies after rejoining the world.
+
+axeBlacklist&nbsp;&nbsp;default ""
+A comma separated list of axe ids that can't harvest trees. Use * as a wildcard.
+
+treeHarvestWithoutCrouching&nbsp;&nbsp;default false
+If enabled, tree harvesting works when not holding the crouch button. If disabled it's reversed, and only works when crouching.
+
+treeHarvestIgnoresCrouching&nbsp;&nbsp;default false
+If enabled, tree harvesting always works and crouching has no effect, so a tree can't be broken one log at a time. Overrides 'treeHarvestWithoutCrouching'.
+
+automaticallyFindBottomBlock&nbsp;&nbsp;default true
+Whether the mod should attempt to find the actual bottom log of the tree and start there. This means you can break a tree in the middle and it will still completely be felled.
+
+enableFastLeafDecay&nbsp;&nbsp;default true
+If enabled, the leaves around a broken tree will quickly disappear.
+
+enableNetherTrees&nbsp;&nbsp;default true
+If enabled, the warped stem/crimson trees in the nether will also be chopped down quickly.
+
+enableHugeMushrooms&nbsp;&nbsp;default true
+If enabled, giant/huge mushrooms will also be chopped down quickly.
+
+ignorePlayerMadeTrees&nbsp;&nbsp;default true
+If enabled, trees with leaves placed by players, or trees connected to a player-made build, won't be destroyed.
+
+logBlockBlacklist&nbsp;&nbsp;default ""
+A comma separated list of block ids that are never harvested as a tree, also when they're detected as a log. Use * as a wildcard. An id without a namespace matches blocks of every mod. For example 'minecraft:jungle_log,*crimson_stem'. Applies after rejoining the world.
+
+replaceSaplingOnTreeHarvest&nbsp;&nbsp;default true
+If enabled, automatically replaces the sapling from the drops when a tree is harvested.
+
+replaceMushroomOnMushroomHarvest&nbsp;&nbsp;default true
+If enabled, automatically replaces the mushroom from the drops when a huge mushroom is harvested and 'enableHugeMushrooms' is enabled.
+
+loseDurabilityPerHarvestedLog&nbsp;&nbsp;default true
+If enabled, for every log harvested, the axe held loses durability.
+
+loseDurabilityModifier&nbsp;&nbsp;default 1.0, min 0.001, max 1.0
+Here you can set how much durability chopping down a tree should take from the axe. For example if set to 0.1, this means that every 10 logs take 1 durability.
+
+preventAxeBreakingOnTreeHarvest&nbsp;&nbsp;default true
+If enabled, harvesting a tree never breaks the axe. The whole tree is still felled, but the axe stops at 1 durability. An axe with 1 durability left can't harvest trees until it's repaired.
+
+increaseExhaustionPerHarvestedLog&nbsp;&nbsp;default true
+If enabled, players' exhaustion level increases 0.005 per harvested log (Minecraft's default per broken block) * increaseExhaustionModifier.
+
+increaseExhaustionModifier&nbsp;&nbsp;default 1.0, min 0.001, max 1.0
+This determines how much exhaustion should be added to the player per harvested log. By default 0.005 * 1.0.
+
+increaseHarvestingTimePerLog&nbsp;&nbsp;default true
+If enabled, harvesting time will increase per existing log in the tree. The amount is determined by 'increasedHarvestingTimePerLogModifier'.
+
+increasedHarvestingTimePerLogModifier&nbsp;&nbsp;default 0.2, min 0.01, max 10.0
+How much longer it takes to harvest a tree with 'increaseHarvestingTimePerLog' enabled. The actual speed is: newSpeed = originalSpeed / (1 + (logCount * increasedHarvestingTimePerLogModifier)).
+
+amountOfLeavesBrokenPerTick&nbsp;&nbsp;default 5, min 1, max 16
+How many leaves should be broken per tick after a tree has been harvested. Increasing this will speed up the fast leaf decay, but costs more processing power per tick.
+
+maxAmountOfLogsBrokenPerHarvest&nbsp;&nbsp;default -1, min -1, max 100000
+The maximum amount of logs broken in one harvest. The logs closest to the broken log go first, so a bigger tree is only partly felled. Useful against lag from huge modded trees or forests with connected logs. -1 means no limit.
+
+triggerBlockBreakEventPerHarvestedLog&nbsp;&nbsp;default true
+If enabled, every harvested log in a tree triggers a block break event, as if broken by hand. This lets other mods see each log, like skill mods that give experience for chopping or claim mods that protect an area. A log is skipped when another mod cancels its event.
+
+Harvesting a birch tree next to another oak. Only the birch leaves are decaying:
+Show Spoiler
+
+&nbsp;
+A big oak tree:
+Show Spoiler
+
+&nbsp;
+A 2x2 spruce tree. The time it takes to break the tree is longer, and all 4 saplings are replaced correctly:
+Show Spoiler
+
+&nbsp;
+Works with warped (nether) trees:
+Show Spoiler
+
+&nbsp;
+Also for huge mushrooms, here's a brown one:
+Show Spoiler
+
+&nbsp;
+And a red mushroom:
+Show Spoiler
+
+You may freely use this mod in any modpack, as long as the download remains hosted within the CurseForge or Modrinth ecosystem.
+
+Serilum.com contains an overview and more information on all mods available.
+
+For issues, ideas, suggestions or anything else there is the&nbsp;Github repo. Thanks!
 
 ### AppleSkin
 Quality of life. Server and players. https://modrinth.com/mod/appleskin
