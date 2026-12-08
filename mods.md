@@ -56,6 +56,7 @@ Use this page as context when answering questions about the mods on this server.
 | [Boat Item View](https://modrinth.com/mod/boat-item-view) | See the item in your hand while rowing a boat. | Players only |
 | [Easy Shulker Boxes](https://modrinth.com/mod/easy-shulker-boxes) | Use shulker boxes and ender chests right from your inventory, without placing them. | Server and players |
 | [Just Zoom](https://modrinth.com/mod/just-zoom) | Zoom in with a key, no spyglass needed. Scroll to zoom further. | Players only |
+| [Cut Through](https://modrinth.com/mod/cut-through) | Hit mobs through tall grass and flowers without breaking them first. | Players only |
 | **🎨 Looks and sound** | | |
 | [Distant Horizons](https://modrinth.com/mod/distanthorizons) | See terrain far past view distance 32 | Server and players |
 | [Iris Shaders](https://modrinth.com/mod/iris) | Shaders | Players only |
@@ -2715,6 +2716,53 @@ Looking to play Minecraft with friends but setting up a server is just too time-
 No worries! Simply rent a pre-configured server and start playing _in a snap_.
 
 Just click the image below and use code **keksuccino** to enjoy a **25% discount** on your first month! You can also click the code itself if your ad blocker hides the banner.
+
+### Cut Through
+Quality of life. Players only. https://modrinth.com/mod/cut-through
+
+*Cleanly swing through transparent blocks like tall grass to hit mobs without breaking said block.*
+
+&emsp;&emsp;&emsp;&emsp;&emsp;
+
+Cut Through lets you swing your weapon through tall grass and other blocks without a collision shape while fighting enemies. ⚔️ No more breaking grass just to land a hit on your target.
+It is built to be highly efficient, adding only a negligible amount of extra calculations compared to vanilla. ⚙️ It also plays nicely with other mods that rely on Minecraft’s hit targeting system.
+Clean combat, fewer interruptions, and smoother fights. ✨
+
+⏩ INSTALLATION REQUIRED ON CLIENT
+⏩ REQUIRES PUZZLES LIB TO BE INSTALLED (FABRIC &amp; NEOFORGE)
+⏩ REQUIRES FABRIC API TO BE INSTALLED (FABRIC)
+⏩ REQUIRES FORGE CONFIG API PORT TO BE INSTALLED (FABRIC)
+
+If available for a mod, configuration is possible directly from in-game using the mod menu (requires Mod Menu by Prospector to be installed on Fabric).
+For manual configuration using an external text editor all files are found at .minecraft/config, named as MOD_ID-client.toml, MOD_ID-common.toml, or MOD_ID-server.toml, depending on the type of config. Not all types might exist for a mod, if any at all.
+
+&emsp;&emsp;
+
+&nbsp;
+&nbsp;
+&nbsp;
+
+&emsp;&emsp;
+
+&nbsp;
+&nbsp;
+&nbsp;
+
+&emsp;&emsp;
+
+&nbsp;
+&nbsp;
+&nbsp;
+
+&emsp;&emsp;
+
+&nbsp;
+&nbsp;
+&nbsp;
+
+&emsp;&emsp;
+
+© 2026 @heyitsfuzs. All rights reserved. This page was last edited on 11 September 2026, at 06:44 (UTC).
 
 ### Distant Horizons
 Looks and sound. Server and players. https://modrinth.com/mod/distanthorizons
