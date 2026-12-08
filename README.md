@@ -53,6 +53,7 @@ Minecraft 1.21.1 with NeoForge 21.1.268. Server: mc.saipr.dev.
 | [Better ModList](https://modrinth.com/mod/better-modlist) | A nicer Mods screen: hide libraries, see each mod's settings. | Players only |
 | [Better Advancements](https://modrinth.com/mod/better-advancements) | A full-screen advancements page that's easier to move around. | Players only |
 | [Pick Up Notifier](https://modrinth.com/mod/pick-up-notifier) | A small list on screen of what you just picked up. | Players only |
+| [Armor Statues](https://modrinth.com/mod/armor-statues) | Pose and dress armor stands from a simple screen, with ready-made poses. | Server and players |
 | **🎨 Looks and sound** | | |
 | [Distant Horizons](https://modrinth.com/mod/distanthorizons) | See terrain far past view distance 32 | Server and players |
 | [Iris Shaders](https://modrinth.com/mod/iris) | Shaders | Players only |
