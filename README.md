@@ -50,6 +50,8 @@ Minecraft 1.21.1 with NeoForge 21.1.268. Server: mc.saipr.dev.
 | [Horseman](https://modrinth.com/mod/horseman) | Better horses: tie them to fences while riding, call yours with a copper horn, and they can swim. | Server and players |
 | [Freecam (Fair Play)](https://modrinth.com/mod/legacyfreecam) | Detach the camera and look around freely. No flying through blocks or using things from the camera. | Server and players |
 | [Better ModList](https://modrinth.com/mod/better-modlist) | A nicer Mods screen: hide libraries, see each mod's settings. | Players only |
+| [Better Advancements](https://modrinth.com/mod/better-advancements) | A full-screen advancements page that's easier to move around. | Players only |
+| [Pick Up Notifier](https://modrinth.com/mod/pick-up-notifier) | A small list on screen of what you just picked up. | Players only |
 | **🎨 Looks and sound** | | |
 | [Distant Horizons](https://modrinth.com/mod/distanthorizons) | See terrain far past view distance 32 | Server and players |
 | [Iris Shaders](https://modrinth.com/mod/iris) | Shaders | Players only |

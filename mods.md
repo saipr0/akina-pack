@@ -48,6 +48,8 @@ Use this page as context when answering questions about the mods on this server.
 | [Horseman](https://modrinth.com/mod/horseman) | Better horses: tie them to fences while riding, call yours with a copper horn, and they can swim. | Server and players |
 | [Freecam (Fair Play)](https://modrinth.com/mod/legacyfreecam) | Detach the camera and look around freely. No flying through blocks or using things from the camera. | Server and players |
 | [Better ModList](https://modrinth.com/mod/better-modlist) | A nicer Mods screen: hide libraries, see each mod's settings. | Players only |
+| [Better Advancements](https://modrinth.com/mod/better-advancements) | A full-screen advancements page that's easier to move around. | Players only |
+| [Pick Up Notifier](https://modrinth.com/mod/pick-up-notifier) | A small list on screen of what you just picked up. | Players only |
 | **🎨 Looks and sound** | | |
 | [Distant Horizons](https://modrinth.com/mod/distanthorizons) | See terrain far past view distance 32 | Server and players |
 | [Iris Shaders](https://modrinth.com/mod/iris) | Shaders | Players only |
@@ -2190,6 +2192,88 @@ needs Forge Config Screen on 1.20.1 for the config to work in game
 without better modlist
 
 with
+
+### Better Advancements
+Quality of life. Players only. https://modrinth.com/mod/better-advancements
+
+*Better Advancements tries to improve the UI and UX for the advancements system in minecraft 1.12+ in a modded environment*
+
+Successor to BetterAchievements for the new advancements system in minecraft 1.12+  
+
+Better Advancements tries to improve the UI and UX for the advancements system in minecraft 1.12+ in a modded environment.  
+
+This mod's scope is cosmetic and Quality of Life. For modpack creators, I suggest looking into Triumph if you are creating a pack with custom advancements.
+
+In the future it'll also contain extra features for modders to use, if you are a modder and have a request feel free to make an issue on the tracker.
+
+If you aren't a modder, but have a feature request. Whether it is a visual or functional tweak, feel free to make an issue as well.
+
+#### Features
+
+- Screen filling UI (instead of the tiny one used by ants) (Examples)
+- Change the color of the advancement icons (instead of the default gray, blue and orange)
+- Adds setting to stop fading of the advancements background on hover
+- Description boxes can grow slightly larger, so they are easier to read
+- Adds title of tab to title of advancements UI
+
+Also available for Fabric for 1.18.2+
+
+### Pick Up Notifier
+Quality of life. Players only. https://modrinth.com/mod/pick-up-notifier
+
+*Be notified about all the things you've just collected.*
+
+&emsp;&emsp;&emsp;&emsp;&emsp;
+
+Pick Up Notifier keeps track of everything you collect and displays it in a clean on-screen list, making it easy to see exactly what you've picked up while mining, exploring, farming, or fighting mobs. ✨
+Items, experience, and recovered arrows appear as compact notifications that update in real time as more resources are gathered. Entries smoothly fade away after a short time and can automatically combine with similar pickups to keep the display tidy. 📦
+The appearance and behavior of the notification list are highly configurable, allowing you to customize its position, scale, styling, animations, display duration, and much more. 🎛️
+
+📦 Track Every Pickup: See collected items, experience, and recovered arrows in a convenient on-screen list.
+🔄 Smart Entry Updates: Similar pickups can merge together, while existing entries are refreshed whenever more of the same item is collected.
+✨ Smooth Animations: Notifications fade away and slide off-screen naturally instead of disappearing abruptly.
+🔢 Detailed Information: Optionally display pickup counts, item names, inventory totals, and item icons.
+🎨 Fully Customizable Display: Adjust screen position, scale, colors, backgrounds, spacing, and more.
+⏱️ Configurable Behavior: Control how long entries remain visible, how many can be shown, and how they are grouped.
+🌐 Client-Side Friendly: Works in singleplayer, on modded servers, and even on vanilla servers without requiring installation.
+
+⏩ INSTALLATION REQUIRED ON CLIENT &amp; OPTIONAL ON SERVER
+⏩ REQUIRES PUZZLES LIB TO BE INSTALLED (FABRIC &amp; NEOFORGE)
+⏩ REQUIRES FABRIC API TO BE INSTALLED (FABRIC)
+⏩ REQUIRES FORGE CONFIG API PORT TO BE INSTALLED (FABRIC)
+
+If available for a mod, configuration is possible directly from in-game using the mod menu (requires Mod Menu by Prospector to be installed on Fabric).
+For manual configuration using an external text editor all files are found at .minecraft/config, named as MOD_ID-client.toml, MOD_ID-common.toml, or MOD_ID-server.toml, depending on the type of config. Not all types might exist for a mod, if any at all.
+
+🌟 Thanks to TeamCoFH for the original idea of this mod in a very old version of their CoFH Core mod from the 1.6 era of modded Minecraft!
+
+&emsp;&emsp;
+
+&nbsp;
+&nbsp;
+&nbsp;
+
+&emsp;&emsp;
+
+&nbsp;
+&nbsp;
+&nbsp;
+
+&emsp;&emsp;
+
+&nbsp;
+&nbsp;
+&nbsp;
+
+&emsp;&emsp;
+
+&nbsp;
+&nbsp;
+&nbsp;
+
+&emsp;&emsp;
+
+© 2026 @heyitsfuzs. All rights reserved. This page was last edited on 11 September 2026, at 06:44 (UTC).
 
 ### Distant Horizons
 Looks and sound. Server and players. https://modrinth.com/mod/distanthorizons

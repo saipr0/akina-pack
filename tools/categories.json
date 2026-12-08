@@ -64,7 +64,9 @@
         "controlling": "Search the key bindings",
         "horseman": "Better horses: tie them to fences while riding, call yours with a copper horn, and they can swim.",
         "legacyfreecam": "Detach the camera and look around freely. No flying through blocks or using things from the camera.",
-        "better-modlist": "A nicer Mods screen: hide libraries, see each mod's settings."
+        "better-modlist": "A nicer Mods screen: hide libraries, see each mod's settings.",
+        "better-advancements": "A full-screen advancements page that's easier to move around.",
+        "pick-up-notifier": "A small list on screen of what you just picked up."
       }
     },
     {
