@@ -1,4 +1,4 @@
-# akina modpack 1.0.1
+# akina modpack 1.1.0
 
 Minecraft 1.21.1 with NeoForge 21.1.268. Server: mc.saipr.dev.
 
@@ -56,6 +56,7 @@ Minecraft 1.21.1 with NeoForge 21.1.268. Server: mc.saipr.dev.
 | [Armor Statues](https://modrinth.com/mod/armor-statues) | Pose and dress armor stands from a simple screen, with ready-made poses. | Server and players |
 | [Better Statistics Screen](https://modrinth.com/mod/better-stats) | A clearer statistics screen with search and filters. | Players only |
 | [Boat Item View](https://modrinth.com/mod/boat-item-view) | See the item in your hand while rowing a boat. | Players only |
+| [Easy Shulker Boxes](https://modrinth.com/mod/easy-shulker-boxes) | Use shulker boxes and ender chests right from your inventory, without placing them. | Server and players |
 | **🎨 Looks and sound** | | |
 | [Distant Horizons](https://modrinth.com/mod/distanthorizons) | See terrain far past view distance 32 | Server and players |
 | [Iris Shaders](https://modrinth.com/mod/iris) | Shaders | Players only |

@@ -1,4 +1,4 @@
-# akina modpack 1.0.1
+# akina modpack 1.1.0
 
 Minecraft 1.21.1 with NeoForge 21.1.268. Server: mc.saipr.dev.
 
@@ -54,6 +54,7 @@ Use this page as context when answering questions about the mods on this server.
 | [Armor Statues](https://modrinth.com/mod/armor-statues) | Pose and dress armor stands from a simple screen, with ready-made poses. | Server and players |
 | [Better Statistics Screen](https://modrinth.com/mod/better-stats) | A clearer statistics screen with search and filters. | Players only |
 | [Boat Item View](https://modrinth.com/mod/boat-item-view) | See the item in your hand while rowing a boat. | Players only |
+| [Easy Shulker Boxes](https://modrinth.com/mod/easy-shulker-boxes) | Use shulker boxes and ender chests right from your inventory, without placing them. | Server and players |
 | **🎨 Looks and sound** | | |
 | [Distant Horizons](https://modrinth.com/mod/distanthorizons) | See terrain far past view distance 32 | Server and players |
 | [Iris Shaders](https://modrinth.com/mod/iris) | Shaders | Players only |
@@ -2584,6 +2585,70 @@ For any business enquiries you can reach me at: https://50ap5ud5.carrd.co/
 #### Credits
 
 Treblero, for the original idea
+
+### Easy Shulker Boxes
+Quality of life. Server and players. https://modrinth.com/mod/easy-shulker-boxes
+
+*Supercharge shulker boxes with browsing, inserting and extracting contents directly from your inventory.*
+
+&emsp;&emsp;&emsp;&emsp;&emsp;
+
+Easy Shulker Boxes lets you fully interact with shulker boxes directly from your inventory. Insert items, remove items, browse contents, and manage storage without placing boxes on the ground. 📦
+Inspired by Minecraft's modern bundle mechanics, the mod makes portable storage feel natural and intuitive. Scroll through stored contents 🖱️, select exactly which item you want 🎯, move items in or out with simple clicks, transfer items across multiple slots using mouse dragging, or use single-item mode for precise inventory management. ✨
+Beyond vanilla shulker boxes, the mod also supports ender chests and can be extended to work with storage items from other mods through data packs. 🔗
+Unlike simple tooltip mods, this is not a client-only mod. It adds real inventory interactions and must be installed on both the client and server. If you only want to preview shulker box contents in tooltips, check out the client-side alternative: Shulker Box Tooltip by MisterPeModder. 💡
+Using bundles too? Check out Bundle Upgrade, which brings the same quality of life improvements to Minecraft's bundles too! 🎒
+
+📦 Inventory Based Storage Access: Insert and extract items directly from supported storage items without placing them in the world.
+🔍 Detailed Content Preview: View stored contents directly in item tooltips, making it easy to see what each storage item contains at a glance.
+🎯 Select Any Stored Item: Use the scroll wheel or keyboard arrow keys to choose exactly which stored item you want to interact with instead of being limited to the most recently inserted one.
+📝 Selected Item Details: Instantly see additional information about the currently selected item while browsing storage contents.
+↔️ Fast Item Transfer: Click items onto storage items, or storage items onto inventory slots, to quickly move contents in and out.
+🖱️ Drag Across Multiple Slots: Click and drag across inventory slots to insert or extract items in bulk for much faster inventory management.
+🎚️ Precise Item Movement: Hold Control (Command on Mac) to move individual items instead of full stacks and precisely control transfer amounts.
+📊 Storage Fill Indicators: Optionally display bundle style fill bars directly on supported storage items to monitor capacity at a glance.
+💡 Smart Compatibility Indicators: Visual hints show whether held items can be inserted and whether matching items are already present inside.
+⚙️ Highly Configurable: Customize interactions, controls, tooltip behavior, and visual features to match your preferred playstyle.
+🔗 Data Pack Driven Compatibility: Support for additional storage items can be added through data packs, allowing integration with many modded backpacks and storage solutions.
+
+⏩ INSTALLATION REQUIRED ON CLIENT &amp; REQUIRED ON SERVER
+⏩ REQUIRES PUZZLES LIB TO BE INSTALLED (FABRIC &amp; NEOFORGE)
+⏩ REQUIRES FABRIC API TO BE INSTALLED (FABRIC)
+⏩ REQUIRES FORGE CONFIG API PORT TO BE INSTALLED (FABRIC)
+
+If available for a mod, configuration is possible directly from in-game using the mod menu (requires Mod Menu by Prospector to be installed on Fabric).
+For manual configuration using an external text editor all files are found at .minecraft/config, named as MOD_ID-client.toml, MOD_ID-common.toml, or MOD_ID-server.toml, depending on the type of config. Not all types might exist for a mod, if any at all.
+
+🌟 Thanks to Kir_Antipov for inspiring the ender chest feature from their Packed Inventory mod.
+🌟 Big thanks to MrNiddala for inspiring the feature allowing you to insert items to or extract items from a container item via dragging that item accross different slots in your inventory.
+
+&emsp;&emsp;
+
+&nbsp;
+&nbsp;
+&nbsp;
+
+&emsp;&emsp;
+
+&nbsp;
+&nbsp;
+&nbsp;
+
+&emsp;&emsp;
+
+&nbsp;
+&nbsp;
+&nbsp;
+
+&emsp;&emsp;
+
+&nbsp;
+&nbsp;
+&nbsp;
+
+&emsp;&emsp;
+
+© 2026 @heyitsfuzs. All rights reserved. This page was last edited on 11 September 2026, at 06:44 (UTC).
 
 ### Distant Horizons
 Looks and sound. Server and players. https://modrinth.com/mod/distanthorizons

@@ -70,7 +70,8 @@
         "pick-up-notifier": "A small list on screen of what you just picked up.",
         "armor-statues": "Pose and dress armor stands from a simple screen, with ready-made poses.",
         "better-stats": "A clearer statistics screen with search and filters.",
-        "boat-item-view": "See the item in your hand while rowing a boat."
+        "boat-item-view": "See the item in your hand while rowing a boat.",
+        "easy-shulker-boxes": "Use shulker boxes and ender chests right from your inventory, without placing them."
       }
     },
     {
