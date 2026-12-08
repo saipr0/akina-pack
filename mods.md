@@ -36,6 +36,7 @@ Use this page as context when answering questions about the mods on this server.
 | [GraveStone Mod](https://modrinth.com/mod/gravestone-mod) | Your items wait in a grave when you die | Server and players |
 | [Carry On](https://modrinth.com/mod/carry-on) | Pick up chests and animals | Server and players |
 | [RightClickHarvest](https://modrinth.com/mod/rightclickharvest) | Right click crops to harvest and replant | Server only |
+| [Crops Love Rain](https://modrinth.com/mod/crops-love-rain) | Crops, saplings, bamboo and sugar cane grow faster when it rains. | Server only |
 | [Tree Harvester](https://modrinth.com/mod/tree-harvester) | Crouch and chop one log to fell the whole tree | Server only |
 | [AppleSkin](https://modrinth.com/mod/appleskin) | Shows food and hunger values | Server and players |
 | [Jade 🔍](https://modrinth.com/mod/jade) | Shows what you are looking at | Server and players |
@@ -1502,6 +1503,30 @@ FAQ
 For any questions not listed above, please join the Discord by clicking on the banner below.
 
 Please report any bugs to the GitHub page.
+
+### Crops Love Rain
+Quality of life. Server only. https://modrinth.com/mod/crops-love-rain
+
+*Makes crops grow faster when it's raining*
+
+#### About
+
+Crops Love Rain makes crops grow faster when it's raining.
+
+These crops include:
+* Any soil based crop (Wheat, carrots, etc.)
+* Bamboo
+* Saplings
+* Sugar Cane
+
+#### Configuration
+_Updated as of 1.5.0_
+
+To configure the speed at which crops grow there are two options:
+1. Use Mod Menu to configure the settings in game with a gui.
+2. Go into the config file and change the settings.
+
+_Note: Version 1.4.0 and below are no longer supported._
 
 ### Tree Harvester
 Quality of life. Server only. https://modrinth.com/mod/tree-harvester
