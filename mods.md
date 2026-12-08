@@ -38,6 +38,7 @@ Use this page as context when answering questions about the mods on this server.
 | [Tree Harvester](https://modrinth.com/mod/tree-harvester) | Crouch and chop one log to fell the whole tree | Server only |
 | [AppleSkin](https://modrinth.com/mod/appleskin) | Shows food and hunger values | Server and players |
 | [Jade 🔍](https://modrinth.com/mod/jade) | Shows what you are looking at | Server and players |
+| [BetterF3](https://modrinth.com/mod/betterf3) | A cleaner F3 screen. Press F3 + M to pick which lines show. | Players only |
 | [Just Enough Items (JEI)](https://modrinth.com/mod/jei) | Look up any recipe | Players only |
 | [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks) | Faster item dragging | Players only |
 | [Inventory Profiles Next](https://modrinth.com/mod/inventory-profiles-next) | Sort your inventory | Players only |
@@ -1530,6 +1531,53 @@ Jade can be installed only on the client side. But many features require Jade on
  - Better accessibility
 
 As required by the original project Hwyla, Jade utilizes the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) license.
+
+### BetterF3
+Quality of life. Players only. https://modrinth.com/mod/betterf3
+
+*BetterF3 is a mod that replaces Minecraft's original debug HUD with a highly customizable, more human-readable HUD.*
+
+#### BetterF3 
+
+#### BetterF3 is a mod that replaces Minecraft's original debug HUD with a highly customizable, more human-readable HUD. You can customize colors, position, add spacings, and more.
+
+#### Dependencies
+
+Fabric
+* Optionally: ModMenu to access the options menu
+* Included: Cloth Config to use F3 + M
+
+Forge
+* Highly Recommended: Cloth Config to use F3 + M
+
+#### Features
+Each line is part of a Module, you can:
+* Change the colors of each module
+* Change the position of each module
+* Add and delete modules, as well as add spacings between them
+* Disable individual lines of a module, or disable the whole module
+* Add a shadow to the text rendered (Activated by default)
+* Change the color of the background behind all lines
+* Animations for opening/closing (with configurable speeds)
+
+#### Translations
+This mod has been translated into multiple languages. Add or update your own language on Crowdin
+
+#### Development Builds
+The latest builds can be found here.
+
+#### Configuration
+Downloading Cloth Config allows you to press F3 + M in game to edit the F3 menu.
+#### 
+
+#### Screenshots and Videos
+
+Video by AntVenom
+Video by Boodlyneck
+
+#### Thanks to @Nirewen for the icon.
+
+#### Post any issues on the GitHub Issues tab
 
 ### Just Enough Items (JEI)
 Quality of life. Players only. https://modrinth.com/mod/jei

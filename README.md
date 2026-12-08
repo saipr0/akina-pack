@@ -40,6 +40,7 @@ Minecraft 1.21.1 with NeoForge 21.1.268. Server: mc.saipr.dev.
 | [Tree Harvester](https://modrinth.com/mod/tree-harvester) | Crouch and chop one log to fell the whole tree | Server only |
 | [AppleSkin](https://modrinth.com/mod/appleskin) | Shows food and hunger values | Server and players |
 | [Jade 🔍](https://modrinth.com/mod/jade) | Shows what you are looking at | Server and players |
+| [BetterF3](https://modrinth.com/mod/betterf3) | A cleaner F3 screen. Press F3 + M to pick which lines show. | Players only |
 | [Just Enough Items (JEI)](https://modrinth.com/mod/jei) | Look up any recipe | Players only |
 | [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks) | Faster item dragging | Players only |
 | [Inventory Profiles Next](https://modrinth.com/mod/inventory-profiles-next) | Sort your inventory | Players only |
