@@ -5,6 +5,10 @@ file = "config/betterf3.toml"
 hash = "8796b263fa5d6f93f3ed4c8c581a0455bb7ca55fc981bffae8f2ec73db53d317"
 
 [[files]]
+file = "config/defaultoptions/keybindings.txt"
+hash = "3fefdc88a044bc55673ed9e08dd400787b78f5b8229b59c766154f3324b87ae7"
+
+[[files]]
 file = "config/paxi/resourcepacks/enchant-icons-countxd.pw.toml"
 hash = "bb2b6a511327bc8782c7c12c6be81c11fa3fcb7fa4fd10d4093a5170862e1ad5"
 metafile = true
@@ -142,6 +146,11 @@ metafile = true
 [[files]]
 file = "mods/cut-through.pw.toml"
 hash = "4c16ee75d3b04443e96d854eec79344293963e9f4beaaf8e7215023e8ef53b88"
+metafile = true
+
+[[files]]
+file = "mods/default-options.pw.toml"
+hash = "a6967d761dde867ccc1af53dc9f4e530eb9917a9cb21d0fc15708e8cd2c0f2ba"
 metafile = true
 
 [[files]]
