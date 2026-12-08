@@ -54,6 +54,8 @@ Minecraft 1.21.1 with NeoForge 21.1.268. Server: mc.saipr.dev.
 | [Better Advancements](https://modrinth.com/mod/better-advancements) | A full-screen advancements page that's easier to move around. | Players only |
 | [Pick Up Notifier](https://modrinth.com/mod/pick-up-notifier) | A small list on screen of what you just picked up. | Players only |
 | [Armor Statues](https://modrinth.com/mod/armor-statues) | Pose and dress armor stands from a simple screen, with ready-made poses. | Server and players |
+| [Better Statistics Screen](https://modrinth.com/mod/better-stats) | A clearer statistics screen with search and filters. | Players only |
+| [Boat Item View](https://modrinth.com/mod/boat-item-view) | See the item in your hand while rowing a boat. | Players only |
 | **🎨 Looks and sound** | | |
 | [Distant Horizons](https://modrinth.com/mod/distanthorizons) | See terrain far past view distance 32 | Server and players |
 | [Iris Shaders](https://modrinth.com/mod/iris) | Shaders | Players only |
@@ -77,4 +79,4 @@ Minecraft 1.21.1 with NeoForge 21.1.268. Server: mc.saipr.dev.
 | [Chunky](https://modrinth.com/mod/chunky) | Pregenerates the world | Server only |
 | [spark](https://modrinth.com/mod/spark) | Performance reports | Server only |
 
-Libraries, installed automatically for the mods above: 5555ff-lib, Architectury API, Balm, Cloth Config API, Collective, CreativeCore, Cristel Lib, FAUNA Engine, Fragmentum, Fzzy Config, Geckolib, GlitchCore, JamLib, Kotlin for Forge, libIPN, Lithostitched, MezzConfig, Paxi, Puzzles Lib, Resourceful Config, Searchables, Sophisticated Core, TerraBlender, YetAnotherConfigLib (YACL), YUNG's API.
+Libraries, installed automatically for the mods above: 5555ff-lib, Architectury API, Balm, Cloth Config API, Collective, CreativeCore, Cristel Lib, FAUNA Engine, Fragmentum, Fzzy Config, Geckolib, GlitchCore, JamLib, Kotlin for Forge, libIPN, Lithostitched, MezzConfig, Paxi, Puzzles Lib, Resourceful Config, Searchables, Sophisticated Core, TCDCommons API, TerraBlender, YetAnotherConfigLib (YACL), YUNG's API.

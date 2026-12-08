@@ -52,6 +52,8 @@ Use this page as context when answering questions about the mods on this server.
 | [Better Advancements](https://modrinth.com/mod/better-advancements) | A full-screen advancements page that's easier to move around. | Players only |
 | [Pick Up Notifier](https://modrinth.com/mod/pick-up-notifier) | A small list on screen of what you just picked up. | Players only |
 | [Armor Statues](https://modrinth.com/mod/armor-statues) | Pose and dress armor stands from a simple screen, with ready-made poses. | Server and players |
+| [Better Statistics Screen](https://modrinth.com/mod/better-stats) | A clearer statistics screen with search and filters. | Players only |
+| [Boat Item View](https://modrinth.com/mod/boat-item-view) | See the item in your hand while rowing a boat. | Players only |
 | **🎨 Looks and sound** | | |
 | [Distant Horizons](https://modrinth.com/mod/distanthorizons) | See terrain far past view distance 32 | Server and players |
 | [Iris Shaders](https://modrinth.com/mod/iris) | Shaders | Players only |
@@ -75,7 +77,7 @@ Use this page as context when answering questions about the mods on this server.
 | [Chunky](https://modrinth.com/mod/chunky) | Pregenerates the world | Server only |
 | [spark](https://modrinth.com/mod/spark) | Performance reports | Server only |
 
-Libraries, installed automatically for the mods above: 5555ff-lib, Architectury API, Balm, Cloth Config API, Collective, CreativeCore, Cristel Lib, FAUNA Engine, Fragmentum, Fzzy Config, Geckolib, GlitchCore, JamLib, Kotlin for Forge, libIPN, Lithostitched, MezzConfig, Paxi, Puzzles Lib, Resourceful Config, Searchables, Sophisticated Core, TerraBlender, YetAnotherConfigLib (YACL), YUNG's API.
+Libraries, installed automatically for the mods above: 5555ff-lib, Architectury API, Balm, Cloth Config API, Collective, CreativeCore, Cristel Lib, FAUNA Engine, Fragmentum, Fzzy Config, Geckolib, GlitchCore, JamLib, Kotlin for Forge, libIPN, Lithostitched, MezzConfig, Paxi, Puzzles Lib, Resourceful Config, Searchables, Sophisticated Core, TCDCommons API, TerraBlender, YetAnotherConfigLib (YACL), YUNG's API.
 
 ## Mod details
 
@@ -2482,6 +2484,106 @@ For manual configuration using an external text editor all files are found at .m
 &emsp;&emsp;
 
 © 2026 @heyitsfuzs. All rights reserved. This page was last edited on 11 September 2026, at 06:44 (UTC).
+
+### Better Statistics Screen
+Quality of life. Players only. https://modrinth.com/mod/better-stats
+
+*A Minecraft mod that improves the statistics screen and makes it more useful.*
+
+[PSA/AD] Making custom vanilla shaders? Try out Shaderboard!
+
+		I recently released Shaderboard, and it lets post-effect shaders see live scoreboard values, and there's more! It also lets such shaders see more information about the world, including the player!
+
+		You can find Shaderboard here:
+
+			GitHub
+			Modrinth
+			Wiki/Instructions
+
+A Minecraft mod that improves the statistics screen and makes it more useful.
+
+(The thumbnail screenshot features Biomes O' Plenty, Complementary Shaders, and Bare Bones)
+
+#### Introduction
+
+The vanilla statistics screen is a mess, harder to read and navigate, and lacks features like proper search and filtering functionalities, making it harder to find what you're looking for. The goal of this mod is to make it easier to navigate and find the specific statistics you are looking for, especially when your world has dozens or hundreds of entries to keep track of.
+
+**Key features**
+- 🔍 Searching, filtering, sorting, and grouping statistics
+- 📊 Item and mob statistics are shown in a nice and clean visual grid
+- 🖥️ Mobs are visually rendered on the screen because it looks nicer und makes finding them faster
+- 📂 Saving and loading statistics files, as well as a tabbed interface for viewing multiple files
+- 🌐 Sharing statistics with your friends and anyone else you'd like
+- ⚙️ Optional `/statistics` command, for integrating statistics into commands and data-packs
+
+#### Dependencies
+
+This mod depends on some other mods that first need to be installed before this mod can be installed. Those dependencies are as follows:
+- 🧵 Fabric API - Only if running on Fabric. Not required on NeoForge.
+- 🖥 TCDCommons API - Powers the GUI interface of this mod
+
+### Boat Item View
+Quality of life. Players only. https://modrinth.com/mod/boat-item-view
+
+*See your held items as you row your boat!*
+
+#### Boat Item View
+
+#### About
+
+The Boat Item View Mod is a client-side only Minecraft Mod that allows the player to see the item held in their hand while riding in a boat.
+
+This is functionality is normally not possible in the base game.
+
+Note: Any items being displayed in the hand when the boat is moving still cannot be used. This mod only deals with rendering, it does not change vanilla serverside logic.
+
+#### Features
+
+- Toggle the ability to render hand items when sitting in a moving boat.
+- Define the type of items to be rendered when sitting in a moving boat.
+- Compatibility with Cloth Config and ModMenu 
+
+#### Installation
+
+This mod is client-side only. Do not install this on dedicated servers.
+
+#### Dependencies
+
+- Fabric API (Optional)
+- Cloth Config API (Required, Preinstalled in this mod)
+- Mod Menu API (Optional, install if you like an Ingame Config GUI)
+
+#### Usage
+
+#### Enabling this Mod
+1. Open the Configuration File. This can be done via minecraft/config/boatiview/client.toml or the Mods -> Boat Item View -> Configure Button if you have Mod Menu Installed.
+2. Set the Configuration Option "showHandsInMovingBoat" to True.
+3. Hold the item in the player's main hand or offhand.
+
+- Usage with ModMenu Config GUI: https://streamable.com/m8n37z
+
+#### Adding an item to the display list
+1. Open the Configuration File. This can be done via minecraft/config/boatiview/client.toml or the Mods -> Boat Item View -> Configure Button if you have Mod Menu Installed.
+2. Add a new entry to the "itemsToShowInMovingBoat" option. This entry is the namespaced id of an item. E.g. "minecraft:carrot"
+3. Click "Save" in the File Editor program if you have opened the client.toml file. If you are using Mod Menu, click the "Save and Quit" button.
+- Usage in ModMenu Config GUI: https://streamable.com/n9vwwz
+- Usage in TOML File: https://streamable.com/9f5z3v
+
+#### Screenshots
+
+The Config GUI that is generated when Mod Menu is installed alongside this mod.
+
+#### Issues
+
+Please report any issues to the issue tracker linked at the top of this page.
+
+#### Contact
+
+For any business enquiries you can reach me at: https://50ap5ud5.carrd.co/
+
+#### Credits
+
+Treblero, for the original idea
 
 ### Distant Horizons
 Looks and sound. Server and players. https://modrinth.com/mod/distanthorizons
