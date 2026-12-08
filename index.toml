@@ -216,6 +216,11 @@ hash = "905e0761ffd6a71f0340a15c9fa735017e74d6045f5a6f8940a46aca44f43cd2"
 metafile = true
 
 [[files]]
+file = "mods/lib-5555ff.pw.toml"
+hash = "64fdf20a1ac7e3a2b10959af94836c9914dde07fa2c225b505a084fc64d4f803"
+metafile = true
+
+[[files]]
 file = "mods/libipn.pw.toml"
 hash = "0d2a00252d64ed7d2d9b19994f7accb780304be61f3903d36e810714b414c6cb"
 metafile = true
@@ -238,6 +243,11 @@ metafile = true
 [[files]]
 file = "mods/mezzconfig.pw.toml"
 hash = "56afcee8cca687eac04c762fb3ed3b751d0532913f37bcede04a2e6a9ff0d44a"
+metafile = true
+
+[[files]]
+file = "mods/mob-heads.pw.toml"
+hash = "255f25b2ca3ecfb0f17830ca1063ca72da520d7e80b1c50e89aafeb6b9db7ffc"
 metafile = true
 
 [[files]]

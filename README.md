@@ -11,6 +11,7 @@ Minecraft 1.21.1 with NeoForge 21.1.268. Server: mc.saipr.dev.
 | **🐉 Creatures** | | |
 | [Book of Dragons](https://modrinth.com/mod/book-of-dragons) | Find, tame, raise and ride dragons | Server and players |
 | [Critters and Companions](https://modrinth.com/mod/critters-and-companions) | Small friendly animals around the world | Server and players |
+| [Jodek's Mob Heads](https://modrinth.com/mod/mob-heads) | Mobs can drop their heads: 500+ to collect, with note block sounds and an advancement tab. | Server only |
 | **🌍 World** | | |
 | [Lithosphere](https://modrinth.com/mod/lithosphere) | Bigger mountains, valleys and coasts | Server only |
 | [Biomes O' Plenty](https://modrinth.com/mod/biomes-o-plenty) | Lots of new biomes | Server and players |
@@ -74,4 +75,4 @@ Minecraft 1.21.1 with NeoForge 21.1.268. Server: mc.saipr.dev.
 | [Chunky](https://modrinth.com/mod/chunky) | Pregenerates the world | Server only |
 | [spark](https://modrinth.com/mod/spark) | Performance reports | Server only |
 
-Libraries, installed automatically for the mods above: Architectury API, Balm, Cloth Config API, Collective, CreativeCore, Cristel Lib, FAUNA Engine, Fragmentum, Fzzy Config, Geckolib, GlitchCore, JamLib, Kotlin for Forge, libIPN, Lithostitched, MezzConfig, Paxi, Puzzles Lib, Resourceful Config, Searchables, Sophisticated Core, TerraBlender, YetAnotherConfigLib (YACL), YUNG's API.
+Libraries, installed automatically for the mods above: 5555ff-lib, Architectury API, Balm, Cloth Config API, Collective, CreativeCore, Cristel Lib, FAUNA Engine, Fragmentum, Fzzy Config, Geckolib, GlitchCore, JamLib, Kotlin for Forge, libIPN, Lithostitched, MezzConfig, Paxi, Puzzles Lib, Resourceful Config, Searchables, Sophisticated Core, TerraBlender, YetAnotherConfigLib (YACL), YUNG's API.

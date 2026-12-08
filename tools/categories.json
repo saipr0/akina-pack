@@ -5,7 +5,8 @@
       "emoji": "🐉",
       "mods": {
         "book-of-dragons": "Find, tame, raise and ride dragons",
-        "critters-and-companions": "Small friendly animals around the world"
+        "critters-and-companions": "Small friendly animals around the world",
+        "mob-heads": "Mobs can drop their heads: 500+ to collect, with note block sounds and an advancement tab."
       }
     },
     {
@@ -125,6 +126,7 @@
     "yungs-api",
     "puzzles-lib",
     "fzzy-config",
-    "paxi"
+    "paxi",
+    "lib-5555ff"
   ]
 }
