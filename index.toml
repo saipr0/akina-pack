@@ -16,6 +16,11 @@ hash = "cc4c03200baa367d40720320336b692e6c4fe71edbea890e27210bb2cc42408c"
 metafile = true
 
 [[files]]
+file = "config/paxi/resourcepacks/slightly-improved-font.pw.toml"
+hash = "4a398f98def6d9bafed27b9c7b89f45994bebbb0da79b7bbebeee04efbcd7f3b"
+metafile = true
+
+[[files]]
 file = "mods/ambientsounds.pw.toml"
 hash = "1801f6f6bf0bd7eaf33544c0ad137f9162aa35239a030efe29a899f5c28bddfa"
 metafile = true
@@ -266,6 +271,11 @@ hash = "255f25b2ca3ecfb0f17830ca1063ca72da520d7e80b1c50e89aafeb6b9db7ffc"
 metafile = true
 
 [[files]]
+file = "mods/modefite-item-definition-backport.pw.toml"
+hash = "d5e22fe1cacf92f856df16785fd07587ec709b238aca42c91405ff91aa0bed6d"
+metafile = true
+
+[[files]]
 file = "mods/modernfix.pw.toml"
 hash = "8eab9f6fec8c18bea930589bb4f2c65406092f503bed2f96c5c1ad7885dfdebc"
 metafile = true
@@ -438,6 +448,11 @@ metafile = true
 [[files]]
 file = "mods/yungs-better-strongholds.pw.toml"
 hash = "1a33e6d64e88ad59b65d126c6457d582e62724167349ea184eb237435298985e"
+metafile = true
+
+[[files]]
+file = "resourcepacks/enchantment-glows.pw.toml"
+hash = "548777a402ac5b58a41df4fa338a785ade5695057bde5229279d9ef3a912a562"
 metafile = true
 
 [[files]]

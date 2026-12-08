@@ -82,7 +82,8 @@
         "particle-rain": "Nicer rain and snow",
         "subtle-effects": "Lots of small particles and sounds: sparks from fire, dust when running, a heartbeat when low on health.",
         "cave-dust-rethinking": "Floating white dust in caves.",
-        "fusion-connected-textures": "Glass blocks join into one clean pane, with no lines between them."
+        "fusion-connected-textures": "Glass blocks join into one clean pane, with no lines between them.",
+        "modefite-item-definition-backport": "Lets the optional Enchantment Glows texture pack work on this Minecraft version."
       }
     },
     {

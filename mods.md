@@ -61,6 +61,7 @@ Use this page as context when answering questions about the mods on this server.
 | [Subtle Effects](https://modrinth.com/mod/subtle-effects) | Lots of small particles and sounds: sparks from fire, dust when running, a heartbeat when low on health. | Server and players |
 | [Cave Dust Rethinking](https://modrinth.com/mod/cave-dust-rethinking) | Floating white dust in caves. | Players only |
 | [Fusion (Connected Textures)](https://modrinth.com/mod/fusion-connected-textures) | Glass blocks join into one clean pane, with no lines between them. | Players only |
+| [Modefite - Item Definition Backport](https://modrinth.com/mod/modefite-item-definition-backport) | Lets the optional Enchantment Glows texture pack work on this Minecraft version. | Players only |
 | **⚡ Performance** | | |
 | [Sodium](https://modrinth.com/mod/sodium) | More frames per second | Players only |
 | [Lithium](https://modrinth.com/mod/lithium) | Faster game logic | Server and players |
@@ -2994,6 +2995,47 @@ If you are using a version of Sodium older than 0.6, you will also have to insta
 
 #### Discord
 For future content, upcoming mods, and discussion, feel free to join the SuperMartijn642 discord server!
+
+### Modefite - Item Definition Backport
+Looks and sound. Players only. https://modrinth.com/mod/modefite-item-definition-backport
+
+*Backports the Items Model Definition system introduced in 1.21.4 for resource packs*
+
+#### Modefite - Item Definition Backport
+***
+
+***
+
+Modefite is a mod that backports the new Items Model Definition system (also called the "Items" system) that was introduced in 1.21.4 to older versions of Minecraft.
+
+With Modefite, you can use your favorite resource packs designed for newer versions for their extra customizability.
+
+#### FAQ
+***
+* Main missing features not implemented yet include the: `special`, `bundle/selected_item`, and the `model tint source` types.
+* You can see the full list of differences from the official 1.21.4+ system here.
+* Some resource packs use core shaders that may be incompatible with your version of the game! You may need to delete the core shaders folder for a pack if you get the error, "*Resource reload failed*" when enabling.
+
+#### For Resource Pack Makers
+
+* Modefite adds some new properties, fields, and a new resource folder that can be used. More info available here.
+* Use any custom properties/fields in `assets//modefite_items_override` in your resource pack as vanilla Minecraft 1.21.4+ will render a missing model on any unknown properties/fields.
+* If you haven't seen it already, the documentation on the items model definition system can be seen on the Minecraft wiki.
+* Any unknown properties or fields will be ignored and won't cause any missing models with Modefite.
+* See the `latest.log` file for any potential errors you run into!
+
+* Modefite is not a one-to-one version of the vanilla items model definition system and hopefully there aren't any breaking changes!
+* Please report any issues, bugs, or feature requests on the GitHub issue tracker!
+
+#### Future Plans
+***
+The main plan is to port the mod to 1.20.1. And possibly as well as for 1.21.2 and 1.21.3. Other main plans are bug fixing and making sure items model definition resource packs work with Modefite. 
+
+Another goal is to add the `special` type to Modefite; although the priority is lower since I don't believe many resource pack makers use this feature much. The types, `oversized_in_gui` and `swap_animation_scale` are in similar positions, as well as `model tint source` types.
+
+Type, `budle/selected_item` will most likely be added to the 1.21.2/1.21.3 version of Modefite, as the ability to do this with bundles was introduced in those versions. 
+
+Eventually I'd like to perhaps add some more custom properties for resource pack creators, and port Modefite and these properties to newer versions so creators can use them.
 
 ### Sodium
 Performance. Players only. https://modrinth.com/mod/sodium
