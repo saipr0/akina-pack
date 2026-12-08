@@ -46,6 +46,7 @@ Use this page as context when answering questions about the mods on this server.
 | [Inventory Profiles Next](https://modrinth.com/mod/inventory-profiles-next) | Sort your inventory | Players only |
 | [Controlling](https://modrinth.com/mod/controlling) | Search the key bindings | Players only |
 | [Horseman](https://modrinth.com/mod/horseman) | Better horses: tie them to fences while riding, call yours with a copper horn, and they can swim. | Server and players |
+| [Freecam (Fair Play)](https://modrinth.com/mod/legacyfreecam) | Detach the camera and look around freely. No flying through blocks or using things from the camera. | Server and players |
 | **🎨 Looks and sound** | | |
 | [Distant Horizons](https://modrinth.com/mod/distanthorizons) | See terrain far past view distance 32 | Server and players |
 | [Iris Shaders](https://modrinth.com/mod/iris) | Shaders | Players only |
@@ -2120,6 +2121,61 @@ That means that most of the features of Horseman are applicable to these creatur
 Author of Horse Buff is stopping development on it, and asked me if I want to include their features in my mod.
 
 #### Enjoying the mod? Your support would allow me to continue working on it and on other mods!
+
+### Freecam (Fair Play)
+Quality of life. Server and players. https://modrinth.com/mod/legacyfreecam
+
+*Fork of Freecam without "banned" features*
+
+#### Freecam (Fair Play)
+
+A fork of Freecam without "controversial" features
+
+#### What exactly was removed?
+- Flying through blocks in freecam
+- Modifying the environment through freecam
+- Freezing the player while in freecam
+- Interacting with the world through freecam
+- Gamma boost in freecam
+- Going to unloaded chunks
+- Voice Chat spying through a freecam
+
+Mod allows all of the controversial options in your own singleplayer world WITH CHEATS.
+
+#### For server owners
+
+**Version 2.0.0 adds optional server controls (policy)** You can choose which features you allow on your server. By default, all of the "controversial" features are considered not allowed. A server can explicitly allow them, or turn individual camera features off. Changing your client settings cannot override the server's policy. 
+
+On **Fabric, Forge, or NeoForge**, put the matching mod JAR in the server's `mods/` folder. It creates `config/legacyfreecam-server.properties`. Valid changes reload automatically and close active cameras so the new policy takes effect.
+
+On **Spigot or Paper**, install one of the **Server plugin 2.0.0** downloads in `plugins/`:
+
+| Server | Download | Minimum Java ver |
+| --- | --- | --- |
+| Spigot 1.16.5–1.19.4, Paper 1.16.5–1.20.4 | Legacy Bukkit | 16 |
+| Spigot 1.20–26.4 | Spigot | 17 |
+| Paper 1.20.6–26.4 | Paper | 21 |
+
+Players still need the matching Legacy Freecam client mod to use the camera. Installing the server plugin alone does not add a free camera to vanilla clients. Older versions of Legacy Freecam does not have feature to allow controversial features, they all are not allowed.
+
+#### Commands
+
+These commands require `legacyfreecam.admin`, which ops have by default:
+
+```text
+/legacyfreecam reload
+/legacyfreecam set noclip true
+/legacyfreecam set unloaded-chunks false
+/legacyfreecam status 
+/legacyfreecam disable 
+/legacyfreecam refresh 
+```
+
+#### Bukkit API
+
+The plugin has `FreecamApi`, docs are in-progress
+
+For questions or bug reports, contact **o_orl** on Discord
 
 ### Distant Horizons
 Looks and sound. Server and players. https://modrinth.com/mod/distanthorizons

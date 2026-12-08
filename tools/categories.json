@@ -62,7 +62,8 @@
         "mouse-tweaks": "Faster item dragging",
         "inventory-profiles-next": "Sort your inventory",
         "controlling": "Search the key bindings",
-        "horseman": "Better horses: tie them to fences while riding, call yours with a copper horn, and they can swim."
+        "horseman": "Better horses: tie them to fences while riding, call yours with a copper horn, and they can swim.",
+        "legacyfreecam": "Detach the camera and look around freely. No flying through blocks or using things from the camera."
       }
     },
     {
