@@ -1,0 +1,2637 @@
+# akina modpack 1.0.1
+
+Minecraft 1.21.1 with NeoForge 21.1.268. Server: mc.saipr.dev.
+
+Use this page as context when answering questions about the mods on this server. Answer from what it says, and say so when it doesn't cover a question.
+
+| Mod | What it does | Installed on |
+|---|---|---|
+| **🐉 Creatures** | | |
+| [Book of Dragons](https://modrinth.com/mod/book-of-dragons) | Find, tame, raise and ride dragons | Server and players |
+| [Critters and Companions](https://modrinth.com/mod/critters-and-companions) | Small friendly animals around the world | Server and players |
+| **🌍 World** | | |
+| [Lithosphere](https://modrinth.com/mod/lithosphere) | Bigger mountains, valleys and coasts | Server only |
+| [Biomes O' Plenty](https://modrinth.com/mod/biomes-o-plenty) | Lots of new biomes | Server and players |
+| [Streams Reflowing](https://modrinth.com/mod/streams-reflowing) | Streams that run downhill into rivers and lakes | Server and players |
+| [The Beyond](https://modrinth.com/mod/the-beyond) | A new End with new biomes, mobs and structures | Server and players |
+| [Ancient Remnants: Monoliths](https://modrinth.com/mod/ancient-remnants) | Hidden monoliths with ancient powers | Server and players |
+| **🏰 Places to find** | | |
+| [YUNG's Better Dungeons](https://modrinth.com/mod/yungs-better-dungeons) | Better dungeons | Server only |
+| [YUNG's Better Strongholds](https://modrinth.com/mod/yungs-better-strongholds) | Better strongholds | Server only |
+| [YUNG's Better Mineshafts](https://modrinth.com/mod/yungs-better-mineshafts) | Better mineshafts | Server only |
+| [YUNG's Better Ocean Monuments](https://modrinth.com/mod/yungs-better-ocean-monuments) | Better ocean monuments | Server only |
+| [YUNG's Better Desert Temples](https://modrinth.com/mod/yungs-better-desert-temples) | Better desert temples | Server only |
+| [YUNG's Better Jungle Temples](https://modrinth.com/mod/yungs-better-jungle-temples) | Better jungle temples | Server only |
+| [Dungeons and Taverns](https://modrinth.com/mod/dungeons-and-taverns) | Taverns, dungeons and other spots | Server only |
+| [Towns and Towers](https://modrinth.com/mod/towns-and-towers) | Better villages, outposts and ships | Server only |
+| [Explorify](https://modrinth.com/mod/explorify) | Small vanilla style structures | Server only |
+| **📷 Exploring** | | |
+| [Exposure](https://modrinth.com/mod/exposure) | Film camera: take, develop and print photos | Server and players |
+| [Waystones](https://modrinth.com/mod/waystones) | Teleport between waystones you have found | Server and players |
+| [Xaero's Minimap](https://modrinth.com/mod/xaeros-minimap) | Minimap | Players only |
+| [Xaero's World Map](https://modrinth.com/mod/xaeros-world-map) | Full world map | Players only |
+| **🎒 Quality of life** | | |
+| [Sophisticated Backpacks](https://modrinth.com/mod/sophisticated-backpacks) | Backpacks you can upgrade | Server and players |
+| [GraveStone Mod](https://modrinth.com/mod/gravestone-mod) | Your items wait in a grave when you die | Server and players |
+| [Carry On](https://modrinth.com/mod/carry-on) | Pick up chests and animals | Server and players |
+| [RightClickHarvest](https://modrinth.com/mod/rightclickharvest) | Right click crops to harvest and replant | Server only |
+| [AppleSkin](https://modrinth.com/mod/appleskin) | Shows food and hunger values | Server and players |
+| [Jade 🔍](https://modrinth.com/mod/jade) | Shows what you are looking at | Server and players |
+| [Just Enough Items (JEI)](https://modrinth.com/mod/jei) | Look up any recipe | Players only |
+| [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks) | Faster item dragging | Players only |
+| [Inventory Profiles Next](https://modrinth.com/mod/inventory-profiles-next) | Sort your inventory | Players only |
+| [Controlling](https://modrinth.com/mod/controlling) | Search the key bindings | Players only |
+| **🎨 Looks and sound** | | |
+| [Distant Horizons](https://modrinth.com/mod/distanthorizons) | See terrain far past view distance 32 | Server and players |
+| [Iris Shaders](https://modrinth.com/mod/iris) | Shaders | Players only |
+| [Sound Physics Remastered](https://modrinth.com/mod/sound-physics-remastered) | Real echoes in caves | Players only |
+| [AmbientSounds](https://modrinth.com/mod/ambientsounds) | Nature and cave sounds | Players only |
+| [Particle Rain](https://modrinth.com/mod/particle-rain) | Nicer rain and snow | Players only |
+| **⚡ Performance** | | |
+| [Sodium](https://modrinth.com/mod/sodium) | More frames per second | Players only |
+| [Lithium](https://modrinth.com/mod/lithium) | Faster game logic | Server and players |
+| [FerriteCore](https://modrinth.com/mod/ferrite-core) | Less memory | Server and players |
+| [ModernFix](https://modrinth.com/mod/modernfix) | Faster loading, less memory | Server and players |
+| [Entity Culling](https://modrinth.com/mod/entityculling) | Skips mobs you cannot see | Players only |
+| [More Culling](https://modrinth.com/mod/moreculling) | Skips blocks you cannot see | Players only |
+| [ImmediatelyFast](https://modrinth.com/mod/immediatelyfast) | Faster drawing of the screen | Players only |
+| [Structure Layout Optimizer](https://modrinth.com/mod/structure-layout-optimizer) | Faster generation of new land | Server only |
+| [Clumps](https://modrinth.com/mod/clumps) | Merges XP orbs | Server only |
+| [Chunky](https://modrinth.com/mod/chunky) | Pregenerates the world | Server only |
+| [spark](https://modrinth.com/mod/spark) | Performance reports | Server only |
+
+Libraries, installed automatically for the mods above: Architectury API, Balm, Cloth Config API, CreativeCore, Cristel Lib, FAUNA Engine, Fragmentum, Geckolib, GlitchCore, JamLib, Kotlin for Forge, libIPN, Lithostitched, MezzConfig, Resourceful Config, Searchables, Sophisticated Core, TerraBlender, YetAnotherConfigLib (YACL), YUNG's API.
+
+## Mod details
+
+### Book of Dragons
+Creatures. Server and players. https://modrinth.com/mod/book-of-dragons
+
+*Dragons and more from the Dreamworks Dragons universe!*
+
+Discover the dragons and tame them to learn more about their behaviors. Explore together, build your bond and see the world, because now? Now you have _**DRAGONS**_!
+
+Dragons aren't mobs waiting for you to wander into range. Each one sees, hears and remembers, has a temperament all its own, and juggles a whole set of instincts: hunting, resting, exploring, playing, guarding its turf. None of it is scripted. It all _emerges_ from who the dragon is and what's going on around it, courtesy of the **Fauna Engine**.
+
+Watch for a while before you walk up. You'll learn a lot, and so will your Book.
+
+Every dragon carries its own genes, which decide its colors, markings and patterns, and how tough, fast and fiery it turns out. Common coats are everywhere; some are rare enough that you'll remember where you were when you saw one.
+
+*   **The Dragon Manual** - _Everything we know about every dragon we know of!_
+*   **Immersive 3D Flight** - _Fly in styles & places none have flown before!_
+*   **Expansive Genetics System** - _Limitless combinations of variants, coats, and markings!_
+*   **Emergent AI** - _Simulated dragons behave like animals with real drives and instincts!_
+*   **Engaging Dragon Taming** - _You can really **train** your dragons_
+*   **Dragon Variety** - _Fully unique dragons with individual personalities_
+*   **Personal Progression** - _Research and bond with the dragons of the world!_
+*   **Custom Advancements** - _For the achievement hunters!_
+*   **Ultra Configurable** - _Tune flight, camera behaviors, griefing, and accessibility in-game!_
+*   **Data Driven** - _Customize or create your own genetics, custom spawns, and more with datapacks!_
+*   **Ultra Compatible** - _Works with many popular mods, support for map mod icons, shaders, and more!_
+
+Any Hooligan worth their salt carries a **BOOK OF DRAGONS ** . To get your own copy, buy it from a certain travelling Hooligan merchant who shows up as soon as you first _**Acquire Hardware**_.
+
+A _totally not suspicious_ trader, check out his wares!
+
+The Book of Dragons updates as you interact with each dragon. Not sure where to find them? **The Hooligans** can sell you some **maps** pointing to the **nearest roost**! That handy **_viking anvil_** also helps you turn an unemployed villager into your very own Hooligan trader!
+
+**Viking Anvil**
+
+Craft it with the recipe above, or buy one from the Hooligan Drifter.
+
+**Dragon Whistle**
+
+Call one dragon over from anywhere, as long as you're outside in the Overworld!
+
+**Rattle-Staff**
+
+Command your entire army of dragons with even more authority!
+
+*   Taming is a long process of befriending a dragon. Make sure to **Strip all armor** and make sure you're **not holding any weapon/ shield**;
+*   Pay close attention to the dragon, tend to its needs, and you'll soon earn the trust of a new dragon friend! Always make sure to check the **BOOK OF DRAGONS ** for data on the dragons and progression!
+
+Food is only the start, though. Every species has its own idea of how trust is earned.
+
+_Slowly now!_
+
+This mod is licensed under All Rights Reserved, and the mod is provided as is.
+
+All screenshots were taken with Complementary Reimagined + Euphoria Patches, and the Reimagined resource pack for the visuals and lighting shown!
+
+#### **CREDITS**
+
+**RU-RU** Russian Translation provided by **HoVeTLw**!
+
+**DE-DE** Standard German Translation provided by **the TLOTD group**!
+
+**SCH-DE** German Dialect Translation provided by **Isla Nublar**!
+
+**PL-PL** Polish Translation provided by **TikereQ**!
+
+**FR-FR** French Translation provided by **Enzo Demarle**!
+
+**PT-BR** Brazilian Portuguese Translation provided by **MrMagister** and **Will**!
+
+### Critters and Companions
+Creatures. Server and players. https://modrinth.com/mod/critters-and-companions
+
+*Adds a few new friends to your world!*
+
+Critters and Companions is a vanilla-style creature mod that will fill the overworld with new animals!
+
+**Current mobs:**
+
+- Otter: Spawns in rivers. Otters will open clams to find pearls - clams can be obtained by fishing in rivers. Pearls are used to craft the pearl necklace!
+
+- Ferret: Spawns in plains and forests and can be tamed with raw rabbit to help you hunt chickens and rabbits. Tamed ferrets can dig for loot after being fed raw chicken - 5 minute cooldown.
+
+- Koi fish: Spawns in rivers and can be picked up with a bucket. Groups of koi fish will give the player luck.
+
+- Dumbo octopus: Spawns in deep oceans and can be picked up with a bucket. When a player is drowning, nearby dumbo octopuses will help by giving them a bubble helmet.
+
+- Sea bunny: Spawns in oceans and can be picked up with a bucket. Sea bunny slime can be obtained with glass bottles and used to craft sea bunny slime blocks.
+
+- Dragonfly: Spawns over rivers, can be tamed with spider eyes. When tamed, dragonflies can be given dragonfly armour, crafted with ingots in a diagonal line of 3.
+
+- Leaf insect: Spawns in forests and dances to music :)
+
+- Red panda: Spawns in jungles and sleeps through the day. Breedable with bamboo, and tameable with sweet berries. When tamed, red pandas will scare away most aggressive neutral mobs!
+
+- Shima enaga: Spawns in snowy biomes, tameable with seeds.
+
+- Jumping spider: Tamed with dragonfly wings and will protect the player. Drops jumping spider silk, which can be used to craft the silk leash and silk grappling hook.
+
+- Stick bug: Does nothing at all, but it dances, all the bugs do!
+
+- Acorn weevil: Tameable with acorns, and will attack mobs by throwing clumps of dirt at enemies!
+
+- Stag beetle: Tameable with berries, and will defend the player with high damage and knockback!
+
+- Rolypoly: Tameable with mushrooms, and can be equipped with a chest.
+
+- Snail: Tameable with leaves, and will produce snail slime when right clicked with a bottle. Snail slime is used to brew resistance potions.
+
+- Ladybug: Tameable with mushrooms, and will heal nearby pets
+
+Josh/Joosh - Art
+EterDelta - Coding the mod
+Scratchy - Sound effects
+Lytho_ - Fabric port
+
+****
+
+**Creeper Overhaul** A mod which overhauls the vanilla creepers!
+
+**Creatures and Beasts** A mod that adds amazing creatures into Minecraft!
+
+**Ghost** A mod which adds two friendly ghost mobs to your world!
+
+**Golem Overhaul** A mod which adds 9 new golem types!
+
+**Enderman Overhaul** A mod which overhauls the vanilla endermen!
+
+**Nightlights** A mod that adds a variety of new light sources to Minecraft!
+
+**Lookin' sharp** Adding 60 new melee weapons to the game!
+
+**Ribbits** Ribbits adds new swamp villages, full of frog villagers!
+
+### Lithosphere
+World. Server only. https://modrinth.com/mod/lithosphere
+
+*Lithosphere aims to change the overworld worldgen to be more cinematic, polished and beautiful.*
+
+_Lithosphere aims to change the overworld worldgen to be more cinematic, polished and beautiful._
+
+#### Compatability
+
+Most worldgen mods (like Biomes O' Plenty, Nature's Spirit, ...) should be compatible, but lithosphere changes the deafult noise_settings so worldgen datapacks that change the overworld will be incompatible.
+
+Datapacks that change the noise_settings files can be made compatible by changing their noise_settings to refer to Lithosphere's final_density.
+
+#### Recommendations
+
+- I highly recommend using C2ME for improved chunkgen speeds
+- Voxy/Distant Horizons/Nvidium
+- Noisium
+- Steep surface fix
+
+#### Feedback, questions or screenshots
+
+If you have some questions, suggestions or feedback, or just want to post some of your screenshots of Lithosphere you can ask/post these on discord!
+
+#### Features
+
+**Continents and deeper oceans**
+
+The overworld consists of some gigantic and some smaller continents, these are seperated by deep oceans where occasional islands and archipelagos can be found.
+
+**Gradual coasts and steep cliffs**
+
+The coastlines are mostly covered in large beaches, that gradually transition into the ocean, but there are also steep cliffs near mountainous regions. These cliffs have a more realistic shape to them, than the vanilla stony shores.
+
+**Mountainous Regions**
+
+The "Onion Ring" mountains in vanilla are gone, and replaced with more cinematic looking mountain ranges, that are less pointy. These new mountains can be much higher than in vanilla.
+
+**Karst**
+
+You can find karst regions, that can sometimes look just like the Monument Valley in Arizona, or Ha Long Bay in Vietnam!
+
+**Rivers and river valleys**
+
+Rivers are much less common and carve valleys through mountainous regions. They also won't get cut off by some weird terrain generation like in some places in vanilla.
+
+**Lakes**
+
+Big lakes can sometimes appear anywhere in your world. It's quite common to also find some islands generating in them.
+
+**Unique swamp placement and terrain**
+
+Swamps now generate seperately from windswept biomes and are often located in lower regions..
+
+**Smoother terrain**
+
+The weird terrain layers and facture splines from vanilla are gone and replaced with overall smoother height transitions.
+
+**Overhauled cave generation**
+
+It's quite rare to find caves reaching the surface, but when they do, they'll most likely lead to a bigger cave system 
+
+**Larger temperature and humidity regions**
+
+The size of the temperature and humidity noises has been increased to make biomes bigger and less condensed. But biomes in this datapack should still be more varied than they are like in the vanilla large biomes setting.
+
+### Biomes O' Plenty
+World. Server and players. https://modrinth.com/mod/biomes-o-plenty
+
+*Adds 50+ unique biomes to enhance your world, with new trees, flowers, and more!*
+
+#### Description
+
+#### Biomes O' Plenty is an expansive biome mod for Minecraft that adds a slew of new and unique biomes with vanilla-esque flair to the Overworld, Nether, and End!  To go along with the new biomes, it adds new plants, flowers, trees, building blocks, and much more!
+
+#### Info and Terms
+
+#### Requires  GlitchCore for Minecraft 1.20.4 and above*!  Also requires Fabric API for Fabric version.
+_*Also required for 1.20.1 on mod version 19.0.0.91 and above_
+
+#### Requires  TerraBlender for Minecraft 1.18 and above! It is not required for 1.17 and below, but in those versions you must use the Biomes O' Plenty world type when creating a new world!
+
+To use the mod on a server for 1.18 and above, no changes to server.properties are required.  For 1.15/1.16/1.17, the **level-type** setting in server.properties must be set to ***biomesoplenty*** (level-type can be added manually if it does not appear by default).  For 1.12.2 and below, **level-type** must be set to ***BIOMESOP***.  You must use either a new world, or use an NBT editor to make the necessary changes to your existing world, otherwise our biomes will not generate.
+
+*You may include this mod in a Modrinth-hosted modpack as long as you do not rehost the mod and only use builds uploaded directly by us, you do not sell the modpack or additional access to the mod via any means, and you follow any and all terms listed in the license for the version of the mod you are using.*
+
+#### Soundtrack
+
+#### Created by LudoCrypt
+
+#### More by Glitchfiend
+
+### Streams Reflowing
+World. Server and players. https://modrinth.com/mod/streams-reflowing
+
+*Adds beautiful flowing streams to your world.*
+
+#### Streams Reflowing
+
+**Streams Reflowing weaves wonderful waterways to your Minecraft world. Streams follow terrain contours, flow downhill, pool into lakes at varying elevations, and drain all the way out to rivers and oceans oceans. Rivers now also get a consistent directional flow towards oceans. The first ever mod to bring realistic hydrology to ANY terrain, built for compatibility first, it works alongside ALL of your favorite world generation mods, into any landscape without conflict.**
+
+The mod is optimized for smooth creative-mode exploration on vanilla-based world generation, and smooth survival exploration while alongside heavy terrain-generation mods on the default quality preset. On heavily modded worlds or lower-end systems, consider lowering your quality preset or disabling flowing vanilla water for a smoother experience.
+
+_Streams Reflowing is not affiliated with or in any way derived from delvr's original Streams mod. It's built on entirely new mechanisms and design philosophy, the name is simply a nod to the spirit of that original creation._
+
+***
+
+#### Primary Features:
+
+#### Terrain-Following Streams
+
+ Streams carve their way through the world organically, reading elevation and terrain shape to produce waterways that feel like they actually belong. Stream generation is fully configurable, and can be disabled entirely if you only want the vanilla behavior tweaks.
+
+#### Lakes and Ponds at Varying Elevations
+
+ Lakes and ponds now generate at varying elevations, fitting naturally into the existing terrain, and providing realistic pools for streams to flow in and out of. In drier biomes a lake fills to a lower level (covering less ground), and a dryness-scaled share of basins stay dry altogether, so wet biomes keep full lakes while arid ones get shallow ponds and empty beds.
+
+#### Rivers Drain to Oceans (optional)
+
+Any river (vanilla or modded) now has a directional flow that drains to nearby oceans when connected. Boats and items will bob downstream alongside fallen leaves and twigs. Can be disabled in config. 
+
+#### Organic Water Flow
+
+ Vanilla Minecraft stops flowing water dead in its tracks the moment it hits a water source block. Streams Reflowing allows water to continue flowing over source blocks, preserving momentum and direction so elevation drops produce natural cascades rather than flat pools. This behavior is configurable and can be toggled off independently of other features.
+
+#### World Gen Compatible
+
+Designed for compatibility first, Streams Reflowing comes with no biome conflicts, no worldgen fights, just streams and lakes cleanly integrated with all of your favorite world-gen mods. Streams Reflowing is tested and proven to work with countless terrain mods, and has so far only been found incompatible with Terrain Diffusion and Tellus.
+
+***
+
+#### Detailed Feature List:
+
+There's a lot more under the surface. Every one of these is configurable, and most can be toggled off entirely.
+
+#### Boat-Friendly Currents
+
+Navigating upstream shouldn't mean abandoning your boat. Boats can move against currents and ascend small waterfalls without being sunk, making waterway travel a genuine mode of exploration rather than a one-way trip. Can be turned off in the config.
+
+#### Custom Banks: Biome-aware, datapack & config driven
+
+Streams get proper banks instead of bare stone. Each bank style is a set of rings running out from the water: the bed, the waterline, the bank, and an optional second bank ring. Ring sizes scale with the stream, so a wide river gets wide banks and a small brook gets narrow ones.Good defaults out of the box: gravel beds and grassy banks, sand in deserts and badlands, sandy beaches, and bare stone in mountains and cliffs (including Terralith's).Mix several blocks in a ring and they come out in natural patches. A style can also switch blocks where a stream is steep, fast, bending, near its mouth, or running flat for a long way.Pick styles by biome or biome tag, exclude the ones you don't want, or turn banks off for a biome.Add your own styles in the bank_styles config folder or ship them in a datapack. The folder includes a GUIDE.md and examples, and styles made for older versions still work.
+
+#### Waterside Vegetation & Bank Features
+
+Bank plants: extra grass, ferns and flowers along the water, thinning out as you move away from it. You can set how dense they are.Native plants: near the water, the mod can re-run the biome's own plants and rocks, so the banks look like they belong: jungle undergrowth, desert shrubs, mountain boulders. Anything you don't want on the banks can be blacklisted (pumpkin patches are off by default).Scenery in the rings: a bank style can place things on any of its rings: seagrass and kelp on the bed, lily pads at the waterline, plants along the bank.Your own features: add reeds, bushes, fallen logs or even trees along the banks, by biome, from the config folder or a datapack. A style can also call them into one of its rings.
+
+#### Whitewater, Spray & Particles
+
+Waterfalls churn. Falling water throws white spray and soft foam that scales with the height of the drop.Whitewater at the details: water flecks a little spray wherever it steps down even a single block, at the lip of every drop, and along seams where a stream meets a wall, a drop edge, still water, or a stream turning a different way. Froth appears naturally at bends and confluences.On vanilla water too: rivers, lakes, and vanilla waterfalls get the same treatment, not just the mod's own streams (toggle with particlesOnVanillaWater).Distant waterfalls froth far past the ~16 blocks the game animates around you, out to a configurable range, with level-of-detail so faraway falls stay cheap.Gentle surface bubbles drift on calm water.
+
+#### Floating Debris
+
+Small leaves (tinted to the local foliage colour) and the occasional forked wooden twig drift downstream with the current, lying flat on the water: a subtle touch of life on the surface. Uses the mod's own textures, so it shows on every supported version. Toggle with streamDebris.
+
+#### Rebiome Streams as Rivers (disabled by default)
+
+Turn on rebiomeStreams and carved streams are stamped as minecraft:river after they generate so they read as rivers for water colour, fish/mob spawns, and ambience. It runs as the very last worldgen step, so it never changes what the surrounding biome placed. New chunks only.
+
+#### Deeply Configurable
+
+Every feature can be toggled or tuned: flow, boats, vegetation, particles, debris, banks, the works.Quality presets from Potato to Max (see below).Settings are split into a worldgen/gameplay file and a client rendering file, so dedicated servers never load the client one.Fine dials for wetness (how much water the land carries), stream width and meander, appearance, and performance.
+
+***
+
+#### Performance & World Generation
+
+**_If you have any issues with performance or compatibility, please take a look at our configuration file. The mod is highly configurable and designed to flex to fit any machine or modpack._**
+
+#### First Load
+
+On the default performance settings when creating a new world, Streams Reflowing needs to query terrain height across the spawn area before it can place streams. During this process, the loading bar may appear stuck at 0% for a minute. This is completely normal. Once the world opens for the first time, you may notice initially slow chunk loading while height data is queried. This is also normal and will resolve after the first couple minutes of playtime.
+
+#### Traveling Through Unexplored Areas
+
+Players moving quickly through unvisited regions may encounter unrendered chunks while the mod catches up with terrain queries. Slowing down or pausing in place will allow chunks to finish generating. For the smoothest experience, we strongly recommend pregenerating your world with Chunky before playing. Or try lowering your performance preset in the config if you run into hitches.
+
+#### Quality Presets
+
+
+(trimmed; full page: https://modrinth.com/mod/streams-reflowing)
+
+### The Beyond
+World. Server and players. https://modrinth.com/mod/the-beyond
+
+*The mod aims to fully overhaul the end dimension with new biomes, mobs, structures and mechanics! While also building on lore in a fun way*
+
+The mod aims to fully overhaul the end dimension with new biomes, mobs, structures and mechanics! While also building on lore in a fun way. The current version is a very early access beta with:
+- Full overhaul of the End terrain generation
+- New biomes to explore
+- Full end lighting and mood rehaul
+- A bunch of fun new mechanics and mobs
+
+#### Please install Isleweaver by Nacolla if you are playing with other end mods!
+
+\*Many many MANY updates are planned, adding a very large amount of content I am excited to share, but for now have this early version and give me your feedback :)
+
+This document contains a lot of the planned content, but be warned of the spoilers...
+https://docs.google.com/document/d/1jZFZf_A8d_TKQQeG4zLG_Cc1RnvUUqWy6mZIh3X1KRo
+
+### Ancient Remnants: Monoliths
+World. Server and players. https://modrinth.com/mod/ancient-remnants
+
+*Discover mysterious monoliths and uncover the ancient powers hidden within!*
+
+Scattered across the world are the monuments of a civilization nobody remembers – ancient ruins whose cores still hum with a power no one has ever figured out.
+
+            Ancient Monuments
+            You won't stumble across these often, and that's kind of the point. Ancient monuments are what's left of a civilization that vanished long before anyone can remember why. Nobody really knows what they were for, but you'll feel one before you see it: a faint ambient hum that grows heavier the deeper you push into the ruins.
+
+            Dormant Cores
+            Every monument hides an Elderheart at its center, and it's not just sitting there for the taking – the creatures that have made these ruins their home will see to that. Get past them, though, and the core is yours to draw on for some genuinely useful benefits.
+
+            Biome-Bound Designs
+            Each monument comes in one of several designs, and every design is tied to a specific biome. Find one in the desert and it'll look nothing like the one buried under snow. It's not about randomness, the architecture reflects the kind of power sleeping inside, so the biome hints at what you're walking into before you ever reach the core.
+
+            Echoes of the Past
+            This mod isn't going to hand you a wiki page the moment you set foot in a ruin. Instead, a wandering trader has left research scattered across the world – fragments you'll need to track down yourself. Piece enough of them together and you'll start filling in the Monolith Codex, slowly learning what these powers actually do.
+
+            Fully Configurable
+            If you'd rather not dig through config files, you don't have to. An in-game settings screen handles monument generation and the rest of the gameplay tweaks. Want them rare and worth the hunt, or common enough to shape your whole world around? Either way, it's a couple of clicks.
+
+#### Made for CurseForge's Echoes of the Past ModJam
+Ancient Remnants was built as an entry for CurseForge's Minecraft ModJam 2026: Echoes of the Past, a contest centered on bringing history and lost civilizations into Minecraft. A mod about ruins nobody remembers building fit the theme almost too well.
+
+#### World Generation
+The goal here was always to make these feel like something you stumble onto, not something the game points you toward. Generation settings can go either way – tuck the ruins away as rare, hard-won finds, or let them turn up often enough that exploring feels rewarding from the start.
+
+#### Compatibility
+Compatibility mattered from day one. Ancient Remnants is built to sit alongside other world-gen and content mods, so adding it to an existing modpack shouldn't mess with how your world already generates.
+
+### YUNG's Better Dungeons
+Places to find. Server only. https://modrinth.com/mod/yungs-better-dungeons
+
+*A complete redesign of Minecraft's dungeons!*
+
+&nbsp;&nbsp;&nbsp;&nbsp;
+
+A complete redesign of Minecraft's dungeons like never before. YUNG's Better Dungeons redesigns vanilla dungeons while also adding three new dungeons: Catacombs, Fortresses of the Undead, and Spider Caves!
+
+1.19.2 introduces the Nether Update! Now you can find small Nether dungeons scattered throughout the Nether. Note that this is an extra opt-in feature, meaning you will need to manually enable it in the mod's config.
+
+YUNG's Better Dungeons is intended to be fully compatible with every worldgen mod, including:
+
+YUNG's Better Mineshafts
+YUNG's Better Strongholds
+YUNG's Extras
+YUNG's Bridges
+Repurposed Structures. RS also offers a custom data pack you can use in addition to the mod that adds repurposed versions of the small dungeons from Better Dungeons! Check it out here.
+
+### YUNG's Better Strongholds
+Places to find. Server only. https://modrinth.com/mod/yungs-better-strongholds
+
+*A complete redesign of Minecraft's strongholds!*
+
+&nbsp;&nbsp;&nbsp;&nbsp;
+
+A complete redesign of Minecraft strongholds like never before, making them much more complex and exciting while still staying true to vanilla themes. There are over 15 different rooms, various types of tunnels and hallways, staircases, traps, and even hidden areas!
+
+YUNG's Better Strongholds is intended to be fully compatible with every worldgen mod, including:
+
+YUNG's Better Mineshafts
+YUNG's Better Dungeons
+YUNG's Extras
+YUNG's Bridges
+Better End
+End Remastered
+Repurposed Structures - If RS strongholds are enabled, Eyes of Ender will locate whichever stronghold is closest, regardless of if it's an RS stronghold or a Better Stronghold. RS also offers a custom data pack you can use in addition to the mod that adds repurposed versions of Better Strongholds to the Nether and End! Check it out here. Use the latest version of Repurposed Structures!!
+
+### YUNG's Better Mineshafts
+Places to find. Server only. https://modrinth.com/mod/yungs-better-mineshafts
+
+*A long-awaited and much-needed abandoned mineshaft overhaul!*
+
+&nbsp;&nbsp;&nbsp;&nbsp;
+
+This mod completely revamps vanilla abandoned mineshafts, changing them from boring straight lines into dynamic, varied webs of tunnels.
+Find loot tucked away in the corners of abandoned workstations, or out in the open in a chest on a minecart.
+
+13 biome variants, including a rare mushroom mineshaft!
+Abandoned workstations (common)
+Workstation cellars (less common)
+Ore deposits at the end of some tunnels with coal, iron, redstone, gold, lapis, emerald, and (very rarely) diamond!
+Abandoned miners' outposts (rare)
+Surface openings (very rare)
+
+YUNG's Better Mineshafts is intended to be fully compatible with every worldgen mod, including:
+
+YUNG's Better Strongholds
+YUNG's Better Dungeons
+YUNG's Extras
+YUNG's Bridges
+
+### YUNG's Better Ocean Monuments
+Places to find. Server only. https://modrinth.com/mod/yungs-better-ocean-monuments
+
+*A complete redesign of Minecraft's ocean monuments!*
+
+&nbsp;&nbsp;&nbsp;&nbsp;
+
+A complete overhaul of Minecraft's ocean monuments! YUNG's Better Ocean Monuments fundamentally redesigns ocean monuments to be much more engaging and rewarding. Better Monuments are much larger than their vanilla counterparts and have completely randomized layouts. You'll find much better loot for your troubles, including Tridents and a Heart of the Sea!
+
+YUNG's Better Ocean Monuments is intended to be fully compatible with every worldgen mod, including:
+
+YUNG's Better Desert Temples
+YUNG's Better Mineshafts
+YUNG's Better Strongholds
+YUNG's Extras
+YUNG's Bridges
+Repurposed Structures. RS also offers a custom data pack you can use in addition to the mod that adds repurposed versions of these overhauled monuments! Check it out here.
+
+### YUNG's Better Desert Temples
+Places to find. Server only. https://modrinth.com/mod/yungs-better-desert-temples
+
+*A complete redesign of Minecraft's desert temples!*
+
+&nbsp;&nbsp;&nbsp;&nbsp;
+
+The ultimate upgrade to Minecraft's desert temples! YUNG's Better Desert Temples redesigns vanilla desert temples to be way more exciting, adding a variety of new puzzles, traps, &amp; parkour challenges. And of course, you'll get much better loot than vanilla's desert temples for your troubles!
+
+By default, mining fatigue will be applied to all players in the Better Desert Temple. Once you clear the temple (i.e. kill the pharaoh at the end of the temple), the mining fatigue effect for that temple will be permanently lifted! You can disable this feature in the config. Additionally, you can re-enable vanilla desert temples to spawn alongside Better Desert Temples in the config.
+
+Closer look: 
+
+Animated trailer: 
+
+YUNG's Better Desert Temples is intended to be fully compatible with every worldgen mod, including:
+
+YUNG's Better Mineshafts
+YUNG's Better Strongholds
+YUNG's Better Dungeons
+YUNG's Extras
+YUNG's Bridges
+Repurposed Structures. RS also offers a custom data pack you can use in addition to the mod that adds repurposed versions of the deser temples! Check it out here.
+
+### YUNG's Better Jungle Temples
+Places to find. Server only. https://modrinth.com/mod/yungs-better-jungle-temples
+
+*A complete redesign of Minecraft's jungle temples!*
+
+&nbsp;&nbsp;&nbsp;&nbsp;
+
+A complete overhaul of Minecraft's jungle temples! YUNG's Better Jungle Temples completely redesigns jungle temples from the ground up, featuring a completely new design, traps, puzzles, and loot!
+
+YUNG's Better Jungle Temples includes built-in compatibility with many mods! If you're using any of the following mods, certain parts of the temple have a chance of spawning using special pieces. Note that this is an optional feature — these mods are not required to use Better Jungle Temples.
+
+Create
+Supplementaries
+Alex's Mobs (Forge only)
+Pick Your Poison (Fabric 1.19.2 only)
+
+YUNG's Better Jungle Temples is also intended to be fully compatible with every worldgen mod, including:
+
+YUNG's Ocean Monuments
+YUNG's Better Nether Fortresses
+YUNG's Extras
+
+### Dungeons and Taverns
+Places to find. Server only. https://modrinth.com/mod/dungeons-and-taverns
+
+*A Structure Datapack adding dungeons, taverns and other structures to find while you explore the world.*
+
+This datapacks adds (hopefully) vanilla like structures that are supposed to blend in with the rest of the game and feel like they belong there. going from environmental additions like fire watch towers and taverns to dungeons like badland minder outpost and illager hideout
+
+#### **WARNING: It has been discovered recently that someone(s) made a malicious website claiming to be the official website for Dungeons and Taverns, when in actuality it host malware!!!**
+The **_ONLY_** official places for all things Dungeons and Taverns are the Modrinth page of the creator, the Curseforge page of the creator, and the Witches Cauldron Discord Server.
+
+**To unlock maps at a tavern, you need to trade with the cateographer inside a tavern and level them up to aprentice. after that you can "move" them to wherever you want and keep leveling them up to unlock new charts**
+
+**To remove Structures you dont like, go to "Dnt/data/nova_structures/worldgen/structure_set/" and delete the file of the structure you dont want.**
+
+**To see the custom key textures, while using the datapack version, Install DnT also as a resourcepack. It's a 2 in one file
+The Mod version loads those resources automatically
+**
+
+Various new enchantments can be found with this datapack, all being unique structure loot. This is the current information for 5.0+, as such it may not be accurate to prior versions of DnT.
+
+List of enchantments:
+
+Spoiler
+
+Aerial's Bane
+- Increased damage to targets that are up in the air; be that from knockback, jumping, or falling. Also works against Breezes, Vexes, and Withers.
+- Items: Swords, Axes, Tridents, Maces, Bows, Crossbows
+- Max level: 5
+- Incompatible with: Damage boosting enchants like Sharpness and Power
+- Found in: Lone Citadel, Sealing Halls, End Castle
+
+Antidote
+- Negates all damage from Poison and Wither effects and deals it to the chestplate.
+- Items: Chestplates
+- Max level: 1
+- Incompatible with: Protection enchantments
+- Found in: Toxic Lair
+
+Blowthrough
+- Is equal to the Piercing enchant, but works exclsuviely for Bows
+- Items: Bows
+- Max level: 4
+- Incompatible with: Infinity, Tri-shot
+- Found in: Toxic Lair
+
+Curse of Conductivity
+- Gives a chance to get struck by lightning during a thunderstorm when held or equipped
+- Items: Any "metallic" item :)
+- Max level: 1
+- Incompatible with: N/A
+- Found in: Witch Villa
+
+Ghasted
+- Arrows transform into Ghast fireballs, while slowing crossbow charge time. Higher levels increase fireballs' explosions.
+- Items: Crossbow
+- Max level: 3
+- Incompatible with: Multishot, Piercing, Might, Aerial's Bane
+- Found in: Sealing Halls
+
+Gravity
+- Shoot an arrow which pulls all mobs around it upon landing, destroying the arrow in the process
+- Items: Crossbow
+- Max level: 
+- Incompatible with: N/A
+- Found in: End Castle
+
+Hydro Veil
+- Increases Happy Ghast healing to match rain / cloud layer healing, except when in the Nether. Also takes less damage from fire and explosions per level.
+- Items: Harnesses
+- Max level: 4
+- Incompatible with: N/A
+- Found in: Nether Keep, Sealing Halls
+
+Illager's Bane
+- Increased damage against illagers, ravgers, vexes, and witches.
+- Items: Swords, Axes, Tridents, Maces
+- Max level: 5
+- Incompatible with: Damage enchants like Sharpness
+- Found in: Illager Manor, Illager Hideout
+
+Outreach
+- Increases block interaction range per level, allowing you to place or break blocks from farther.
+- Items: Chestplate
+- Max level: 4
+- Incompatible with: N/A
+- Found in: Desert Ruins
+
+Photosynthesis
+- Restores the item's durability while the user is under sunlight from the sky or in block light that can grow crops.
+- Items: Any with durability
+- Max level: 1
+- Incompatible with: Mending
+- Found in: Jungle Ruins
+
+Might
+- Boosts the arrows damage equal to Power enchantment, but applicable to Crossbows.
+- Items: Crossbow
+- Max level: 5
+- Incompatible with: Gravity, Ghasted, Piercing, Multishot
+- Found in: Lone Citadel
+
+Spiteful
+- Users with 2.5 hearts or less are given a attack damage boost per enchant level. If hit by a mob at any health there's a small chance to receive Strength.
+- Items: Swords, Axes, Tridents, Maces
+- Max level: 3
+- Incompatible with: N/A
+- Found in: Pale Residence, certain Shrines...
+
+Swift Soar
+- Boosts the Happy Ghast's flying speed while the rider is considered sprinting.
+- Items: Harnesses
+- Max level: 3
+- Incompatible with: N/A
+- Found in: Nether Port, Nether Keep, Sealing Halls
+
+Traveler
+- Boosts movement speed and step height while sprinting. Slowly drains durability while doing so.
+- Items: Boots
+- Max level: 3
+- Incompatible with: Soul Speed
+- Found in: Shrines, random graves found in DnT structures
+
+Tri-shot
+- Is equal to Multishot in effect, but applicable to Bows
+- Items: Bows
+- Max level: 1
+- Incompatible with: Infinity, Piercing, Multishot
+- Found in: Toxic Lair
+
+Wax Wings
+- Negates elytra damage from slow gliding, but raises durability drain from firework boosting.
+- Items: Elytra
+- Max level: 1
+- Incompatible with: Unbreaking
+- Found in: End Castle
+
+Wither Coated
+- Inflicts Wither effect to direct hit foes. Higher levels boost potency but lowers duration. In practice, this causes the same amount of Wither damage but faster with higher levels.
+- Each attack also reduces item durability by 1.
+- Items: Swords, Axes, Tridents, Maces
+- Max level: 3
+- Incompatible with: Fire Aspect
+- Found in: Nether Port, Sealing Halls
+
+Secret Librarian Trades 
+
+Spoiler
+
+With this datapack, certain DnT structures will award a librarian villager with an exclusive trade if they're leveled up from novice to apprentice while inside certain structures, thus allowing many enchantments to be renewable. Can only get one enchantment at a time. The potential structures are listed below.
+- Desert Ruins: Outreach
+- End Castle: Aerial's Bane, Gravity, Wax Wings
+- Illager Hideout: Illager's Bane
+- Illager Manor: Illager's Bane
+- Jungle Ruins: Photosynthesis
+- Nether Keep: Hydro Veil, Swift Soar, Wither Coated
+- Nether Port: Swift Soar
+- Pale Residence: Spiteful
+- Piglin Donjon: Soul Speed
+- Sealing Halls: Aerial's Bane, Ghasted, Hydro Veil, Swift Soar, Wither Coated
+- Lone Citadel: Wind Burst, Aerial's Bane, Might
+- Toxic Lair: Antidote, Blowthrough, Tri-shot
+- Shrines: Traveler
+- Shrine Tower: Traveler
+- Bunker: Traveler
+- Undead Crypt: Traveler
+- Witch Villa: Curse of Conductivity
+- Ancient City (requires the DnT Ancient City Overhaul): Swift Sneak
+
+ ## Recomended Datapacks:
+ - HomeBrewed! a Potion Brewing Overhaul datapack by us! 
+ - Clifftree! a Worldgeneration Overhaul made by our friends over at Penumbra
+ - DnT Vanilla Structure Overhauls, these all overhaul vanilla structures. Unlike main DnT that just ADDS new structures
+
+If you dont Want those enchantments, use this datapack:
+[https://modrinth.com/datapack/nofun-dnt](https://modrinth.com/datapack/dnt-enchant-disabler)
+
+the current structure list is:
+See Here
+
+if you have trouble to find dungeons, type "/locate structure nova_structures:[then a list of structure names should be prompted for autofill]"
+
+### Towns and Towers
+Places to find. Server only. https://modrinth.com/mod/towns-and-towers
+
+*Spice up your world with new villages, pillager outposts, and even new ships!*
+
+&nbsp;&nbsp;&nbsp;&nbsp; AS OF RIGHT NOW, TOWNS 
+AND TOWERS IS AVAILABLE FOR BOTH FORGE AND FABRIC/QUILT, VERSIONS 1.18.2 AND 1.19.2 RESPECTIVELY. WORKS SERVERSIDE.
+FROM VERSION 1.19.3 AND ABOVE (ALL THE WAY TO 1.20.4), THE PACK IS DEPENDANT ON CRISTELLIB, STILL WORKING SERVERSIDE.
+
+Also available on 
+
+CurseForge, 
+as well as on 
+
+Planet Minecraft 
+(as a datapack)!
+&nbsp;
+
+&nbsp;
+What is Towns and Towers?
+&nbsp;&nbsp;&nbsp;&nbsp; Towns &amp; Towers is a mod 
+that aims to expand upon the 1.14 update created by Mojang with new villages, 
+pillager outposts, and even brand-new ships. The structures themselves are a bit 
+more detailed than their vanilla counterparts, but they still fit seamlessly 
+into the world. Not only that but many are inspired by real-life buildings or 
+architectural styles, giving them a fresh new feel. There are over 50 structures 
+added by Towns and Towers so far (as of update 1.9), so have fun exploring! And 
+remember, it’s not the destination that’s important, but the journey to get 
+there.
+&nbsp;&nbsp;&nbsp;&nbsp; If you wish to see all 
+of the structures our mod adds, take a look at our gallery 
+here.
+&nbsp;
+Compatibility
+&nbsp;&nbsp;&nbsp;&nbsp; For a full list of mods 
+that are currently compatible with Towns and towers, please look
+
+here.
+&nbsp;&nbsp;&nbsp;&nbsp; The pack should be 
+compatible with most world generation mods, like Terralith, WWOO, BYG, BoP, 
+etc., as well as mods that add also add new structures/villages, such as 
+Repurposed Structures or ChoiceTheorem's Overhauled Villages. However, some 
+features from other mods are not currently present, like the guards from 
+Villager Guards mod or certain buildings from Farmer's Delight for example. This 
+will be addressed in the future via a series of datapacks, which will implement 
+features from those mods into ours.
+&nbsp;
+Frequently Asked Questions
+1. Is it safe to update Towns and 
+Towers to a newer version?
+&nbsp;&nbsp;&nbsp;&nbsp; In general yes. Just 
+note that sometimes when we update a few things get changed, so there might be a 
+bit of console spam. If any serious problems arise because of that, let us know. 
+And, as always, make backups. Better be safe than sorry.
+
+&nbsp;
+2. Is it safe to add 
+Towns and Towers to an already existing world?
+&nbsp;&nbsp;&nbsp;&nbsp; Yep. Just note that the 
+new structures will only spawn in newly generated chunks.
+
+&nbsp;
+3. Is this mod for 
+Forge or Fabric/Quilt?
+&nbsp;&nbsp;&nbsp;&nbsp; Both. We have a 
+universal version for both (now three?) mod loaders.
+
+&nbsp;
+4. How can I locate the new 
+structures?
+&nbsp;&nbsp;&nbsp;&nbsp; For 1.18.2: /locate 
+towns_and_towers:[structure_from_list]
+
+&nbsp;&nbsp;&nbsp;&nbsp; For 1.19+: /locate structure 
+towns_and_towers:[structure_from_list]
+
+&nbsp;&nbsp;&nbsp;&nbsp; Note that some structures have the exclusives tag added 
+in front. Those structures cannot be located if you only have T&amp;T installed. You 
+also need to have one of the mods that T&amp;T is paired with. For a full list, 
+scroll down below (if I remember to add it...).
+
+&nbsp;
+5. Does Towns and Towers modify 
+existing vanilla structures?
+&nbsp;&nbsp;&nbsp;&nbsp; As of the latest 
+update, no. Only new structures are added.
+
+&nbsp;
+6. What about the 
+loot of these structures?
+&nbsp;&nbsp;&nbsp;&nbsp; The majority of 
+structures use vanilla loot tables for better mod compatibility (see the 
+Compatibility section below for more info), but they also use some custom loot 
+tables to better integrate said structures into the world. You will still find 
+pillager outpost loot in pillager outposts, profession chests in villages, as 
+well as bells, workstations, etc., but also new stuff like food, armor, and 
+other goodies.
+
+&nbsp;
+7. How can I report 
+bugs/issues/suggestions?
+&nbsp;&nbsp;&nbsp;&nbsp; Write them down below 
+in the comments and I’ll try to answer them as soon as possible and as best as 
+possible. I’m still relatively new to all of this, so excuse that.
+
+&nbsp;
+8. Can I include Towns and Towers 
+into my modpack?
+&nbsp;&nbsp;&nbsp;&nbsp; Sure, but make sure to 
+give credit and a link to our page, and make sure you don't include a modified 
+version of our mod.
+
+&nbsp;
+9. 1.16.5???
+&nbsp;&nbsp;&nbsp;&nbsp;
+
+https://www.youtube.com/watch?v=DTvrv4f3Yho
+&nbsp;
+Credits
+
+Kubek as the original author of Towns and Towers;
+William Wythers, ChoiceTheorem, Apollo, Robified and TelepathicGrunt for 
+being based;
+Various other creators and their builds for being a massive inspiration 
+(check out our Planet Minecraft page
+
+here for a full list)
+
+&nbsp;&nbsp;&nbsp;&nbsp;If you find any glitches, bugs or have any 
+other suggestions, please let us know. We'll have a bug report page soon 
+(hopefully).
+
+### Explorify
+Places to find. Server only. https://modrinth.com/mod/explorify
+
+*A simplistic, vanilla-friendly collection of new structures.*
+
+#### ⛺ About
+**Explorify** is a datapack that adds new structures to explore in your Minecraft world!  
+
+The structures don't only look fairly good (...as good as I can make them :p) but also hopefully fit the game thematically and structurally. They're not meant to be just some random houses, but new things that feel interesting yet familiar.  
+
+I hope you like them!
+
+#### 📦 Content
+For a list of structures see the gallery! I try to keep it up to date.
+
+#### 📝 Notes
+Fabric mod version requires **Fabric API**!
+
+If you want a config, install **Cristel Lib**. The mod is otherwise configurable using a datapack.
+
+This mod is still in development and new versions may differ. I may make any changes, including the removal of structures. While Minecraft can handle this and updating the mod will not corrupt your world, it's still best to make backups.
+
+### Exposure
+Exploring. Server and players. https://modrinth.com/mod/exposure
+
+*Camera mod with focus on process and aesthetics*
+
+#### Film photography mod
+
+Description in text form
+Camera
+
+- Operating the Camera is simple: load a Film Roll, open the Viewfinder,
+compose your shot and release the shutter.
+
+- Press/Hold Sneak when looking through Viewfinder to control Camera
+settings: Focal Length, Shutter Speed, Flash mode, Composition Guides.
+
+- Use the Camera while sneaking to open the Attachments window,
+where you'd be able to:
+    - Load a Film
+    - Equip the Flash (Redstone Lamp)
+    - Modify the Lens (Spyglass)
+    - Put a Filter on the lens (Glass Panes)
+
+Film
+
+- To capture an image you'll need to expose light-sensitive film.
+- You can use simpler black and white film or, more sophisticated
+and harder to make and process, color film.
+- Single film roll can fit 16 frames on it.
+- Developing is required to prepare film for printing.
+
+Lightroom
+
+- Photographs are printed with the help of a Lightroom block.
+- Negatives can be previewed before printing to help you choose the
+best exposure.
+- Black and white print requires Paper and Black Dye.
+Color print will require Cyan, Magenta and Yellow dyes on top of that.
+
+Photograph
+
+And finally, you have your Photograph - a captured moment in time!
+Now it's time to admire the result, hang it on the wall, share with
+friends, sell it to the National Geographic. The possibilities are endless.
+
+Wiki
+
+__Known incompatibilities:__
+
+- Optifine - known for causing problems with other mods. Use Sodium/Embeddium instead.
+- Visual Overhaul - crashes when opening camera controls - GitHub Issue
+- Exordium - causes issues and flickering when looking through viewfinder.
+- FastAnim (Fabric) - breaks player model animations with camera. Github Issue
+
+#### Enjoying the mod? Your support would allow me to continue working on it and on other mods!
+
+### Waystones
+Exploring. Server and players. https://modrinth.com/mod/waystones
+
+*Teleport from waystone to waystone or craft magical scrolls to warp.*
+
+This mod adds waystone blocks that the player can return to once they've been activated, either through a Warp Scroll, a rechargeable Warp Stone, or by using an existing waystone to hop from one to the other.
+
+It can be used in Survival Mode, for Adventure Maps or on Multiplayer Servers as an alternative to /warp and /home commands. Waystones can be made globally available for all players and a configurable inventory button can be set up to allow warping without any additional items.
+
+This mod requires Balm, which must be installed alongside the mod.
+
+On Minecraft 26.1 and above, it also requires Shogi, which powers the highly configurable warp requirements and many other rule-based configurations across my mods.
+
+#### 
+
+*   Craftable Waystones, Warp Plates and Warp Scrolls
+*   Teleporting from one place to another using Waystones
+*   Global Waystones for Community Hubs or Sharing with Friends
+*   Optional Teleport Button in your Inventory
+*   Waystone Structure in Villages
+
+Mod Showcase by Krzair
+
+#### 
+
+The Return Scroll and Warp Stone item icons included are by @JoeCreates and were publicly released under the CC-BY-SA 3.0 license here.
+
+### Xaero's Minimap
+Exploring. Players only. https://modrinth.com/mod/xaeros-minimap
+
+*Displays a map of the nearby world terrain, players, mobs, entities in the corner of your screen. Lets you create waypoints which help you find the locations you've marked.*
+
+#### Do not use XaeroPlus with this mod! It is not affiliated with me and causes critical untrackable bugs/crashes. It is also allegedly affiliated with a server griefing group, which can put your server builds at risk.
+
+Unlike many other minimap mods, Xaero's minimap keeps the aesthetic of vanilla Minecraft, which helps it be a more seamless addition to the game. It is also the first rotating square minimap for Minecraft. Among a wide variety of customization settings, there is an option for a circle-shaped minimap and a separate setting for locking the minimap's rotation (using a direction arrow instead). The minimap can display the surrounding entities, including players, mobs and items, as dots with a custom color or as icons (usually heads). In addition to the default compass directions, you can place your own&nbsp;waypoints that are visible both on the minimap and in the game world.&nbsp;Waypoints help you find previously visited locations or reach specific coordinates, with optional teleportation. The minimap can display the surrounding blocks above ground and below ground (cave mode). These are just some of the features of the mod while there are many more. Please read the "Minimap features" section below for a more complete list. For the purposes of following multiplayer server rules, there are 2 mod editions, full and fair-play, the latter being designed for fair PVP.&nbsp;This mod is mostly client-sided. Installing it on the server side is optional for some additional features like world identification.
+
+#### Follow me on Mastodon (Twitter alternative)?&nbsp;mas.to/@xaero96
+
+#### Support me on Patreon?&nbsp;patreon.com/xaero96
+
+Thank you!
+
+#### Features
+
+Look of vanilla Minecraft.
+Multiple minimap size options including automatic.&nbsp;
+Multiple zoom options.
+Two minimap shape options: square or circle.
+Runs&nbsp;smoother than a lot of minimap mods.
+Can be placed anywhere on the screen using the "Change Position" setting/screen. You can even shift it by 1 pixel if you so wish. Can be useful when playing with other UI mods.
+2 block color modes:&nbsp;Vanilla, which uses the colors of vanilla Minecraft maps and&nbsp;Accurate, which uses the colors of block textures and biomes. You can also enable biome colors for the Vanilla mode using a separate setting.
+A custom key binding (Z by default) to temporarily enlarge the minimap to take a better look around.&nbsp;All key bindings are in the vanilla controls menu.&nbsp;There are also settings for controlling the behavior of the minimap when it is enlarged, for example to center the minimap on the screen or to fully zoom out the minimap.
+Map shading customization with the "Terrain Depth" and "Terrain Slopes" settings.
+Compatible with&nbsp;Xaero's World Map. By default uses the map textures generated by the world map mod instead of generating its own. This improves performance when using both mods.
+Server-sided configs with an in-game UI screen that let you control in real time how players on your server are able to use the mod. You can base it on ranks/permission (xaero.minimap.enforced_server_profile). Supports FTB Ranks, Odyssey Roles, LuckPerms and general permission APIs.
+Option to limit your minimap access by binding it to an item required in your hotbar or to be equipped. For example, add minimapItemId:minecraft:compass anywhere in the config file to bind it to the compass item. This way the minimap will not be displayed unless you have the compass in your hotbar or equipped.
+Potion effects to control the usage of the minimap or some of its features for the players on your server/map. The following potion effects exist as of writing this: xaerominimap:no_minimap, xaerominimap:no_entity_radar, xaerominimap:no_waypoints, xaerominimap:no_cave_maps. The effects are of the neutral type by default, but you can also specify a harmful type by appending _harmful&nbsp;to the end of the effect ID, for example&nbsp;xaerominimap:no_entity_radar_harmful.
+Translated to a lot of languages.
+Option to&nbsp;lock north&nbsp;to stop the minimap from rotating and instead display the direction of your character with an arrow.
+Works both above and under ground thanks to the&nbsp;automatic cave mode. Cave mode should also activate inside buildings. You can choose the size of the "solid roof" above you that the mod searches for to activate cave mode. Roof size 3x3 and above should prevent cave mode activation when standing under log blocks while cutting wood.
+Waypoints. Practically an infinite amount. Can be teleported to (permission for teleportation chat command needed). Waypoints are rendered in the game world and displayed on the minimap. You can hide all or specific waypoints. Press&nbsp;B&nbsp;to create a new waypoint. Press&nbsp;U&nbsp;to list all the waypoints. In the waypoints list, you can add/edit a single or multiple waypoints, sort them, view waypoints from other sub-worlds/dimensions and much more.
+Local and global waypoints. To clear the screen from unnecessary waypoints you can create local waypoints that, unlike global ones, are affected by the "Max WP Draw Distance" option. This enables you to set a single global waypoint for a large area/region and multiple local ones in the area/region. Only the global waypoints will be visible when you are beyond the maximum draw distance.
+Waypoint sets.&nbsp;You can organize your waypoints by sorting them into sets. Your current set can be quickly switched with a key binding. All key bindings are in the vanilla controls menu.
+Waypoint sharing. You can share your waypoints in the game chat with players on the server. This is done from the waypoints list (press U).
+Deathpoints. An&nbsp;automatic skull-shaped waypoint&nbsp;is created&nbsp;on each death. Old deathpoints are converted to regular waypoints, which you can disable using the "Keep Old Deathpoints" setting.
+Displays chunk claims and ally players from the Open Parties and Claims mod.
+Togglable&nbsp;chunk grid. The chunk grid shows you where block chunks begin and end.&nbsp;
+Togglable&nbsp;slime chunks&nbsp;mode. The chunks where slimes can spawn are marked with a green overlay.
+Custom light overlay. You can setup a light overlay that will mark blocks with a custom color if they are within a custom light value range, which is block light from 0 to 7 by default. The default settings are meant for finding mob-spawnable blocks. You can use it for any purpose.
+Multi-world detection in multiplayer. If you install the minimap mod on the server side in addition to the client side, each server world should get a separate waypoints "sub-world". Otherwise a much less reliable world separation is used, which is based on the world spawnpoint. If you can't install the mod on the server side, it is recommended to turn off multi-world detection for servers that only have a single "world". You can do it through the Waypoints Menu (press U) -&gt; Options screen.
+Displays&nbsp;mobs&nbsp;on the map as&nbsp;yellow dots.&nbsp;Hostile and friendly&nbsp;mobs can be colored&nbsp;differently. Can also be displayed as icons/heads.&nbsp;Check the "Entity Radar" settings.
+Displays&nbsp;players&nbsp;on the map as&nbsp;white dots or player heads.&nbsp;Can also be displayed as icons/heads.&nbsp;Check the "Entity Radar" settings.
+Displays&nbsp;items&nbsp;on the map as&nbsp;red dots. Check the "Entity Radar" settings.
+Displays all the&nbsp;other entities&nbsp;such as arrows and item frames as&nbsp;purple dots.&nbsp;Different types of entities can be disabled in the settings.&nbsp;Check the "Entity Radar" settings.
+Options for displaying entity names on the minimap&nbsp;in the "Entity Radar" settings.
+Zoom in and out key bindings&nbsp;(I and O by default) to efficiently change the zoom level to fit your preference or use case.
+Coordinates&nbsp;under the minimap.
+Current biome name&nbsp;under the minimap. Disabled by default and needs to be enabled in the mod settings (press Y).
+
+(trimmed; full page: https://modrinth.com/mod/xaeros-minimap)
+
+### Xaero's World Map
+Exploring. Players only. https://modrinth.com/mod/xaeros-world-map
+
+*Adds a full screen world map which shows you what you have explored in the world. Works great together with Xaero's Minimap.*
+
+#### Do not use XaeroPlus with this mod! It is not affiliated with me and causes critical untrackable bugs/crashes. It is also allegedly affiliated with a server griefing group, which can put your server builds at risk.
+
+Xaero's World Map mod adds a self-writing fullscreen map to your Minecraft client. Works as a separate mod but is a lot better with Xaero's Minimap. The reason why it's available separately is to keep Xaero's Minimap as light-weight as possible. This mod is mostly client-sided. Installing it on the server side is optional for some additional features like world identification.
+The mod is still in development! Please report any bugs that you encounter or otherwise they probably won't get fixed.&nbsp;
+Make sure your world is optimized (Singleplayer - Edit - Optimize World) for the Minecraft version you're playing (repeat after every Minecraft update). It takes A LOT longer to generate singleplayer maps from unoptimized world saves.
+
+#### Follow me on Mastodon (Twitter alternative)?&nbsp;mas.to/@xaero96
+
+#### Support me on Patreon?&nbsp;patreon.com/xaero96
+
+Thank you!
+
+#### Features
+
+A self-writing world map (as opposed to manual paper maps). You can create multiple maps on the same server address and switch between them either manually or automatically.
+Works in Singleplayer, Multiplayer and on Realms.
+Intuitive interface. Open the map screen by&nbsp;pressing M. Move the map around with your mouse and zoom in/out using the&nbsp;mouse wheel, similar to Google Maps. All relevant controls are listed in a tooltip on the map screen and you can customize a lot of them.
+Optional automatic multiple world detection on servers.
+Server-sided configs with an in-game UI screen that let you control in real time how players on your server are able to use the mod. You can base it on ranks/permission (xaero.world_map.enforced_server_profile). Supports FTB Ranks, Odyssey Roles, LuckPerms and general permission APIs.
+Displays chunk claims and ally players from the Open Parties and Claims mod. Lets you claim or forceload chunks directly from the map.
+Resource pack support. Changing the resource packs causes the whole world map to regenerate.
+Cave dimensions support (for example the Nether).
+Optional vanilla maps mode, which makes the world map look like the vanilla paper maps.
+Terrain shading customization.
+"Footsteps" that show you your most recent path taken.
+Settings that can help improve the performance of the mod when necessary. Although in most cases the mod should perform great by default.
+Xaero's Minimap&nbsp;integration. The minimap mod will display chunks provided by the world map. The world map mod will display waypoints from the Xaero's Minimap mod. Also works with the&nbsp;Better PVP mod. You can create, edit and&nbsp;teleport to the waypoints&nbsp;without leaving the map interface.
+Potion effects to control the usage of the world map for the players on your server/map. The following potion effects exist as of writing this:&nbsp;xaeroworldmap:no_world_map.&nbsp;The effects are of the neutral type by default, but you can also specify a harmful type by appending&nbsp;_harmful&nbsp;to the end of the effect ID, for example&nbsp;xaeroworldmap:no_world_map_harmful.
+Since version 1.14.0&nbsp;of the mod, you can open an on-map waypoint menu by clicking the icon in the bottom right corner of the map screen. In the waypoint menu, you can see a list of all your map waypoints from the rendered sets, interact with them with the mouse cursor, filter them by name in a text field. The menu also lets you toggle the visibility of disabled waypoints, toggle rendering all sets and change the current waypoint set. Hovering over the waypoints in the menu also acts as hovering over them on the map: they are highlighted on the map and you can use the right-click or hover controls to interact with them.
+An option to export a map as a PNG image file. The mod tries to export the whole map, so it might not work, if the map is millions of blocks in length. I'm planning to give more options for exporting the map in the future!
+Option to limit your map access by binding it to an item required in your hotbar or to be equipped. For example, add&nbsp;mapItemId:minecraft:compass&nbsp;anywhere in the config file to bind it to the compass item. This way the map will not work unless you have the compass in your hotbar or equipped.&nbsp;
+
+Get Xaero's Minimap
+
+#### FAQ
+
+#### How do I restore pre 1.30 update Nether maps in multiplayer to be displayed in the "full" cave mode type?
+
+First, exit the server and locate the Minecraft game directory that you're using to play on the server. In the game directory, go into&nbsp;xaero/world-map/Multiplayer_[server_address]/DIM-1/[map_folder]. In older versions, xaero/world-map is simply XaeroWorldMap. If such doesn't exist already, create a folder called "caves", without the quotation marks, and go into it. Inside the caves folder, create a folder called "-2147483648", without the quotation marks, if such doesn't exist already. Go back into the folder that contains the "caves" folder and move all ".zip" files to the&nbsp;caves/-2147483648&nbsp;folder. Feel free to delete the cache folders or also move them with the ".zip" files.
+
+#### How do I set up cave mode to behave like it used to pre 1.30 before cave mode was introduced?
+
+You can fully achieve this only when using the normal version of the minimap or no minimap at all. The fair-play version of the minimap now disables world map cave mode in the Nether and you can't toggle that, so it won't be exactly like it used to be.
+If you have Nether map data from before 1.30, please start by moving it in the correct folder as explained under "How do I restore pre 1.30 update Nether maps in multiplayer to be displayed in the "full" cave mode type?" on this page.
+After you're done with that, join a world/server and open the world map settings. Locate "Default Cave Mode Type" and set it to OFF and then set "Legible Cave Maps" to ON. Next, open the world map screen and click the cave icon in the bottom left of the screen. In the menu that opens, set the "Cave Mode Top Y" to absolutely any number. If you are in the overworld, set the "Cave Mode Type" to OFF. When you are in the Nether later, set&nbsp;"Cave Mode Type" to Full. The cave mode type is stored per dimension, so you can set it to Full for any nether-like dimension and keep it on OFF for anything else. You can also switch between displaying below and above bedrock roof by toggling it.
+
+#### Why does right-click teleportation not work for me?
+
+The mod sends a chat command to teleport you to specific coordinates, which is _/tp @s x y z_ by default, so appropriate permission is necessary. The vanilla /tp command requires OP status (cheats enabled) but it's possible to have separate permissions for commands on a non-vanilla server with certain plugins installed. The used command can be changed in the world map settings with "Map Teleport Command". Non-vanilla teleportation commands often don't support the selectors such as @s, so you might have to remove it from the configured command. There is also an option called "Player Teleport Command" which is used when you right click tracked players (e.g. your party from Open Parties and Claims). Teleportation to waypoints uses its own setting in the minimap mod. You can read about it on the minimap description page under FAQ.
+
+#### How do I discover the map without manually walking?
+
+
+(trimmed; full page: https://modrinth.com/mod/xaeros-world-map)
+
+### Sophisticated Backpacks
+Quality of life. Server and players. https://modrinth.com/mod/sophisticated-backpacks
+
+*Yet another backpack mod this time with backpack you can place in world, color in different color combinations, upgrade with more inventory and enhance with many functional upgrades*
+
+**Sophisticated Backpacks** introduces upgradable and highly customizable backpacks designed for convenient portable storage. Backpacks come in multiple tiers, each offering increased capacity and support for more upgrades that enhance functionality. They can be worn by the player or placed in the world like a block, making them both functional and flexible. Backpack appearance can be personalized by applying a main color and an accent color, allowing for a unique and easily recognizable look.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+#### Backpack in Item Form  
+Backpacks can be opened directly using the **Open Backpack** key (**B** by default) or by right-clicking while held in hand. Their inventory can also be accessed from the player's inventory by hovering over them with the mouse and pressing the open key. When equipped in the chest slot, the backpack is rendered on the player. With Curios compatibility, it can also be worn and displayed when placed in the "Back" slot, providing an alternative way to carry it.
+
+#### Backpack in the World  
+Backpacks can be placed in the world by sneak-right-clicking on a block. Once placed, they can be accessed just like any other container. In block form, they also support automation — items can be inserted or extracted using hoppers, pipes, or other modded systems that interact with inventories. To pick the backpack back up, simply sneak-right-click it with an empty hand, or break it like any regular block to collect it as an item.
+
+#### Backpack Tiers  
+Backpacks can be upgraded through six tiers: Leather, Copper, Iron, Gold, Diamond, and Netherite. Each tier increases both the number of storage slots and the number of upgrade slots available, allowing players to enhance their backpacks to suit different needs and stages of gameplay
+
+#### Loot and Mob Spawning  
+Backpacks and some upgrades can occasionally be found in loot chests throughout the world. On rare occasions, mobs may spawn wearing backpacks, sometimes with a bit of loot inside, and sometimes even playing a tune when they appear.
+
+#### Backpack Coloring  
+Backpacks can be dyed in countless color combinations, allowing for both personalization and easy visual sorting.
+
+To dye a backpack, place it in a crafting grid along with dyes. The color mixing works similarly to leather armor, but with an added twist - backpacks support two colors: a main color and an accent color.  
+- Dyes placed **to the left** of the backpack in crafting grid apply to the **main color**.  
+- Dyes placed **to the right** apply to the **accent color**.  
+- Dyes placed in the **same column** as the backpack affect **both** colors.
+
+You can keep applying additional dyes to a backpack that already has colors, blending them with the existing ones to create even more combinations. To reset the colors, simply right-click the backpack on a water-filled cauldron to wash them off.
+
+Backpacks can also have colors applied using Sophisticated Storage’s Decoration Table.
+
+---
+*Want to play with friends or host your own world?  
+Rent a server from **Bisect Hosting** and support my mod development a bit while you're at it!  
+Use code **P3pp3rFly** for 25% off*
+
+---
+
+#### Upgrades
+
+#### Pickup Upgrade
+Automatically collects items into the backpack based on a configurable filter. When worn, items the player would normally pick up are sent directly into the backpack. When placed in the world, the backpack collects nearby items that come into contact with it.
+- The regular upgrade filters by item and provides 9 filter slots.  
+- The advanced upgrade offers 16 slots and supports filtering by item, mod, tag, NBT data, and damage values.
+- Additionally, it can be configured to only pick up items that already exist in the backpack, using its current contents as an additional filter.
+
+#### Magnet Upgrade
+Teleports nearby items directly into the backpack if they fall within range based on a configurable filter. When worn, items around the player are automatically collected into the backpack. When placed in the world, the backpack collects items from its surroundings in the same range.
+
+- The regular upgrade filters by item and provides 9 filter slots.  
+- The advanced upgrade offers a larger range and 16 filter slots, with support for filtering by item, mod, tag, NBT data, and damage values.
+- Can also collect experience orbs and convert them into experience fluid if a Tank Upgrade is present with available space.
+- Additionally, it can be configured to only teleport items that already exist in the backpack, using its current contents as an additional filter.
+
+#### Filter Upgrade
+Restricts which items can be inserted into or extracted from the backpack via automation.
+
+- The regular upgrade filters by item and provides 9 filter slots.  
+- The advanced upgrade offers 16 filter slots and supports filtering by item, mod, tag, NBT data, and damage values.
+- Additionally, it can be configured to only allow transfer of items that already exist in the backpack, using its current contents as an additional filter.
+
+#### Void Upgrade  
+Automatically destroys items that match its filter criteria, preventing unwanted items from accumulating.
+
+- The regular upgrade filters by item and provides 9 filter slots.  
+- The advanced upgrade offers 16 filter slots and supports filtering by item, mod, tag, NBT data, and damage values.  
+- A configurable option controls whether items inserted manually through the backpack’s GUI are voided—allowing a stack to be added and kept, while still voiding any additional items inserted with automation. 
+- Another option allows voiding only when a slot overflows, ensuring at least one stack of the filtered item is retained before excess is destroyed.
+
+#### Compacting Upgrade  
+Automatically compacts items using 2×2 and 3×3 crafting recipes - commonly used for resources like coal, redstone, and similar materials.
+
+- The regular upgrade has 9 filter slots and supports only 2×2 recipes.  
+- The advanced upgrade supports both 2×2 and 3×3 recipes and has 16 filter slots.  
+- A configurable option controls whether compacting occurs only for items inserted through automation, or also when added manually via the backpack’s GUI.  
+- Another option allows compacting of items that cannot be uncrafted, which is disabled by default to prevent irreversible conversions.
+
+#### Feeding Upgrade  
+Automatically feeds the player using food stored in the backpack when they become hungry.
+
+- Includes filters to control which food items can be used—useful for avoiding items with negative effects like rotten flesh.  
+- The advanced upgrade offers more precise control, including a setting that defines how much hunger must be missing relative to the food's hunger value before feeding occurs, and an option to feed immediately when the player is hurt.
+
+#### Smelting / Smoking / Blasting Upgrades  
+Adds furnace-like functionality to the backpack, with an optional automated variant.
+
+- The regular upgrade functions like a standard furnace, requiring manual input and output.  
+- The automated version automatically pulls in fuel and items to smelt, and pushes finished items back into the backpack.  
+- Includes filters for both fuel and smeltable items.  
+- Smoking and Blasting upgrades behave similarly but operate at double the base speed and only accept items valid for vanilla smokers or blast furnaces.
+
+#### Crafting Upgrade  
+Provides a built-in crafting grid accessible from the backpack’s upgrade tab.
+
+- Keeps items in the grid even when the backpack is closed.  
+- Integrates with Crafting Tweaks for enhanced usability.  
+- Supports recipe filling via JEI, REI, and EMI.  
+- Includes performance optimizations that make crafting faster and less demanding on servers than using a vanilla crafting table.
+
+#### Stonecutter Upgrade  
+Provides access to a built-in stonecutter through the backpack’s upgrade tab.
+
+- Remembers the last recipe used.  
+
+(trimmed; full page: https://modrinth.com/mod/sophisticated-backpacks)
+
+### GraveStone Mod
+Quality of life. Server and players. https://modrinth.com/mod/gravestone-mod
+
+*Places a gravestone with your inventory items inside when you die*
+
+#### Basic Functionality
+Every time you die, a grave is placed at your position.
+To retrieve your items just break the grave.
+There is also a config option to get your items back by sneaking on the grave (1.16.3+ only).
+
+When you right-click the grave it will show information regarding the death of the player.
+
+#### Sorting (1.16.3+)
+Since version 1.16.3-2.0.0 the grave is now able to store your items back into their original slots.
+
+#### The Obituary
+Everytime you die you get an obituary. If you don't want that you can disable it in the config.
+
+It contains:
+
+- The name of the player
+- The dimension the player died in
+- The date the player died
+- The coordinates where the player died
+- An image of the player with its equipment at the time of death
+- A list of every item the player had when he died
+
+If you don't want to keep the obituary after you recovered your items, you can enable the automatic removal in the config.
+
+#### Naming the Grave
+If you break the grave with silk touch, you get it dropped as an item.
+You can also craft graves.
+
+Naming the grave in an anvil, allows you to have custom text displayed on your grave.
+
+#### Customization
+There are several things you can change in the configs:
+
+- The color of the text on the grave
+- If the skull on the grave should be rendered
+- Whether you want to get the obituary on death
+- The blocks that can get replaced by a grave
+- If the death note should get removed form the players inventory when breaking a grave
+- If only the owners of the grave should be able to break it
+- If a ghost of the player should spawn when breaking the grave
+- If the ghost should be friendly and defend the player or if it should attack the player
+- If the grave should get broken when sneaking on the grave
+- If the items should get sorted back into their original slots when breaking the grave
+
+#### Recovering Lost Items (1.16.3+)
+If you somehow lost your items you can recover them with the recover command.
+
+The syntax is `/restore   `.
+
+The parameter `player` is the player whose inventory should get restored.
+
+The parameter `death_id` is the ID of the death. You can find it out by enabling advanced tooltips (F3 + H) and opening the obituary. The death ID also gets written into the logs if a grave couldn't get placed.
+
+The last parameter defines if you want to get the players inventory replaced (Overwritten) or added (Just adds the items to the players existing inventory).
+
+You can also get a pre made restore command by sneaking and right-clicking the obituary as an admin.
+
+#### Edge Cases
+If you die inside a block, the grave is placed at the next empty space above your location. If there is no free block above your position, or you are above the build limit, your items drop as usual.
+
+If you fall into the void, the grave is placed at the lowest point in the world where blocks can be placed. If there is no free space it will get placed at the next free spot above.
+
+### Carry On
+Quality of life. Server and players. https://modrinth.com/mod/carry-on
+
+*Carry On allows you to pick up Tile Entities and Mobs and carry them around!*
+
+Ever wonder why you can carry a stack of 64 empty chests in your pocket, but you can’t move a filled one with your bare hands? Well, wonder no more!
+
+Carry On is a simple mod that improves game interaction by allowing players to pick up, carry, and place single block Tile Entities (such as Chests, Furnaces, Droppers, Spawners, and your favorite machines from other Tech Mods) using only their empty hands. No items (or pickaxes) required. States, meta data, inventory and NBT data are retained. It also allows you to carry around smaller mobs!
+
+**How it Works:**
+
+- Shift (can be rebound) + Right-Click (with Empty Hands) on any Tile Entity or mob to lift and carry
+- Right-Click to place
+
+**Other features:**
+
+- Works with single block Tile Entities from any mod (yes, tech mods too)
+- Works with all entities (no hostile mobs in survival mode, configurable)
+- Entities can be stacked on each other (only smaller entities on top of larger ones)
+- Respects the ‘lock’ functionality so Tile Entities cannot be stolen
+- Powerful config allows you to blacklist entire mods or specific blocks, and additional customization
+- Players can only carry one Tile Entity or Mob at a time, and are prevented from other actions when carrying
+- Carrying a Tile Entity or Mob slows the player. Items with fuller inventories and larger mobs will cause additional slowness
+- Advanced scripting for modpack creators. Wiki here.
+- If you can't place down a picked up block, you can remove it from your inventory with /carryon clear
+- Players can also be carried
+
+**Config Options:**
+
+- Carry On provides a powerful config file, wiki here
+- Specific blocks or entire mods can be blacklisted
+- An option to carry standard blocks (e.g., Dirt) can be enabled (Default = Off)
+
+### RightClickHarvest
+Quality of life. Server only. https://modrinth.com/mod/rightclickharvest
+
+*Allows you to harvest crops with right click*
+
+RightClickHarvest is a mod for Fabric, Forge, and NeoForge that allows harvesting crops and plants with just a right click.
+
+- Right click to harvest crops, replanting the seeds automatically.
+- Harvest all vanilla crops, including cocoa beans, cactus, sugar cane, and more.
+- Enchant your hoe with fortune to get a higher yield.
+- Harvest 99.9% of modded crops without extra configuration.
+- Configure if a hoe is required and whether harvesting uses hunger points.
+- Configure whether higher tier hoes harvest in a larger radius.
+
+Config
+
+- **Require Hoe**: whether a hoe is required to harvest crops (_default: false_).
+- **Harvest in Radius**: whether to harvest crops in a bigger radius as the 'tier' of hoe used increases (_default: true_).
+- **Hunger Level**: the amount of hunger to require when harvesting, or none (_default: none_).
+- **Experience Type**: whether to consume or reward XP points for harvesting (_default: none_).
+- **Show Server Warning**: whether to display a warning when connecting to a server which does not have RightClickHarvest installed, as the mod will not work (_default: true_).
+
+There are also a number of block and item tags available to customise the mod's behaviour, documented here.
+
+FAQ
+
+- **Does this work client-side?** No, RightClickHarvest **must** be installed on the server and can **optionally** be installed on the client.
+- **How do I configure the mod?** On Fabric, make sure ModMenu is installed. From there, you can simply access the config through the mods menu on both platforms. For servers, edit `config/rightclickharvest.json5`.
+- **The mod isn't working.** The most common issue is that **Require Hoe** is set to `true` in the config, meaning that you have to be holding a hoe to harvest crops.
+- **Can you update to [version]?** The versions I currently support for all of my mods are documented here. If the version you want is not listed, the answer is probably no.
+- **How do I make the mod work with crops from Supplementaries?** A compatibility mod is available: Curseforge, Modrinth
+- **What are the dependencies of this mod?** Architectury API and JamLib are required, as well as Fabric API on Fabric.
+
+For any questions not listed above, please join the Discord by clicking on the banner below.
+
+Please report any bugs to the GitHub page.
+
+### AppleSkin
+Quality of life. Server and players. https://modrinth.com/mod/appleskin
+
+*Food/hunger-related HUD improvements*
+
+Adds various food-related HUD improvements. This is a mostly client-side mod, but it needs to be on the server in order to display accurate saturation/exhaustion values on the client.
+
+---
+
+*Note: AppleSkin provides information about some mechanics that are invisible by default (it does not add or change any mechanics). To read about Minecraft's exhaustion and saturation mechanics, see the Minecraft wiki article on Hunger*
+
+---
+
+#### Features
+
+* Adds food value information to tooltips:
+
+* Adds a visualization of saturation and exhaustion to the HUD:
+
+* Adds a visualization of potential hunger/saturation restored while holding food:
+
+* Adds a visualization of potential health restored while holding food:
+
+* Adds hunger/saturation/exhaustion info to the debug overlay (F3)
+* Syncs the value of saturation and exhaustion to the client.
+
+---
+
+#### Misc
+You are welcome to add this mod to any modpack you'd like.
+
+---
+
+#### Use on vanilla servers
+
+One of the following plugins can be used to get the saturation/exhaustion to work when connecting to vanilla Minecraft servers:
+
+- https://github.com/Siebrenvde/AppleSkinSpigot
+- https://github.com/jmattingley23/AppleSkinSpigot
+- https://www.curseforge.com/minecraft/bukkit-plugins/paperapple
+
+### Jade 🔍
+Quality of life. Server and players. https://modrinth.com/mod/jade
+
+*Shows information about what you are looking at. (Hwyla/Waila fork for Minecraft 1.16+)*
+
+#### Jade 🔍
+
+Jade is the information HUD mod - Hwyla/Waila for modern Minecraft versions. Designed for better user experience and API.
+
+Jade can be installed only on the client side. But many features require Jade on the server side. (item storage, brewing stand fuel amount, bees in beehive...)
+
+**For mod integration, try Jade Addons: NeoForge  Fabric**
+
+#### Keys (default):
+
+ - Keypad 0: Open configuration screen
+ - Keypad 1: Toggle overlay
+ - Keypad 2: Toggle liquid display
+ - Keypad 3: Show recipes (Requires JEI)
+ - Keypad 4: Show uses (Requires JEI)
+ - Keypad 5: Narrate target
+
+#### Notable changes compared to Hwyla:
+
+ - API re-design
+ - More vanilla addons
+ - Higher configurability
+ - Better accessibility
+
+As required by the original project Hwyla, Jade utilizes the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) license.
+
+### Just Enough Items (JEI)
+Quality of life. Players only. https://modrinth.com/mod/jei
+
+*View Items and Recipes*
+
+#### Just Enough Items
+JEI is an item and recipe viewing mod for Minecraft, built from the ground up for stability and performance.
+
+#### Controls
+
+#### Inventory:
+*(Minecraft Options -> Controls)*
+
+Show **R**ecipes: *Hover over item + R*  
+Show **U**ses: *Hover over item + U*  
+Toggle Item List **O**verlay: *Control + O*  
+
+#### Item List:
+Show Recipes: *Click Item or type R*  
+Show Uses: *Right-Click Item or type U*  
+Next/Previous page: *Scroll Wheel*  
+
+#### Search:
+Select Search Bar: *Click or Control + F*  
+Clear Search: *Right Click*  
+Previous Search: *Up Arrow * 
+Search by Mod Name: *Type @ in front of a word (@thaum)*  
+Multiple terms work together *(wand @thaum)*  
+
+Exclude search terms: *Type - in front of a word (@thaum -wand)*  
+
+Search terms that have spaces in them: *Type "" around the words ("two words")*
+
+#### Recipe View:
+Next/Previous page: *Scroll Wheel*  
+Show all Recipes: *Click the recipe category's name*  
+Move items into crafting area: *Click the [+] button. Shift-Click to move multiple sets of items.*  
+
+View advanced controls
+
+#### Advanced Search:
+Search by Tooltip Only: *Type # in front of a word*  
+Search by OreDict name: *Type $ in front of a word*  
+Search by Creative Tab: *Type % in front of a word*  
+Multiple Searches: *Separate terms with | characters, like "wrench|hammer"*  
+
+#### With Cheat Mode Active:
+Get a full stack of Items: *Click Item*  
+Get one Item: *Right-Click Item*  
+Delete Item: *Drop an Item into the Item List*  
+
+#### With Item List Edit Mode Active: 
+*(These controls are shown in-game on the item tooltip)*
+
+Hide Item: *Control-Click Item*  
+Hide Items and Sub-Items: *Control-Right-Click Item*  
+Hide all Items from a mod: *Control-Shift-Click Item*
+
+#### FAQ
+#### Can I include JEI in my mod pack?
+Of course!
+
+#### Can JEI run client-only, or with a vanilla server?
+[1.21.1 or lower] Yes, with some features disabled:
+- The "Move items into crafting area" [+] buttons.
+- Cheating in items that have lots of NBT data.
+- Deleting items.
+
+[1.21.2+] Since Minecraft 1.21.2, recipes are stored on the server and not the client. Please install JEI and NeoForge/Fabric on the server to sync recipes to the client.
+
+#### Where can I find the ___ feature from NEI?
+
+The chart here shows which mods support each feature.
+
+#### I have an issue / bug / crash / report / request, where can I send it?
+JEI Github Issues Page
+
+#### Support
+Become a patron on Patreon
+
+### Mouse Tweaks
+Quality of life. Players only. https://modrinth.com/mod/mouse-tweaks
+
+*Enhances inventory management by adding various functions to the mouse buttons. *
+
+Mouse Tweaks replaces the standard RMB dragging mechanic, adds two new LMB dragging mechanics and an ability to quickly move items with the scroll wheel.
+
+#### Installation
+
+1. Install a compatible mod loader:
+    - 1.16.5 and later: install Minecraft Forge or Fabric.
+    - 1.14.4 and later: install Minecraft Forge.
+    - 1.12.2 and earlier: install either Minecraft Forge or LiteLoader (or both).
+2. Put the Mouse Tweaks jar-file into the mods folder in your .minecraft directory.
+
+Mouse Tweaks is purely client-side. There is no server-side component.
+
+#### Extras
+
+**Mouse Tweaks API**
+
+Configuration file: `.minecraft/config/MouseTweaks.cfg`
+
+#### Tweaks
+
+#### RMB Tweak
+
+Very similar to the standard RMB dragging mechanic, with one difference: if you drag over a slot multiple times, an item will be put there multiple times. Replaces the standard mechanic if enabled.
+
+**Configuration setting:** `RMBTweak=1`
+
+Hold your right mouse button:
+
+Drag your mouse around the crafting grid:
+
+You can drag your mouse on top of existing items:
+
+#### LMB Tweak (with item)
+
+Lets you quickly pick up or move items of the same type.
+
+**Configuration setting:** `LMBTweakWithItem=1`
+
+Hold your left mouse button to pick up an item:
+
+Drag your mouse across the inventory. Items of the same type will be picked up:
+
+Hold shift and drag. Items of the same type will get "shift-clicked":
+
+#### LMB Tweak (without item)
+
+Quickly move items into another inventory.
+
+**Configuration setting:** `LMBTweakWithoutItem=1`
+
+Hold shift, then hold your left mouse button:
+
+*(Mouse cursor is not visible for some reason)*
+
+Drag your mouse across the inventory. Items will get "shift-clicked":
+
+*(Mouse cursor is not visible for some reason)*
+
+#### Wheel Tweak
+
+Scroll to quickly move items between inventories. When you scroll down on an item stack, its items will be moved one by one. When you scroll up, items will be moved into it from another inventory.
+
+**Configuration setting:** `WheelTweak=1`
+
+**Configuration setting:** `WheelSearchOrder=1`
+
+When you scroll up, the mod will search for items from last to first (when this is set to 1) or from first to last (when this is set to 0).
+
+**Configuration setting:** `WheelScrollDirection=0`
+
+Set this to 1 to invert the default scroll actions. So, when set to 1, scrolling down will pull the items and scrolling up will push the items.
+
+Set this to 2 to enable the inventory position aware scrolling. Scrolling up will push the items into the other inventory if it's above the selected slot, or pull items from the other inventory if it's below the selected slot. Vice versa for scrolling down.
+
+#### Obsolete / Removed Settings
+
+These settings existed in older Mouse Tweaks versions but were removed since.
+
+**Configuration setting:** `OnTickMethodOrder=Forge, LiteLoader`
+
+Mouse Tweaks can use multiple APIs for an OnTick method that it requires. You can use this setting to control the API it prefers. This shouldn't really matter at all. If a method isn't supported (for example, you don't have the API installed) the mod will proceed to check the next ones.
+
+**Configuration setting:** `ScrollHandling=0`
+
+Toggles between "smooth scrolling, minor issues" (0) and "non-smooth scrolling, no issues" (1). When set to smooth scrolling, minor issues may be experienced such as scrolling "through" JEI or other mods. When set to non-smooth scrolling, those issues will not happen, but the scrolling will be a little non-smooth. Non-smooth scrolling works only with the Forge OnTick method.
+
+This option is set to smooth scrolling by default because the aforementioned issues require rather specific conditions to trigger and aren't very impactful, while scrolling items is something you do all the time and want the experience to be as good as possible.
+
+#### Compatibility
+
+Mouse Tweaks is compatible with everything based on `GuiContainer` (as long as the behavior isn't changed too much).
+
+If your GUI isn't based on `GuiContainer`, or if you want to improve compatibility (making Mouse Tweaks ignore some slot, for example), take a look at the API documentation.
+
+#### Modpacks
+
+Feel free to include Mouse Tweaks in modpacks.
+
+### Inventory Profiles Next
+Quality of life. Players only. https://modrinth.com/mod/inventory-profiles-next
+
+*Take control over your inventory. Sort. Move matching Items. Throw all. Locked slots. Gear sets! And much more.*
+
+This mod will:
+
+- Help you keep your inventory sorted
+- Replace your quasi-broken tool
+- Dump everything in that chest with one click
+- Move the items you have that are also already in the chest&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+- Lock item slots in place so that sorting ignores them
+- Keep locked slots empty
+- Allow you to press R+C to set your shortcuts
+- Be pure client-side, so that it works everywhere
+
+Join us on Discord
+
+This mod **IS NOT** drop in replacement of **Inventory Tweaks**
+
+- It is not possible to make **Inventory Profiles Next** work as **Inventory Tweaks**
+- If you come from **Inventory Tweaks** you will need to learn how to use **Inventory Profiles Next**
+- If you can't do the above you can use InvTweaks Emu for IPN to emulate
+some shortcuts "Inventory Tweaks" used.
+
+#### Like the mod? Consider buying me a coffee.
+
+#### How-To
+
+#### Dependencies
+
+#### Fabric
+* Fabric API
+* Fabric Language Kotlin
+* libIPN
+* Mod Menu
+
+#### Forge
+* Kotlin For Forge
+* libIPN
+
+#### WARNING
+
+Due to multiple Quilt specific crashes and one item duplication Quilt support is now defined as fallows:
+
+```
+This mod will work on Quilt using the offered Fabric compatibility.
+Any problems that are not reproducible on Fabric will be addressed with very low priority.
+```
+
+#### Contributing
+
+If something doesn't work, please file an issue here
+
+If you speak another language and would like to help to translate it, you can do so here
+
+If you're a Kotlin developer and want to contribute, please see the source
+
+#### License
+
+This mod is distributed under AGPL v3 license
+
+### Controlling
+Quality of life. Players only. https://modrinth.com/mod/controlling
+
+*Adds a search bar to the Key-Bindings menu*
+
+Adds the ability to search for keybinds using their name in the KeyBinding menu, this allows players to easily find a key binding in the menu.
+Adds a button that will only show KeyBindings that conflict with each other, which makes it easier to fix them.
+
+You also have the ability to see what keys are available to be bound.
+Here is an example for 1.16 and above:
+
+and here is an example for 1.10.2, note that you press the Left Control key to activate the screen:
+
+If you would like to support me in my modding endeavors, you can become a patron via &nbsp;Patreon.
+
+It is fine to use this mod in a modpack! Just don't ask me about it!
+
+**This project is sponsored by Nodecraft. Use code JARED for 30% off your first month of service!**
+
+### Distant Horizons
+Looks and sound. Server and players. https://modrinth.com/mod/distanthorizons
+
+*Massively increase render distance without harming performance.*
+
+Distant Horizons allows you to achieve extreme (256+) chunk render distances at a low performance cost. 
+
+Now you can finally enjoy that mountain top lookout tower.
+
+####  This photo was taken with a Minecraft render distance of 8 and a mod distance of 512. 
+
+#### FAQ:
+
+#### **Q: Forge or Fabric?** 
+
+A: MC 1.20.6 and newer - NeoForge and Fabric are both in the same jar. 
+
+MC 1.20.4 and older - Forge and Fabric are both in the same jar. 
+
+#### **Q: Shaders?** 
+
+A: Yes, but only with certain shaders. 
+
+- Optifine: DH partially works with forward rendered shaders.
+- Iris (and equivalent ports): DH 2.1.0+ only works with Iris 1.7+ and only with shaders built with DH support in mind. 
+  - DH 2.0 and older don't work with Iris.
+
+#### **Q: Does this work with player created structures?** 
+
+A: Yes.
+
+#### **Q: Does this render using my GPU?** 
+
+A: Yes. 
+
+Distant Horizons uses OpenGL or Vulkan for graphics rendering.
+
+#### **Q: Is there multiplayer support?** 
+
+A: Yes
+
+**client side only:** 
+
+If you only have DH installed on your client LODs will be saved between sessions, although you have to explore the world to load them.
+
+**Server and Client:** 
+
+If DH is installed on the server and client, LODs will automatically be sent to each connected user that has DH installed and has `Distant Generation Enabled` set to true, disabling distant generation on the server will prevent LODs from being sent to the users.
+
+#### **Q: My game is stuttering, help!** 
+
+A: Try each of the following steps:
+1. Use a concurrent garbage collector like ZGC for Java 21+ or Shenandoah for Java 8-17
+   - This can be done via your JVM arguments (args)
+2. Increase Minecraft's allocated RAM
+   - For CPUs with 4-8 cores: try allocating 6-8 GB
+   - For CPUs with 10+ cores: try allocating 12-16 GB
+3. Lower DH's CPU load in the DH config menu
+4. Disabling DH's "Distant Generation" in the DH config menu
+5. Lower DH's "Graphics Preset" in the DH config menu
+
+#### **Q: Where can I download the Bukkit plugin?** 
+
+A: The bukkit plugin has its own separate download page: 
+
+https://modrinth.com/plugin/distant-horizons-support
+
+#### Extended FAQ:
+
+#### Discord:
+Join our Discord for news, updates, and help: 
+
+discord.com/invite/xAB8G4cENx
+
+#### Support us:
+
+If you want to help with development, join our discord and let us know!
+
+Otherwise, if you can't help with development but still want to support Distant Horizons, check out our donation page: 
+
+ko-fi.com/distanthorizons
+
+### Iris Shaders
+Looks and sound. Players only. https://modrinth.com/mod/iris
+
+*A modern shader pack loader for Minecraft intended to be compatible with existing OptiFine shader packs*
+
+#### Links
+
+* **Visit our website for downloads and pretty screenshots!**
+* **Visit the shaders section to find shader packs!**
+* Visit our Discord server to chat about the mod and get support! It's also a great place to get development updates right as they're happening.
+* Visit the developer documentation for information on developing, building, and contributing to Iris!
+
+#### Installation
+
+You can find a guide to installation here.
+
+#### FAQ
+
+- Find answers to frequently asked questions on our FAQ page.
+- Iris supports almost all shaderpacks, but a list of unsupported shaderpacks is available here.
+- A list of unfixable limitations in Iris is available here.
+
+#### More Info
+
+More info can be found on our README.
+
+### Sound Physics Remastered
+Looks and sound. Players only. https://modrinth.com/mod/sound-physics-remastered
+
+*A Minecraft mod that provides realistic sound attenuation, reverberation, and absorption through blocks.*
+
+#### Sound Physics Remastered
+
+> This is a fork of Sound Physics Fabric by vlad2305m which is a fork of Sound Physics by Sonic Ether.
+
+A Minecraft mod that provides realistic sound attenuation, reverberation, and absorption through blocks.
+
+Optimized for the use with Simple Voice Chat 2.X.X.
+
+#### Requirements
+This mod does not require any dependencies, but it is recommended to use the following:
+
+**Fabric**
+
+- ModMenu
+- ClothConfig
+
+**Forge**
+
+- ClothConfig
+
+---
+
+#### Changes to the Original Mod
+
+**Improvements**
+
+- Improved sound processing performance by a factor of 10
+- Optimized for Simple Voice Chat
+- Ported the mod to Forge
+- Improved configuration UI
+- Made Cloth Config optional
+- Tweaked default config values
+- Added reflectivity to the config GUI
+- Added occlusion variation
+- Added block occlusion factor config
+- Added debug sound bounce rendering
+- Added debug sound occlusion rendering
+
+**Bugfixes**
+
+- Fixed sounds not bouncing more than once
+- Fixed sound bouncing using an excessive amount of performance, despite not working at all
+- Fixed direction evaluation not taking sound source and primary bounces into account
+- Fixed sound allowance not working for `/playsound` command
+- Fixed unmapped field names in the reflectivity config
+- Fixed sound processing using player position instead of camera position
+
+### AmbientSounds
+Looks and sound. Players only. https://modrinth.com/mod/ambientsounds
+
+*#listentonature*
+
+**Requires CreativeCore**
+
+Adds a rich ambience to the minecraft world. It supports custom engines and works well with mods world gen mods.
+
+Use /cmdclientconfig to access the config menu.
+
+Use /ambient-debug to see which sounds are playing (especially provide this information if you run into any issues)
+
+Use the promo code teamcreative to get 25% off the first month on any of the gaming servers!
+
+### Particle Rain
+Looks and sound. Players only. https://modrinth.com/mod/particle-rain
+
+*Replaces weather with prettier particle effects*
+
+**Particle Rain** replaces the default weather with prettier particle effects, and adds some additional fog, wind,  and sandstorm weather effects. You can disable, add, or customise weather effects with the in-game config menu.
+
+Fabric versions require Fabric API.
+
+For **config**, use command `/particlerain`  or your loader's mod list menu
+
+For common **mod compatibility** issues, see here.
+
+Video: (outdated, see gallery instead)  
+https://www.youtube-nocookie.com/embed/oan4xH5RvH0
+
+#### Rain Particles
+Falls at an angle, blown by wind.
+
+During stormy weather the wind is stronger and the rain looks more dense.
+
+#### Snow Particles
+Rotate slowly as they fall. Not strongly affected by wind, retaining the serene quality of Vanilla's snow whlie being less visually cluttered. Has a heavy variant during storms just like rain.
+
+#### Sandstorms
+Dust and shrubs blow through deserts and other dry biomes.
+
+Dust matches the color of the block below, allowing for a range of biomes to be supported without additional configuration, including ones added by other mods.
+
+#### Fog
+Appears in biomes tagged as `#c:is_spooky` / `#c:is_wet`. This is configurable.
+
+Sometimes fog will appear after rain. This too is configurable.
+
+#### Water Ripples
+Appears when rain falls onto water. Will match the resolution of your resource pack.
+
+#### Water Streaks
+Appears when rain hits a wall made of a hard material. (can be configured to appear on any block)
+
+#### Biome Tint
+Modded biomes that have a strong tint will also affect rain and other water particles.
+
+#### Configuration & Custom Effects
+You can create all kinds of atmospheric particle effects for specific blocks and biomes or edit the existing effects using the built in configuration menu.
+
+Access the menu via the command `/particlerain` or through the mod menu.
+
+#### ~~Puddles~~
+Puddles feature has been moved to its own mod: https://modrinth.com/mod/puddles-floods/
+
+Mod compatibility notes
+
+    Name
+    Issue
+    Solution
+
+    Async Particles
+    [usually compatible]
+    Please make sure you are using the latest version of async particles
+
+    Shader packs
+    Shader pack support is dependent on the individual shader pack. Iris does not support PBR on particles.
+    The recommended shader pack is BSL (toon) or Photon (realistic). Rain's blue tint can be toggled in Particle Rain's compatibility settings.
+
+    Serene Seasons & similar mods
+    Rain in deserts
+    This is typically a feature of mods that add seasons, not a bug or incompatibility.
+
+    Particull
+    Weather effects missing
+    ¯\_(ツ)_/¯ Remove Particull
+
+    Particle Core
+    Flickering or disappearing effects
+    In particle core's config, set culling mode to bounding box or add particles to the blacklist.
+
+    Particle Tweaks
+    crash in Minecraft 1.20
+    use particle tweaks 1.1.1 instead of the latest version.
+
+    Complementary & Astrocraft
+    Black sun
+    Disable 'Sun/Moon during rain' in Complementary's settings
+
+    Eureka helms
+    Eureka helms sometimes breaks random number generation, causing incorrectly placed effects in some scenarios.
+    ¯\_(ツ)_/¯
+
+    Sable
+    Particles get stuck to physics objects
+    I'll fix it at some point
+
+Please check for or submit an issue if you run into other problems!
+
+#### Resource pack support
+Particle Rain generates its snow and rain textures using the game's weather textures, so it remains compatible with resource packs without them needing to include extra particle textures.
+
+#### Including custom weather effects
+Resource packs can include custom weather effects, or override existing effects, by providing a file at 
+`assets/particlerain/particles.json`. See here the default version of this file.
+
+Particle effects can use any texture provided in the particles folder in your pack (or in other mods and packs).
+
+You can create or edit particles with the in-game menu, and copy-paste the `particles.json` from 
+`config/particlerain` into your resource pack once you're done!
+
+### Sodium
+Performance. Players only. https://modrinth.com/mod/sodium
+
+*A high-performance rendering engine replacement for Minecraft, which greatly improves frame rates and reduces micro-stutter.*
+
+**This mod is the result of thousands of hours of development, and is made possible thanks to players like you.** If you would like to show a token of your appreciation for my work, and help support the development of Sodium in the process, then consider buying me a coffee.
+
+---
+
+Sodium is a powerful optimization mod for the Minecraft client, which greatly improves frame rates and micro-stutter, while fixing many graphical issues in Minecraft.
+
+Unlike other rendering-focused mods, it boasts wide compatibility with the wider modding ecosystem. And it does so without compromising on how the game looks, giving you that authentic block game feel.
+
+📥 Installation Guide
+
+Sodium is available for multiple mod loaders, but we recommend using Fabric Loader for the most simple and lightweight experience. If you are using a third-party launcher, it probably has built-in functionality to automatically install mod loaders. Once you have installed your mod loader, you can simply place Sodium into your _mods folder_ like anything else.
+
+**Not sure if you installed the mod correctly?** Check your _Video Settings_ screen in Minecraft, which should show our new and improved user interface for changing settings.
+
+**Not sure how to configure the mod?** Don't worry, you probably don't need to. By default, Sodium will enable all optimizations which are supported on your system, giving you the best experience possible. You should generally only change video settings related to performance and other advanced features if you are experiencing issues.
+
+**Need even more performance?** By design, Sodium only optimizes the rendering code of Minecraft. You should also install our other mods, such as Lithium (for MC 1.15+) and Phosphor (for MC <1.19), to optimize the other parts of your game. This is done so that players can pick and choose which mods they want to use, but we generally recommend using our entire collection.
+
+✅ Hardware Compatibility
+
+**Android devices (and some Windows-on-ARM devices) which use OpenGL translation layers (such as GL4ES, ANGLE, GLonD3D12 etc) are not supported and will have severe performance issues.**
+
+We only provide official support for desktop graphics cards which have up-to-date drivers compatible with OpenGL 4.5 or newer. Most graphics cards released in the past 12 years will meet these requirements, including the following:
+
+- INTEL HD Graphics 500 Series (Skylake) or newer
+- NVIDIA GeForce 400 Series (Fermi) or newer
+- AMD Radeon HD 7000 Series (GCN 1) or newer
+
+**Nearly all desktop graphics cards that are already compatible with Minecraft (which requires OpenGL 3.3) should also work with Sodium.** But our team cannot ensure compatibility or provide support for older graphics cards, and they may not work with future versions of Sodium.
+
+**If you are running into problems, you should make sure that your graphics drivers are up-to-date.** Out-of-date graphics drivers are often the reason for most crashes, rendering bugs, and performance issues.
+
+#### 🐛 How to Report Issues
+
+Please use the issue tracker linked at the top of the page to report bugs, crashes, and other issues. Make sure you include information about the mods you are using, and attach any crash/log files you have.
+
+---
+
+_**Note:** The level of performance you see while using the Sodium mod will vary depending on exact hardware and software configuration. For all performance comparisons provided on this page, we used a computer with integrated graphics which we believe to be representative of the casual player._
+
+_**Hardware configuration:** Intel Core i7-1165G7 (4c/8t, up to 4.70 GHz) with Intel Xe Graphics (96 EUs, up to 1.30 GHz), 2x16 GB DDR4-3200._
+_**Software configuration:** Fedora 41, Linux 6.12.4, Mesa 24.3.4, Prism Launcher 9.1, OpenJDK 21.0.7 runtime (as packaged by distribution), Fabric Loader 0.16.10._
+
+---
+
+### Lithium
+Performance. Server and players. https://modrinth.com/mod/lithium
+
+*No-compromises game logic optimization mod, useful for both single-player games and multi-player servers.*
+
+Lithium is a modern, general-purpose optimization mod for Minecraft which works to improve a number of systems (game physics, mob AI, block ticking, etc) with the goal of **not changing any vanilla mechanics**. 
+
+The mod works **on both the client and server**, and can be installed on servers **without requiring clients to also have the mod** (and vice versa.)
+
+For multiplayer servers, administrators can expect a sizeable improvement to tick times, allowing their hardware to support more loaded entities, chunks, and players. Even in single-player, Lithium helps to improve performance by optimizing the internal game server, which is used for "ticking" the world. This can free up your computer's processor to focus on other tasks, resulting in **improved frame rates and increased responsiveness**. 
+
+The strict goal of maintaining exact behavior with vanilla makes Lithium suitable for almost any Minecraft server running Fabric, even for highly complex gameplay scenarios and creations. In fact, our continued insistence towards not changing vanilla gameplay has even led to the mod being officially allowed in Minecraft speedrunning.
+
+#### Installation
+
+Make sure you have the latest version of Fabric Loader present and then simply drop the mod into your mods folder. No other mods or additional setup (not even Fabric API!) is required. You do not need to create new worlds in order to take advantage of the mod.
+
+While you're at it, you may want to check out Sodium, which improves rendering performance.
+
+#### Configuration
+
+Lithium makes use of an semi-unusual configuration system which allows you to enable or completely disable patches the mod applies. This system allows fine-grained control over what code in Minecraft is modified by Lithium, and as such, can be used to completely eliminate bugs or mod incompatibilities introduced by the mod.
+
+For more information, please read the wiki entry on modifying your configuration file.
+
+Please note: An empty configuration file is *perfectly normal* and just means you want to use the default options, which are already set up out of the box for the best performance the mod can offer.
+
+#### Reporting Issues
+
+Please use the issue tracker linked at the top of the page to report bugs, crashes, and other issues.
+
+### FerriteCore
+Performance. Server and players. https://modrinth.com/mod/ferrite-core
+
+*Memory usage optimizations*
+
+This mod reduces the memory usage of Minecraft in a few different ways. A high-level technical description of the changes is available here.
+
+The amount of memory saved will depend on the pack. In version 2.5.9 of All Of Fabric 3 it reduces the RAM usage (heap size) from 1,792 MB to 984 MB. For comparison the same setup with Hydrogen instead of FerriteCore uses 1,335 MB.  
+These values were measured after generating a world with a fixed seed and waiting for two minutes.
+The project picture is a cropped version of this picture.
+
+#### FAQ
+
+#### Should I install this on the server or just on the client?
+
+Some optimizations are client-side only, but there are some rather high-impact optimizations that are relevant on the server too. So you should install it on both sides.
+
+#### Is this compatible with [other mod]?
+
+Most likely yes. The only exception is Hydrogen, which is compatible with all recent FerriteCore versions *on Minecraft versions where Hydrogen is officially released*. This means that 1.18+ builds are not compatible with Hydrogen, since it has been officially archived and won't receive any releases on these versions.
+
+### ModernFix
+Performance. Server and players. https://modrinth.com/mod/modernfix
+
+*All-in-one mod that improves performance, reduces memory usage, and fixes many bugs. Compatible with all your favorite performance mods!*
+
+ModernFix is an all-in-one mod that **improves performance, reduces memory usage, and fixes many bugs** in modern Minecraft versions (most versions including and above 1.16 are supported)
+without majorly compromising the game experience. Most Forge 1.16-1.19.2 modpacks will launch **roughly twice as fast** with ModernFix installed.
+If some non-default options are enabled, it can even allow large modpacks like All The Mods 8 to run with **3GB or less of allocated memory**.
+
+ModernFix is free, open-source software. All of the code is available on the GitHub repository.
+
+#### ⚙️ Technical summary
+
+What exactly does ModernFix do for your game? There are a lot of tweaks being made - too many to summarize here. However, here is a
+brief summary of the general types of improvements being made:
+
+* Backports of bugfixes from newer versions of Minecraft and/or Forge, e.g. fixing
+worlds breaking when you remove a dimension mod in 1.18.
+* Patches to mods that are no longer supported on a given Minecraft version, to improve the gameplay experience instead of requiring
+players to update.
+* Many optimizations & improvements to the game's launch process to significantly improve speed and reduce random concurrency crashes.
+* Additional debug tools to help modders and players determine the cause of some rare game crashes/freezes, instead of relying on a painful
+mod bisection process.
+* It's not enabled by default due to compatibility issues, but ModernFix includes functionality to completely redesign the game's model loading system, replacing it with a new,
+dynamic version that loads models on the fly. Model loading is one of the major performance regressions to modded Minecraft that
+has been present since 1.8, and this new system alleviates nearly all of the downsides, bringing memory usage and loading times
+more in line with how they were in 1.7.10.
+* Need to play the game with very little RAM allocated (e.g. 512MB or less)? Now you can do that.
+
+If you are technically savvy and looking for more details on each patch, I recommend reading the Summary of Patches wiki page.
+
+#### 🐛 Where to go when something doesn't work
+
+Please either report an issue on GitHub, or join the Discord and ask in the `#modernfix-discussion` channel.
+Be sure to mention the Minecraft version, modloader, and ModernFix version you are using, as well as what other mods you have installed.
+
+#### 🎁 How can I support this project?
+
+There are two main ways you can help support the development of ModernFix:
+
+* Spread the word! Test ModernFix in modpacks and encourage them to include it.
+* If you feel generous, I do accept donations via Ko-fi. Donating is not required (as ModernFix is free),
+but every little bit helps. I work on ModernFix in my spare time, so any compensation I receive helps to sustain development.
+
+#### ❓ What other mods should I use?
+
+There are many performance mods available for Minecraft and I can't list them all here, but here are some essential mods, in my opinion:
+
+- On any version before 1.19.4 you should always have LazyDFU installed, as it eliminates the incredible lag caused by the DFU system.
+- On any version before 1.20 you should generally use Starlight unless it has a compatibility issue with your mods (which is quite rare).
+It offers vastly improved lighting performance and can also fix FPS stutters when moving between chunks.
+- Always have FerriteCore installed, as Mojang's implementation of blockstates/models is laughably inefficient, and quickly
+consumes RAM as soon as more content is added beyond what vanilla offers.
+- Install a mod like Shutup Experimental settings (before 1.19) or Yeetus Experimentus (1.19+). These mods will suppress the
+pop-up screen about experimental game features, which otherwise causes the game to reload its resources twice.
+
+On a related note: I do **not** recommend use of OptiFine in any modded scenario. It is closed-source, patches the game in a way that easily breaks
+Forge and other mods, and significantly slows down game launching, often on the order of minutes. Please try Sodium (on Fabric) or Embeddium (on Forge) instead!
+Using OptiFine with ModernFix is not officially supported, and may cause issues.
+
+#### 🖥️ Need a Minecraft server? Consider CreeperHost!
+
+### Entity Culling
+Performance. Players only. https://modrinth.com/mod/entityculling
+
+*Using async path-tracing to hide Block-/Entities that are not visible*
+
+Minecraft skips rendering things that are behind you, so why is it rendering everything that you still can't see because of walls or ceilings in the way?
+
+This mod introduces **asynchronous path-tracing** to efficiently determine what's actually visible to the player. Using other available CPU cores, it calculates line-of-sight visibility in real time and eliminates unnecessary draw calls/processing for hidden block entities and entities.
+
+This can drastically improve the frame rate, depending on the number of entities and the position in the world.
+
+#### Asynchronous Path-Tracing
+
+- Uses spare CPU threads to calculate visibility
+- Runs alongside the main game thread without blocking (every few ticks, required data will be collected on the main thread)
+- Updates visibility data in real time, keeping pop-ins to a minimum
+
+#### Entity Tick Optimization
+
+- Reduces client impact from entities that are not visible
+- Fully configurable and compatible with most mods
+- No impact on server-side simulation, farms, or mob behavior
+
+#### Fully Configurable
+
+- All features of the mod can be toggled on/off in the config screen
+- Whitelist entities and block entities that should not be culled or tick-culled
+- When playing with fast graphics or custom leaves, there is an option to treat leaves as solid blocks for Entity Culling. This can help to increase the performance in forested areas
+
+|   Minecraft   |        Loader         |     Status      | Version  |                Note                 |
+|---------------|-----------------------|-----------------|----------|-------------------------------------|
+| 1.19.4+       | Fabric/Forge/NeoForge | ✅ Supported     | Latest   |                                     |
+| 1.16.5-1.19.2 | Fabric/Forge          | ❌ Not supported | Outdated | Might get new updates at some point |
+| 1.12.2/1.8.9  | Forge                 | ❌ Not supported | Outdated | Might get new updates at some point |
+| 1.7.10        | Forge                 | ❌ Not supported | Outdated | No updates planned                  |
+| b1.7.3        | Babric                | ❌ Not supported | Outdated | No updates planned                  |
+
+*A direct comparison with and without EntityCulling active. Testing was conducted in Scarland (Hermitcraft Season 9) with render distance set to 16 chunks. The mods Sodium, Iris and ImmediatelyFast were used alongside EntityCulling, running on Minecraft 1.21.5 with the Fabric mod loader.*
+
+Client-side entities, commonly used by magic mods for animations, may not behave as expected. Whitelist the relevant entities via the config screen for tick culling and/or entity culling. Consider reporting the ids of any entities that are not behaving correctly on the Github for inclusion in future updates.
+
+You’ll also need to whitelist block entities that render well beyond their normal bounds. Examples include the vanilla beacon, pulleys from Create, and certain Botania blocks.
+
+#### Does this need to be installed on the server?
+
+No. This is a fully client-side mod and does **not** need to be installed on the server.
+
+#### Will this affect mob behavior or farms?
+
+No. This mod only skips the rendering of entities and has no impact on their logic. Mobs will continue to spawn, move, and drop items as expected. Your farms and other gameplay mechanics will remain unaffected. The tick culling feature is fully limited to the client side world, so it will not affect the server-side simulation.
+
+#### I have "Use Entity Culling" enabled in Sodium - does this still help?
+
+Yes! While Sodium performs basic visibility checks based on loaded chunks, this mod goes further. It analyzes the actual line-of-sight visibility, skipping entities that are within visible chunks but not actually visible to the player. It’s a much more aggressive and accurate approach.
+
+#### How can I test the performance impact of this mod?
+
+In the controls menu, you can bind a debug key to toggle the mod on and off on the fly. This allows you to compare performance with and without the mod active, without needing to restart the game. This can also be used to check if visibility issues are caused by this mod or another mod.
+
+Consider doing this, when playing on a really old computer, that is already struggling to run Minecraft. When the CPU is already maxed out, there is no spare CPU time to run the visibility calculations. Outside of this case, the mod should never cause a negative performance impact on the game, and at worst have no effect at all, when there is just nothing to cull.
+
+#### The F3 numbers do not seem right, what is going on?
+
+The F3 debug screen numbers (in later versions hidden by default, can be turned on via F3+F6) are internally collected and may not necessarily reflect the actual render counts. Having active shaders for instance will cause higher numbers due to the shadow rendering.
+Also keep in mind that the mod tries to error on the side of caution, so entities too close to walls or ceilings may be rendering through them, due to the possibility of clipping.
+
+#### Why is this mod running on the CPU, not the GPU?
+
+The goal is to reduce the GPU load and have less unnecessary data transfers between the GPU and CPU. Doing the calculations would probably increase the GPU load, and main (render) thread load of the CPU. But feel free to prove me wrong and create a PR with a GPU-based implementation. Honestly, I lack the knowhow and time to implement this myself.
+
+👤 Thanks to RoboTricker for his Transport-Pipes plugin, which created the foundation for this mod. 
+
+👤 Thanks to vicisacat for the Babric Beta 1.7.3 backport. 
+
+👤 Thanks to Pelotrio for the Forge 1.7.10 backport. 
+
+👤 Thanks to the awesome translators and contributors on GitHub!
+
+📄 License: tr7zw Protective License 
+
+Feel free to use this mod in your Modrinth and CurseForge-hosted modpacks or YouTube videos without asking for permission. Do not redistribute the JAR files anywhere else!
+
+### More Culling
+Performance. Players only. https://modrinth.com/mod/moreculling
+
+*A mod that changes how multiple types of culling are handled in order to improve performance*
+
+#### A mod that changes how multiple types of culling are handled in order to improve performance
+Culling is when you don't render things that the player can't see, to improve performance
+
+Requires Cloth Config!
+
+**Make sure to report any bugs here!** 
+
+**Discord Server:** https://discord.gg/SGFDrvA  
+
+**Head over to the wiki for information on:**   
+What's Culled, Performance, Compatibility, Bug Fixes, and more!  
+
+Check out MoreCullingExtra for extra culling features  
+
+#### My other optimizations/fixes
+* MemoryLeakFix - Fixes multiple memory leaks for both the client and server
+* Carpet-Fixes - Largest Server-Side bug fixing mod
+* Blanket - Client-side tweaks/fixes
+* RailOptimization - Make powered rails less laggy
+
+#### More Info  
+Feel free to contribute to the project!  
+I'm also fine if you use this mod in your modpacks, just make sure to mention it.   
+
+However I don't allow clients or other mods to merge this mod without permission, if you would like to use this mod in your client or another mod please contact me. 
+
+---
+
+For transparency, I give my maintainer (1Foxy2) 75% of profits on modrinth.
+
+### ImmediatelyFast
+Performance. Players only. https://modrinth.com/mod/immediatelyfast
+
+*Speed up immediate mode rendering in Minecraft*
+
+ImmediatelyFast
+
+  ImmediatelyFast is an open source Minecraft mod which improves the immediate mode rendering performance of the client.
+
+It is designed to be lightweight and compatible with other mods.
+
+#### Optimizations
+ImmediatelyFast generally optimizes all immediate mode rendering by using a custom buffer implementation which batches
+draw calls and uploads data to the GPU in a more efficient way.  
+The following parts of the immediate mode rendering code are optimized:
+
+- Entities
+- Block entities
+- Particles
+- Text rendering
+- GUI/HUD
+- Immediate mode rendering of other mods
+
+It also features targeted optimizations where vanilla rendering code is being changed in order to run faster.  
+The following parts of the rendering code are optimized with a more efficient implementation:
+
+- Map rendering
+- HUD rendering
+- Text rendering
+
+#### Performance
+Here are some performance comparisons of areas the mod optimizes particularly well:
+
+If other mods are listed in the table this means that this mod also optimizes that part of the game.
+
+Test Hardware: Ryzen 5 1600, 32GB DDR4, GTX 1060
+
+FPS Numbers were taken from external tools (in this case MSI Afterburner) and averaged over a couple of seconds.  
+If you decide to test this yourself keep in mind that ImmediatelyFast can only improve FPS in a scenario where your CPU
+is the bottleneck (Most likely the case if your GPU isn't ancient or you use very heavy shaders).
+Slower CPUs will benefit more from this mod than really fast CPUs.
+
+#### Entity Rendering
+Generally FPS should be around **2x higher** on busy servers. [Tested using IF 1.1.7 on 1.19.3]
+
+_Tested on a spigot server with 1000 cows in a 3x3 box on screen._
+
+| Other mods      | Without ImmediatelyFast | With ImmediatelyFast | Improvement |
+|-----------------|-------------------------|----------------------|-------------|
+| None            | 16 FPS                  | 60 FPS               | 3.75x       |
+| Sodium          | 21 FPS                  | 82 FPS               | 3.90x       |
+| Iris and Sodium | 60 FPS                  | 76 FPS               | 1.27x       |
+
+#### Map Rendering
+Generally FPS should be around **5x higher** when there are many maps on screen. [Tested using IF 1.1.1 on 1.19.3]
+
+_Tested on a fabric server with the Image2Map mod and around 930 maps on screen._
+
+| Other mods      | Without ImmediatelyFast | With ImmediatelyFast | Improvement |
+|-----------------|-------------------------|----------------------|-------------|
+| None            | 50 FPS                  | 310 FPS              | 6.20x       |
+| Sodium          | 47 FPS                  | 320 FPS              | 6.81x       |
+
+#### HUD Rendering
+Generally FPS should be around **40% higher** in almost all scenarios. [Tested using IF 1.1.7 on 1.19.3]
+
+_Tested on a spigot server with different HUD elements on screen (Scoreboard, Potion effect overlay, Bossbars, Filled Chat, Extra hearts, Full Hotbar)._
+
+| Other mods          | Without ImmediatelyFast | With ImmediatelyFast | Improvement |
+|---------------------|-------------------------|----------------------|-------------|
+| None                | 250 FPS                 | 380 FPS              | 1.52x       |
+| Sodium              | 335 FPS                 | 630 FPS              | 1.88x       |
+| Exordium and Sodium | 740 FPS                 | 840 FPS              | 1.14x       |
+
+#### Text Rendering
+Generally FPS should be around **2x higher** when there are many signs or holograms around you. [Tested using IF 1.1.7 on 1.19.3]
+
+_Tested on a spigot server with 200 signs (Filled with text) on screen._
+
+| Other mods      | Without ImmediatelyFast | With ImmediatelyFast | Improvement |
+|-----------------|-------------------------|----------------------|-------------|
+| None            | 70 FPS                  | 125 FPS              | 1.79x       |
+| Sodium          | 110 FPS                 | 300 FPS              | 2.73x       |
+
+#### Block-Entity Rendering
+Generally FPS should be around **20% higher** when there are many block entities around you. [Tested using IF 1.1.7 on 1.19.3]
+
+_Tested on a spigot server with 400 chests on screen._
+
+| Other mods      | Without ImmediatelyFast | With ImmediatelyFast | Improvement |
+|-----------------|-------------------------|----------------------|-------------|
+| None            | 170 FPS                 | 205 FPS              | 1.20x       |
+| Sodium          | 315 FPS                 | 410 FPS              | 1.30x       |
+
+#### Compatibility
+ImmediatelyFast is structured to interfere with mods as little as possible.
+It should work fine with most if not all mods and modpacks.
+
+Known incompatibilities:
+
+- OptiFabric / OptiFine
+- Most closed source "clients" like LunarClient and LabyMod
+
+If you encounter any issues, please report them on the Issue Tracker.
+
+#### Config
+ImmediatelyFast has a config file which can be found in the `config` folder of your Minecraft instance. Most options should be left at their default values, but some may be tweaked to improve performance or compatibility.  
+* `font_atlas_resizing`: Increases the sizes of the font atlas textures. This improves performance with high resolution or custom server fonts.
+* `map_atlas_generation`: Puts the map textures into a single texture instead of multiple textures. This improves performance when many maps are on screen.
+* `hud_batching`: Improves the performance of the HUD rendering by submitting less draw calls. If you experience issues with HUD elements, try disabling this optimization.
+* `fast_text_lookup`: Caches some data between rendering text characters. This slightly improves performance when rendering a lot of text.
+* `avoid_redundant_framebuffer_switching`: This optimization reduces the number of framebuffer switches when rendering many different things in the world (entities, particles, block entities, ...) or the HUD to increase FPS.
+* `experimental_disable_error_checking`: Disables OpenGL error checking. This may improve performance on certain systems, but can cause hard to debug issues if enabled.
+* `experimental_disable_resource_pack_conflict_handling`: Controls if ImmediatelyFast should scan resource packs for incompatible core shader modifications in oder to disable some conflicting optimizations. This can be disabled to force optimizations even if they may cause graphical issues with certain resource packs.
+* `experimental_sign_text_buffering`: Buffers text on signs instead of re-rendering it every frame. May cause issues with high resolution or custom fonts.
+* `experimental_screen_batching`: Improves the performance of some in-game screens rendering by submitting less draw calls.
+
+#### Developer API
+You can read the latest version of the API docs here.
+
+#### Partners
+Kinetic Hosting offers extremely affordable deals on servers with very good hardware! If you'd like to cash in on the good deals visit **kinetichosting.com**.
+
+---
+
+YourKit supports open source projects with innovative and intelligent tools
+for monitoring and profiling Java and .NET applications.
+YourKit is the creator of YourKit Java Profiler,
+YourKit .NET Profiler,
+and YourKit YouMonitor.
+
+---
+
+Credits to sydist for making the logo!
+
+### Structure Layout Optimizer
+Performance. Server only. https://modrinth.com/mod/structure-layout-optimizer
+
+*Attempts to optimize the generation of Jigsaw Structures and NBT pieces*
+
+Optimizes general Jigsaw structure generation as best I can. Essentially this mod aims to not change how structures look at all. It only works to try and make structures generate faster and more efficiently. That's it.
+
+Here are the more technical details of the optimizations done. Please report any conflicts or issues that is discovered when running this mod in your modpacks!
+
+- **Replaces VertexShape unoptimized calls with a BoxOctree to make pieces only check nearby pieces for intersections instead of entire structure.**
+
+  - By default, vanilla uses a VoxelShape to store the bounds of pieces it is assembling for the structure layout. When it goes to add a new piece, it needs to see if it will fit into the layout without intersection any other pieces. 
+
+ The issue is VoxelShape is not good for this purpose as when checking if a VoxelShape intersects another VoxelShape, ALL the vertices are compared. In Jigsaw structures with lots and lots of pieces, this intersection check slows down greatly the more valid pieces are added to the layout. Can cause a lag spike when generating high number of pieces for recursive Jigsaw structures. 
+
+ The optimization here replaces the normal VoxelShape with a dummy VoxelShape that holds a BoxOctree implementation inside in order to pass around the BoxOctree to where it needs to be. This BoxOctree, when checking for intersections, will check only the nearby pieces to the incoming bounding box. Thus preventing the runaway growth in intersection checking time as it'll ignore the majority of pieces as they are too far away to matter for the check.
+
+- **Check if a Jigsaw Block is blocked off entirely to know when to skip checking child rigid pieces.**
+
+  - In vanilla, every single Jigsaw Block in the parent piece will check every single Jigsaw Block in a child piece to know when to attempt to connect the two pieces. The issue is if the parent piece's Jigsaw Block is facing the edge of the structure boundary OR is facing another separate piece, then that Jigsaw Block has no room to ever spawn a rigid structure piece. Therefore, we can tell the game to skip checking this rigid child piece and check the next piece instead. This saves us from doing lots of expensive Jigsaw Block match up checks. Especially in structures that have a huge number of Jigsaw Blocks.
+
+- (26.2 and below) **Replaces Jigsaw target/facing match up with a slightly more optimized version.**
+
+  - Reduces the number of block properties grabbing by half. Vanilla calls getValue twice for each JigsawBlock to get top and front values from the same property when it could just grab it once and get all values it needs. Slightly improved the speed of getting the joints, targets, and name string values from the Jigsaw Blocks's NBT as well. 
+
+ Also simplify joint data checking to not need to be converted to an Enum with byName (not performant) and reordering checks to reduce amount of logic that needs to run often. 
+
+ This will help with Jigsaw structures that have a very high amount of Jigsaw Blocks in them as each Jigsaw Block runs through this matching code for all Jigsaw Blocks in the other structure pieces.
+
+- **Made any giant structure NBT that has no finalizeProcessing StructureProcessor now load much faster.**
+
+  - When a NBT structure piece goes to generate in a chunk, the ENTIRE NBT piece is loaded into memory, and then iterated over all the positions multiple times for StructureProcessors to apply and then later ignores all the positions outside the currently generating chunk. This is not very efficient (really wasteful) and causes large load times for giant NBT files. 
+
+ This mod's optimization works by doing the bounds check early to strip out all positions that we don't need before passing it to the StructureProcessors. However, any StructureProcessor that overrides finalizeProcessing method could require all the NBT positions to function correctly so this optimization is disabled for any pieces with these kinds of StructureProcessors which will be very few structures. In vanilla, only Trail Ruins will not get this optimization due to its use of the Capped StructureProcessor that overrides finalizeProcessing method.
+
+- (1.21.1+) **Replaced the Jigsaw Block list shuffling and prioritization logic in SinglePoolElement with a slightly faster version.**
+
+  - Main benefit is slightly faster `selection_priority` data grabbing from NBT by using a new method that grabs the entry once instead of twice. Vanilla does it twice to check the data type first before returning the value. A bit odd and wasteful. 
+
+ Also tried a new sorting system for the prioritization, but only helps the few structures that actually makes use of `selection_priority` like Trials Chamber. Overall, this is probably the weakest optimization but it does quite a bit of help for Jigsaw structures that has an absolutely ridiculous amount of Jigsaw Blocks. So it is worth keeping this optimization. 
+
+ Might break parity with vanilla seeds in regard to what order the Jigsaw Block are ran in, but I could not find evidence of this yet.
+
+- **Skip running logic for SinglePoolElements we already checked and could not spawn at the current spot.**
+
+  - So this optimization comes from the fact that vanilla StructureTemplatePool holds a list of all the SinglePoolElements with duplicates of the elements based on their weight value. So if in a Template Pool, you specify weight 100 for a house, that house will be put into this list 100 times! And when generating the layout, the game will make a copy of this list, shuffle it, and iterate over the list to try and spawn the first piece it finds that fits. This means it will rerun the checking logic for duplicate entries in this list even if it was found to not fit before at the spot. The optimization I do is skip the logic for pieces we already checked before and continue to the next piece in the list. This gives a nice performance boost for structures that uses a lot of high weight values in their Template Pools. 
+
+  - Furthermore, you can turn on the `deduplicateShuffledTemplatePoolElementList` config option to get even more performance out of high weight elements in Template Pools. The issue is this config comes at a cost of changing the layout of the structure. The layout is still valid and good. It would just be different than if the config option is kept off. Basically it breaks seed parity for structure layouts specifically to get that extra performance boost.
+
+  - *To be clear, seed parity is every time you use the seed 777 and there is a village at a spot with 2 blacksmith houses, every time you use that same seed, that village will remain at that spot with the two blacksmith houses. With this optimization config turned on and same seed, that village will still be at same spot. But it may have 1 blacksmith house this time. And every time you use the same seed with this config on, the village will continue to generate with the 1 blacksmith house. The layout is seed stable. But just no longer is the same as if the config is turned off.
+
+- (1.21.4 with v1.1.0+): Swap StructureTemplate$Palette's list of StructureBlockInfo objects to be a palette of StructureBlockInfo objects instead for reduced memory usage when not generating that cached StructureTemplate.
+
+  - This optimization is a modified form from contaria's Glacier mod for 1.16.1. Special thanks to them for allowing me to use their code as a basis for this optimization!
+
+
+(trimmed; full page: https://modrinth.com/mod/structure-layout-optimizer)
+
+### Clumps
+Performance. Server only. https://modrinth.com/mod/clumps
+
+*Clumps XP orbs together to reduce lag*
+
+Clumps groups XP orbs together into a single entity to reduce lag when there are many in a small area. On top of this, it also makes the player immediately collect the orbs once they touch the player, so you are not stuck with a bunch of orbs in your face.
+
+#### Do I have to install it client or server side?
+* For **1.17 or newer versions** it is only required on **server side**.
+* For **older Minecraft versions** you have to install it on **both sides**.
+
+If you would like to support me in my modding endeavors, you can become a patron via ** Patreon**.
+
+**This project is sponsored by Nodecraft. Use code JARED for 30% off your first month of service!**
+
+### Chunky
+Performance. Server only. https://modrinth.com/mod/chunky
+
+*Pre-generates chunks, quickly and efficiently*
+
+Chunky
+
+Pre-generates chunks, quickly, efficiently, and safely
+
+Features
+
+- Start one or several chunk generation tasks at the same time (if you want to leverage your CPU more)
+- Pause chunk generation tasks, saving them for later
+- Shows detailed information such as chunks processed, percent to completion, ETA, chunk processing rate, etc
+- Custom world shapes, and optional world border support with ChunkyBorder installed
+
+Permissions
+
+In order to use chunky you will need to either:
+- Be an operator on a dedicated server. To become an operator, someone with access to the server must run the command *op * from the server console.
+- Be in a singleplayer world. In older versions of chunky you may also need to enable cheats for the world. This can be done during world creation, or by using the "Open to LAN" button.
+
+Commands
+
+Task Management
+
+**chunky start** *Starts a new chunk generation task from the current selection*
+
+**chunky pause** *Pauses the current chunk generation tasks, and saves progress*
+
+**chunky continue** *Continues running current or saved chunk generation tasks*
+
+**chunky cancel** *Stops the current chunk generation tasks, and cancels progress*
+
+Selection
+
+**chunky world [world]** *Sets the currently selected world*
+
+**chunky shape ** *Set the shape to generate*
+
+**chunky center [ ]** *Sets the current center block location*
+
+**chunky radius ** *Sets the current radius*
+
+**chunky worldborder** *Set the center and radius to match the world border in the selected world*
+
+**chunky spawn** *Set the center to the spawn point*
+
+**chunky corners    ** *Set the selection by corner coordinates*
+
+**chunky pattern ** *Set the preferred generation pattern*
+
+**chunky selection** *Display the current selection*
+
+Miscellaneous
+
+**chunky silent** *Toggle displaying update messages*
+
+**chunky quiet ** *Set the quiet interval in seconds for update messages*
+
+**chunky progress** *Display pre-generation progress in-game for all tasks*
+
+**chunky reload** *Reloads the configuration*
+
+**chunky trim** *Delete chunks outside selection*
+
+Examples
+
+**Generate chunks in a square centered at 0,0 in the overworld with a 1000 block radius**
+```
+chunky radius 1000
+chunky start
+```
+**Generate chunks in a circle centered at spawn in the nether with a 1000 block radius**
+```
+chunky world the_nether
+chunky shape circle
+chunky spawn
+chunky radius 1000
+chunky start
+```
+**Generate chunks inside a world border centered at 0,0 with a 10000 block radius**
+```
+worldborder center 0 0
+worldborder set 20000
+chunky worldborder
+chunky start
+```
+
+Links
+
+**Wiki** Find up-to-date information about plugin features
+
+**Discord** Visit the #chunky channel and ask questions
+
+**Crowdin** Help translate the plugin into several languages
+
+**Donate** Support the project if you've found it useful
+
+**bStats** Check out some cool stats for the plugin
+
+**CodeMC** Download the latest builds from this mirror
+
+**ChunkyBorder** Custom world border addon
+
+Screenshots
+
+Example pre-generated square world with radius 2000
+
+Generating 3 worlds simultaneously using a Ryzen 3700X processor + 16GB RAM
+
+Partners
+
+Chunky is partnered with Bloom Host who provide excellent high performance server hosting options. Click the banner below and use code **CHUNKY** for 25% off your server!
+
+### spark
+Performance. Server only. https://modrinth.com/mod/spark
+
+*spark is a performance profiler for Minecraft clients, servers and proxies.*
+
+#### spark is a performance profiler for Minecraft clients, servers and proxies.
+
+#### Useful Links
+* **Website** - browse the project homepage
+* **Documentation** - read documentation and usage guides
+* **Downloads** - latest plugin/mod downloads
+
+___
+
+spark is proudly sponsored by BisectHosting.​
+
+BisectHosting are Minecraft server hosting experts, ready to help you create and host your very own server! They are a trusted and well-established hosting provider in the community, and provide an outstanding level of service that we are happy to recommend. There is a special 25% off discount available for spark users - click the link above to create your server today.
+
+#### What does spark do?
+
+spark is made up of three separate components:
+
+* **CPU Profiler**: Diagnose performance issues.
+* **Memory Inspection**: Diagnose memory issues.
+* **Server Health Reporting**: Keep track of overall server health.
+
+#### ⚡ CPU Profiler
+
+spark's profiler can be used to diagnose performance issues: "lag", low tick rate, high CPU usage, etc.
+
+It is:
+
+* **Lightweight** - can be ran in production with minimal impact.
+* **Easy to use** - no configuration or setup necessary, just install the plugin.
+* **Quick to produce results** - running for just ~30 seconds is enough to produce useful insights into problematic areas for performance.
+* **Customisable** - can be tuned to target specific threads, sample at a specific interval, record only "laggy" periods, etc
+* **Highly readable** - simple tree structure lends itself to easy analysis and interpretation. The viewer can also apply deobfuscation mappings.
+
+It works by sampling statistical data about the systems activity, and constructing a call graph based on this data. The call graph is then displayed in an online viewer for further analysis by the user.
+
+There are two different profiler engines:
+* Native `AsyncGetCallTrace` + `perf_events` - uses async-profiler (*only available on Linux x86_64 systems*)
+* Built-in Java `ThreadMXBean` - an improved version of the popular WarmRoast profiler by sk89q.
+
+#### ⚡ Memory Inspection
+
+spark includes a number of tools which are useful for diagnosing memory issues with a server.
+
+* **Heap Summary** - take & analyse a basic snapshot of the servers memory
+  * A simple view of the JVM's heap, see memory usage and instance counts for each class
+  * Not intended to be a full replacement of proper memory analysis tools. (see below)
+* **Heap Dump** - take a full (HPROF) snapshot of the servers memory
+  * Dumps (& optionally compresses) a full snapshot of JVM's heap.
+  * This snapshot can then be inspected using conventional analysis tools.
+* **GC Monitoring** - monitor garbage collection activity on the server
+  * Allows the user to relate GC activity to game server hangs, and easily see how long they are taking & how much memory is being free'd.
+  * Observe frequency/duration of young/old generation garbage collections to inform which GC tuning flags to use
+
+#### ⚡ Server Health Reporting
+
+spark can report a number of metrics summarising the servers overall health.
+
+These metrics include:
+
+* **TPS** - ticks per second, to a more accurate degree indicated by the /tps command
+* **Tick Durations** - how long each tick is taking (min, max and average)
+* **CPU Usage** - how much of the CPU is being used by the server process, and by the overall system
+* **Memory Usage** - how much memory is being used by the process
+* **Disk Usage** - how much disk space is free/being used by the system
+
+As well as providing tick rate averages, spark can also **monitor individual ticks** - sending a report whenever a single tick's duration exceeds a certain threshold. This can be used to identify trends and the nature of performance issues, relative to other system or game events.
+
+#### Usage
+To install, just add the **.jar** file to your mods directory.
+
+Information about how to use commands can be found in the docs.
+
+If you’d like help analysing a profiling report, or just want to chat, feel free to join us on Discord.
+
+#### Guides
+There are a few small "guides" available in the docs, covering the following topics.
+* The tick loop
+* Finding the cause of lag spikes
+

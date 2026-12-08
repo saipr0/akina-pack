@@ -1,0 +1,65 @@
+# akina modpack 1.0.1
+
+Minecraft 1.21.1 with NeoForge 21.1.268. Server: mc.saipr.dev.
+
+**How to join:** see the akina post in the Discord. Mods update by themselves when you press Play.
+
+**For AI chatbots:** give it https://saipr0.github.io/akina-pack/mods.md, every mod with its full description.
+
+| Mod | What it does | Installed on |
+|---|---|---|
+| **🐉 Creatures** | | |
+| [Book of Dragons](https://modrinth.com/mod/book-of-dragons) | Find, tame, raise and ride dragons | Server and players |
+| [Critters and Companions](https://modrinth.com/mod/critters-and-companions) | Small friendly animals around the world | Server and players |
+| **🌍 World** | | |
+| [Lithosphere](https://modrinth.com/mod/lithosphere) | Bigger mountains, valleys and coasts | Server only |
+| [Biomes O' Plenty](https://modrinth.com/mod/biomes-o-plenty) | Lots of new biomes | Server and players |
+| [Streams Reflowing](https://modrinth.com/mod/streams-reflowing) | Streams that run downhill into rivers and lakes | Server and players |
+| [The Beyond](https://modrinth.com/mod/the-beyond) | A new End with new biomes, mobs and structures | Server and players |
+| [Ancient Remnants: Monoliths](https://modrinth.com/mod/ancient-remnants) | Hidden monoliths with ancient powers | Server and players |
+| **🏰 Places to find** | | |
+| [YUNG's Better Dungeons](https://modrinth.com/mod/yungs-better-dungeons) | Better dungeons | Server only |
+| [YUNG's Better Strongholds](https://modrinth.com/mod/yungs-better-strongholds) | Better strongholds | Server only |
+| [YUNG's Better Mineshafts](https://modrinth.com/mod/yungs-better-mineshafts) | Better mineshafts | Server only |
+| [YUNG's Better Ocean Monuments](https://modrinth.com/mod/yungs-better-ocean-monuments) | Better ocean monuments | Server only |
+| [YUNG's Better Desert Temples](https://modrinth.com/mod/yungs-better-desert-temples) | Better desert temples | Server only |
+| [YUNG's Better Jungle Temples](https://modrinth.com/mod/yungs-better-jungle-temples) | Better jungle temples | Server only |
+| [Dungeons and Taverns](https://modrinth.com/mod/dungeons-and-taverns) | Taverns, dungeons and other spots | Server only |
+| [Towns and Towers](https://modrinth.com/mod/towns-and-towers) | Better villages, outposts and ships | Server only |
+| [Explorify](https://modrinth.com/mod/explorify) | Small vanilla style structures | Server only |
+| **📷 Exploring** | | |
+| [Exposure](https://modrinth.com/mod/exposure) | Film camera: take, develop and print photos | Server and players |
+| [Waystones](https://modrinth.com/mod/waystones) | Teleport between waystones you have found | Server and players |
+| [Xaero's Minimap](https://modrinth.com/mod/xaeros-minimap) | Minimap | Players only |
+| [Xaero's World Map](https://modrinth.com/mod/xaeros-world-map) | Full world map | Players only |
+| **🎒 Quality of life** | | |
+| [Sophisticated Backpacks](https://modrinth.com/mod/sophisticated-backpacks) | Backpacks you can upgrade | Server and players |
+| [GraveStone Mod](https://modrinth.com/mod/gravestone-mod) | Your items wait in a grave when you die | Server and players |
+| [Carry On](https://modrinth.com/mod/carry-on) | Pick up chests and animals | Server and players |
+| [RightClickHarvest](https://modrinth.com/mod/rightclickharvest) | Right click crops to harvest and replant | Server only |
+| [AppleSkin](https://modrinth.com/mod/appleskin) | Shows food and hunger values | Server and players |
+| [Jade 🔍](https://modrinth.com/mod/jade) | Shows what you are looking at | Server and players |
+| [Just Enough Items (JEI)](https://modrinth.com/mod/jei) | Look up any recipe | Players only |
+| [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks) | Faster item dragging | Players only |
+| [Inventory Profiles Next](https://modrinth.com/mod/inventory-profiles-next) | Sort your inventory | Players only |
+| [Controlling](https://modrinth.com/mod/controlling) | Search the key bindings | Players only |
+| **🎨 Looks and sound** | | |
+| [Distant Horizons](https://modrinth.com/mod/distanthorizons) | See terrain far past view distance 32 | Server and players |
+| [Iris Shaders](https://modrinth.com/mod/iris) | Shaders | Players only |
+| [Sound Physics Remastered](https://modrinth.com/mod/sound-physics-remastered) | Real echoes in caves | Players only |
+| [AmbientSounds](https://modrinth.com/mod/ambientsounds) | Nature and cave sounds | Players only |
+| [Particle Rain](https://modrinth.com/mod/particle-rain) | Nicer rain and snow | Players only |
+| **⚡ Performance** | | |
+| [Sodium](https://modrinth.com/mod/sodium) | More frames per second | Players only |
+| [Lithium](https://modrinth.com/mod/lithium) | Faster game logic | Server and players |
+| [FerriteCore](https://modrinth.com/mod/ferrite-core) | Less memory | Server and players |
+| [ModernFix](https://modrinth.com/mod/modernfix) | Faster loading, less memory | Server and players |
+| [Entity Culling](https://modrinth.com/mod/entityculling) | Skips mobs you cannot see | Players only |
+| [More Culling](https://modrinth.com/mod/moreculling) | Skips blocks you cannot see | Players only |
+| [ImmediatelyFast](https://modrinth.com/mod/immediatelyfast) | Faster drawing of the screen | Players only |
+| [Structure Layout Optimizer](https://modrinth.com/mod/structure-layout-optimizer) | Faster generation of new land | Server only |
+| [Clumps](https://modrinth.com/mod/clumps) | Merges XP orbs | Server only |
+| [Chunky](https://modrinth.com/mod/chunky) | Pregenerates the world | Server only |
+| [spark](https://modrinth.com/mod/spark) | Performance reports | Server only |
+
+Libraries, installed automatically for the mods above: Architectury API, Balm, Cloth Config API, CreativeCore, Cristel Lib, FAUNA Engine, Fragmentum, Geckolib, GlitchCore, JamLib, Kotlin for Forge, libIPN, Lithostitched, MezzConfig, Resourceful Config, Searchables, Sophisticated Core, TerraBlender, YetAnotherConfigLib (YACL), YUNG's API.
