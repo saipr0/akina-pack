@@ -47,6 +47,7 @@ Use this page as context when answering questions about the mods on this server.
 | [Controlling](https://modrinth.com/mod/controlling) | Search the key bindings | Players only |
 | [Horseman](https://modrinth.com/mod/horseman) | Better horses: tie them to fences while riding, call yours with a copper horn, and they can swim. | Server and players |
 | [Freecam (Fair Play)](https://modrinth.com/mod/legacyfreecam) | Detach the camera and look around freely. No flying through blocks or using things from the camera. | Server and players |
+| [Better ModList](https://modrinth.com/mod/better-modlist) | A nicer Mods screen: hide libraries, see each mod's settings. | Players only |
 | **🎨 Looks and sound** | | |
 | [Distant Horizons](https://modrinth.com/mod/distanthorizons) | See terrain far past view distance 32 | Server and players |
 | [Iris Shaders](https://modrinth.com/mod/iris) | Shaders | Players only |
@@ -2176,6 +2177,19 @@ These commands require `legacyfreecam.admin`, which ops have by default:
 The plugin has `FreecamApi`, docs are in-progress
 
 For questions or bug reports, contact **o_orl** on Discord
+
+### Better ModList
+Quality of life. Players only. https://modrinth.com/mod/better-modlist
+
+*enhances neoforge modlist by adding options to hide mods, libraries, adding badges to mods to define what it does and more. as well as making it look better.*
+
+better modlist is a unofficial port of Mod Menu to NeoForge which is compatible with synitra connector and fabric mods who use modmenu. 
+
+needs Forge Config Screen on 1.20.1 for the config to work in game
+
+without better modlist
+
+with
 
 ### Distant Horizons
 Looks and sound. Server and players. https://modrinth.com/mod/distanthorizons
