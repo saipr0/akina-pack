@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/betterf3.toml"
+hash = "8796b263fa5d6f93f3ed4c8c581a0455bb7ca55fc981bffae8f2ec73db53d317"
+
+[[files]]
 file = "config/paxi/resourcepacks/enchant-icons-countxd.pw.toml"
 hash = "bb2b6a511327bc8782c7c12c6be81c11fa3fcb7fa4fd10d4093a5170862e1ad5"
 metafile = true
