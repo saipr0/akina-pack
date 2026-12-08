@@ -1,4 +1,4 @@
-# akina modpack 1.2.1
+# akina modpack 1.3.0
 
 Minecraft 1.21.1 with NeoForge 21.1.268. Server: mc.saipr.dev.
 
@@ -62,6 +62,7 @@ Minecraft 1.21.1 with NeoForge 21.1.268. Server: mc.saipr.dev.
 | [Cut Through](https://modrinth.com/mod/cut-through) | Hit mobs through tall grass and flowers without breaking them first. | Players only |
 | [Cubes Without Borders](https://modrinth.com/mod/cubes-without-borders) | Borderless fullscreen, so you can switch windows without the game minimizing. | Players only |
 | [Screenshot Viewer](https://modrinth.com/mod/screenshot-viewer) | Browse your screenshots in game. | Players only |
+| [Curios API](https://modrinth.com/mod/curios) | Extra equipment slots: wear your backpack on your back with a chestplate on | Server and players |
 | **🎨 Looks and sound** | | |
 | [Distant Horizons](https://modrinth.com/mod/distanthorizons) | See terrain far past view distance 32 | Server and players |
 | [Iris Shaders](https://modrinth.com/mod/iris) | Shaders | Players only |

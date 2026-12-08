@@ -1,4 +1,4 @@
-# akina modpack 1.2.1
+# akina modpack 1.3.0
 
 Minecraft 1.21.1 with NeoForge 21.1.268. Server: mc.saipr.dev.
 
@@ -60,6 +60,7 @@ Use this page as context when answering questions about the mods on this server.
 | [Cut Through](https://modrinth.com/mod/cut-through) | Hit mobs through tall grass and flowers without breaking them first. | Players only |
 | [Cubes Without Borders](https://modrinth.com/mod/cubes-without-borders) | Borderless fullscreen, so you can switch windows without the game minimizing. | Players only |
 | [Screenshot Viewer](https://modrinth.com/mod/screenshot-viewer) | Browse your screenshots in game. | Players only |
+| [Curios API](https://modrinth.com/mod/curios) | Extra equipment slots: wear your backpack on your back with a chestplate on | Server and players |
 | **🎨 Looks and sound** | | |
 | [Distant Horizons](https://modrinth.com/mod/distanthorizons) | See terrain far past view distance 32 | Server and players |
 | [Iris Shaders](https://modrinth.com/mod/iris) | Shaders | Players only |
@@ -312,6 +313,7 @@ Default drop rates
 | 36    | Hoglin                                          | 3%            |
 | 37    | Horse                                           | 5%            |
 | 38    | Husk                                            | 3%            |
+| 38.5  | Frostbite                                       | 3%            |
 | 39    | Illusioner                                      | 5%            |
 | 40    | Iron Golem                                      | 3%            |
 | 41    | Llama                                           | 5%            |
@@ -366,10 +368,6 @@ Default drop rates
 | 89    | Zombie Nautilus                                 | 5%            |
 | 90    | Zombie Villager                                 | 7%            |
 | 91    | Zombie                                          | 2%            |
-| 92    | Zombified Piglin                                | 2%            |
-
-Config for 1.21.1
-
 
 (trimmed; full page: https://modrinth.com/mod/mob-heads)
 
@@ -2970,6 +2968,31 @@ If you want to see in detail one of your screenshots, or just go through them, y
 Finally, you can access this screenshots management screen by clicking on a button on the title screen or in the pause menu, or by configuring a key binding.
 
 Hope you will enjoy the mod!
+
+### Curios API
+Quality of life. Server and players. https://modrinth.com/mod/curios
+
+*A flexible and expandable accessory/equipment API for users and developers.*
+
+#### Overview
+
+Curios is a flexible and expandable accessory/equipment API for users and developers. The purpose is to provide functionality for developers to add extra accessory/equipment slots in a convenient and compatible manner, as well as to give users the ability to configure these slots to their preferences. By default, Curios does not add any content except for an inventory GUI. There are no slots and only two items, the latter only being available through the Creative menu and primarily serving as examples for developers to use when coding their own integration.
+
+#### Features
+* **Expandable equipment slots through a central library.** New equipment slots can be made and managed easily through an identifier registry. Identical identifiers will be merged together to avoid functional redundancies and provide maximum compatibility to potential items, while unique identifiers can still be used to mark special types when appropriate.
+* **Slots are only made on-demand.** There are no slots included by default, all slots are created only as needed. This reduces instances where one or more superfluous slots are present without any suitable items to go into the slot.
+* **Slots are completely customizable and manipulable.** Slots can have custom backgrounds, different sizes, and can even be disabled or hidden by default. But how would a player even access disabled slots? Through the API, developers can access functions to enable/disable a player's slots or add/remove a certain number of slots of a given type.
+* **Flexible item->curio relations using the vanilla tag system.** Potential curios are selected through the vanilla tag system, which means that categorizing items into curio types is as easy as creating a .json file in the data/curios/tags folder. Items can be categorized into as many curio types as you want as long as they're tagged in the appropriate files, and these settings can even be overridden entirely. For more information, see the vanilla tag system.
+* **Complete integration with other inventory mechanics.** Mending and Curses will work with all applicable items equipped in the curio slots. There are also various minor features for developers that make it simpler to integrate their current items or mechanics into the curio system.
+* **Accessible from a single GUI.** Curios comes with its own GUI accessible from the inventory that shows all of the available slots to a player. This allows players to see all of the extended equipment slots in a central location without needing to access different inventory GUIs. However, developers can still provide their own GUIs for their mod-specific slots if they want. The default keybinding for the GUI is 'g'.
+
+#### Documentation
+* Setting Up the Development Environment
+* Slots
+* Example Datapack
+* Slots Configuration
+* Commands
+* Legacy Documentation for 1.19.x and Below
 
 ### Distant Horizons
 Looks and sound. Server and players. https://modrinth.com/mod/distanthorizons
