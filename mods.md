@@ -59,6 +59,7 @@ Use this page as context when answering questions about the mods on this server.
 | [Just Zoom](https://modrinth.com/mod/just-zoom) | Zoom in with a key, no spyglass needed. Scroll to zoom further. | Players only |
 | [Cut Through](https://modrinth.com/mod/cut-through) | Hit mobs through tall grass and flowers without breaking them first. | Players only |
 | [Cubes Without Borders](https://modrinth.com/mod/cubes-without-borders) | Borderless fullscreen, so you can switch windows without the game minimizing. | Players only |
+| [Screenshot Viewer](https://modrinth.com/mod/screenshot-viewer) | Browse your screenshots in game. | Players only |
 | **🎨 Looks and sound** | | |
 | [Distant Horizons](https://modrinth.com/mod/distanthorizons) | See terrain far past view distance 32 | Server and players |
 | [Iris Shaders](https://modrinth.com/mod/iris) | Shaders | Players only |
@@ -2950,6 +2951,25 @@ Otherwise, you can configure it by directly editing the `cwb.json` file, stored 
 
 
 (trimmed; full page: https://modrinth.com/mod/cubes-without-borders)
+
+### Screenshot Viewer
+Quality of life. Players only. https://modrinth.com/mod/screenshot-viewer
+
+*View your screenshots in game!*
+
+#### Screenshot Viewer
+
+Screenshot viewer is a mod that allows you to see the screenshots that you have taken while you were gaming! (including the accidental ones you took when you where trying to press F3).
+
+It comes with a great GUI and an in-game configuration thanks to CatConfigMC, a library I myself developped.
+
+Here are two screenshots of the in-game GUI:
+
+If you want to see in detail one of your screenshots, or just go through them, you can click on one to enlarge it and scroll or click on the buttons on the left and right to go to the next one or the previous one.
+
+Finally, you can access this screenshots management screen by clicking on a button on the title screen or in the pause menu, or by configuring a key binding.
+
+Hope you will enjoy the mod!
 
 ### Distant Horizons
 Looks and sound. Server and players. https://modrinth.com/mod/distanthorizons
