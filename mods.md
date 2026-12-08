@@ -39,6 +39,8 @@ Use this page as context when answering questions about the mods on this server.
 | [AppleSkin](https://modrinth.com/mod/appleskin) | Shows food and hunger values | Server and players |
 | [Jade 🔍](https://modrinth.com/mod/jade) | Shows what you are looking at | Server and players |
 | [BetterF3](https://modrinth.com/mod/betterf3) | A cleaner F3 screen. Press F3 + M to pick which lines show. | Players only |
+| [Status Effect Bars Reforged](https://modrinth.com/mod/status-effect-bars-reforged) | A bar under each effect icon that shrinks as the effect runs out. | Players only |
+| [Stylish Effects](https://modrinth.com/mod/stylish-effects) | Smaller effect icons, and your effects show in other menus too. | Players only |
 | [Just Enough Items (JEI)](https://modrinth.com/mod/jei) | Look up any recipe | Players only |
 | [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks) | Faster item dragging | Players only |
 | [Inventory Profiles Next](https://modrinth.com/mod/inventory-profiles-next) | Sort your inventory | Players only |
@@ -62,7 +64,7 @@ Use this page as context when answering questions about the mods on this server.
 | [Chunky](https://modrinth.com/mod/chunky) | Pregenerates the world | Server only |
 | [spark](https://modrinth.com/mod/spark) | Performance reports | Server only |
 
-Libraries, installed automatically for the mods above: Architectury API, Balm, Cloth Config API, Collective, CreativeCore, Cristel Lib, FAUNA Engine, Fragmentum, Geckolib, GlitchCore, JamLib, Kotlin for Forge, libIPN, Lithostitched, MezzConfig, Resourceful Config, Searchables, Sophisticated Core, TerraBlender, YetAnotherConfigLib (YACL), YUNG's API.
+Libraries, installed automatically for the mods above: Architectury API, Balm, Cloth Config API, Collective, CreativeCore, Cristel Lib, FAUNA Engine, Fragmentum, Geckolib, GlitchCore, JamLib, Kotlin for Forge, libIPN, Lithostitched, MezzConfig, Puzzles Lib, Resourceful Config, Searchables, Sophisticated Core, TerraBlender, YetAnotherConfigLib (YACL), YUNG's API.
 
 ## Mod details
 
@@ -1578,6 +1580,122 @@ Video by Boodlyneck
 #### Thanks to @Nirewen for the icon.
 
 #### Post any issues on the GitHub Issues tab
+
+### Status Effect Bars Reforged
+Quality of life. Players only. https://modrinth.com/mod/status-effect-bars-reforged
+
+*A client-side mod that adds small customizable bars to the status effects overlay and in the inventory to show the remaining duration of effects.*
+
+#### Description
+
+A client-side Neo/Forge mod that adds small customizable bars to the status effects overlay and in the inventory to show the remaining duration of effects. Support is available on Discord !
+
+Features:
+
+- Cute little bars
+- Config screen to edit colors and bar positions
+- Bars can be hidden automatically in some specific cases to reduce clutter (e.g. beacon effects and effects with very long durations)
+
+#### **As of v1.0.2 it now includes compat with Stylish Effects !**
+
+#### Credits
+
+- Potentially inspired by SkyUI's active effects HUD
+- `pt_br` translation by FITFC
+- A5b84 for the Fabric version
+
+If you'd like to support me and the development of my mods, I recommend trying out BisectHosting. Use code "project8gbderam" to get 25% off your first month of a gaming server for new customers. They offer 24/7 support and lightning-fast response times, ensuring you're in great hands and providing exceptional assistance for all your gaming needs. https://www.bisecthosting.com/project8gbderam
+
+### Stylish Effects
+Quality of life. Players only. https://modrinth.com/mod/stylish-effects
+
+*Status effect display overhaul: Display them in any menu! And way more compact.*
+
+&emsp;
+&emsp;
+&emsp;&emsp;&emsp;
+
+📖 About:
+Stylish Effects completely overhauls how status effects are displayed. There are multiple modes to choose and countless configuration options available to create the effects display of your dreams.
+
+📚 Contents:
+First of all, the crummy little vanilla hud effects display is replaced with a fancier version which includes an effect timer as well as the current effect amplifier. This display is also now used in the inventory, as it's way more compact and allows for many more effects to be shown before they start to overlap. And this new inventory display is no longer limited to the player inventory, now you can see your active effects in every container!
+But wait, now that status effects are shown small and compact with just an icon, how will you find out how your active effects are called? Don't worry, a handy tooltip is added for that. The tooltip will be even more useful when Just Enough Effect Descriptions by MehVahdJukaar is installed.
+You like the vanilla inventory status effect display and want to keep it or even use it on the hud as well? No problem! You can choose any widget mode you want, or even none. Alongside that there are many configurable settings, such as the screen side for effects, amount of rows and columns, a custom alpha value, text colors, custom screen positions, and much, much more.
+
+📷 Media:
+
+&emsp;&emsp;
+
+Stylish effects in action being very stylish
+&emsp;&emsp;
+Various effect render types can be chosen and configured
+
+&nbsp;
+
+&emsp;&emsp;
+
+Compact effects replace the vanilla display inside of the inventory
+&emsp;&emsp;
+The effects display is shown in every container, not just the inventory
+
+&nbsp;
+
+&emsp;&emsp;
+
+Useful tooltips will appear when effect widgets are hovered
+&emsp;&emsp;
+So many possible settings, create your very own effect display
+
+&nbsp;
+
+&emsp;&emsp;
+&nbsp;
+
+Great JEI and REI compatibility
+&emsp;&emsp;
+&nbsp;
+
+&nbsp;
+
+💡 FAQ:
+Q: How do I configure this mod on Forge?
+A: Install my Config Menus for Forge mod and do it directly in-game!
+Q: How do I configure this mod on Fabric?
+A: Editing configs directly in-game has not yet been implemented. Instead when in a world run the /config showfile &lt;modid&gt; command by choosing either CLIENT or SERVER (depending on the mod), then click the file name (ending with .toml) that appears in chat to be able to manually edit the config file in a separate editor. After saving the file, the config will automatically reload in-game after a couple of seconds, so no game restart required.
+Q: Where can I download this mod for Fabric on versions of Minecraft before 1.19?
+A: Older downloads are found on the old project page.
+
+🏆 Credits:
+Developing Stylish Effects was helped and inspired by:
+
+Deadzoke for inspiring the effect timer display from their Ignite HUD mod
+Dmitrylovin for inspiring the compact effect amplifier display from their Inventory HUD+ mod
+Snownee for a small hack for disabling the default JEI inventory status effect handling from their Mini Effects mod
+
+&emsp;&emsp;
+
+&emsp;&emsp;&emsp;&emsp;&emsp;
+
+&emsp;&emsp;
+
+&nbsp;
+
+&emsp;&emsp;
+
+&nbsp;
+
+&emsp;&emsp;
+
+&nbsp;
+
+&emsp;&emsp;
+
+&nbsp;
+
+&emsp;&emsp;
+
+&nbsp;
 
 ### Just Enough Items (JEI)
 Quality of life. Players only. https://modrinth.com/mod/jei

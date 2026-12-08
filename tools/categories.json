@@ -56,6 +56,8 @@
         "appleskin": "Shows food and hunger values",
         "jade": "Shows what you are looking at",
         "betterf3": "A cleaner F3 screen. Press F3 + M to pick which lines show.",
+        "status-effect-bars-reforged": "A bar under each effect icon that shrinks as the effect runs out.",
+        "stylish-effects": "Smaller effect icons, and your effects show in other menus too.",
         "jei": "Look up any recipe",
         "mouse-tweaks": "Faster item dragging",
         "inventory-profiles-next": "Sort your inventory",
@@ -112,6 +114,7 @@
     "sophisticated-core",
     "terrablender",
     "yacl",
-    "yungs-api"
+    "yungs-api",
+    "puzzles-lib"
   ]
 }
