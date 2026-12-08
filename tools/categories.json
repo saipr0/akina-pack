@@ -71,7 +71,8 @@
         "armor-statues": "Pose and dress armor stands from a simple screen, with ready-made poses.",
         "better-stats": "A clearer statistics screen with search and filters.",
         "boat-item-view": "See the item in your hand while rowing a boat.",
-        "easy-shulker-boxes": "Use shulker boxes and ender chests right from your inventory, without placing them."
+        "easy-shulker-boxes": "Use shulker boxes and ender chests right from your inventory, without placing them.",
+        "just-zoom": "Zoom in with a key, no spyglass needed. Scroll to zoom further."
       }
     },
     {
@@ -133,6 +134,7 @@
     "fzzy-config",
     "paxi",
     "lib-5555ff",
-    "tcdcommons"
+    "tcdcommons",
+    "konkrete"
   ]
 }

@@ -57,6 +57,7 @@ Minecraft 1.21.1 with NeoForge 21.1.268. Server: mc.saipr.dev.
 | [Better Statistics Screen](https://modrinth.com/mod/better-stats) | A clearer statistics screen with search and filters. | Players only |
 | [Boat Item View](https://modrinth.com/mod/boat-item-view) | See the item in your hand while rowing a boat. | Players only |
 | [Easy Shulker Boxes](https://modrinth.com/mod/easy-shulker-boxes) | Use shulker boxes and ender chests right from your inventory, without placing them. | Server and players |
+| [Just Zoom](https://modrinth.com/mod/just-zoom) | Zoom in with a key, no spyglass needed. Scroll to zoom further. | Players only |
 | **🎨 Looks and sound** | | |
 | [Distant Horizons](https://modrinth.com/mod/distanthorizons) | See terrain far past view distance 32 | Server and players |
 | [Iris Shaders](https://modrinth.com/mod/iris) | Shaders | Players only |
@@ -80,4 +81,4 @@ Minecraft 1.21.1 with NeoForge 21.1.268. Server: mc.saipr.dev.
 | [Chunky](https://modrinth.com/mod/chunky) | Pregenerates the world | Server only |
 | [spark](https://modrinth.com/mod/spark) | Performance reports | Server only |
 
-Libraries, installed automatically for the mods above: 5555ff-lib, Architectury API, Balm, Cloth Config API, Collective, CreativeCore, Cristel Lib, FAUNA Engine, Fragmentum, Fzzy Config, Geckolib, GlitchCore, JamLib, Kotlin for Forge, libIPN, Lithostitched, MezzConfig, Paxi, Puzzles Lib, Resourceful Config, Searchables, Sophisticated Core, TCDCommons API, TerraBlender, YetAnotherConfigLib (YACL), YUNG's API.
+Libraries, installed automatically for the mods above: 5555ff-lib, Architectury API, Balm, Cloth Config API, Collective, CreativeCore, Cristel Lib, FAUNA Engine, Fragmentum, Fzzy Config, Geckolib, GlitchCore, JamLib, Konkrete, Kotlin for Forge, libIPN, Lithostitched, MezzConfig, Paxi, Puzzles Lib, Resourceful Config, Searchables, Sophisticated Core, TCDCommons API, TerraBlender, YetAnotherConfigLib (YACL), YUNG's API.

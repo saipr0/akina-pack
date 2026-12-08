@@ -55,6 +55,7 @@ Use this page as context when answering questions about the mods on this server.
 | [Better Statistics Screen](https://modrinth.com/mod/better-stats) | A clearer statistics screen with search and filters. | Players only |
 | [Boat Item View](https://modrinth.com/mod/boat-item-view) | See the item in your hand while rowing a boat. | Players only |
 | [Easy Shulker Boxes](https://modrinth.com/mod/easy-shulker-boxes) | Use shulker boxes and ender chests right from your inventory, without placing them. | Server and players |
+| [Just Zoom](https://modrinth.com/mod/just-zoom) | Zoom in with a key, no spyglass needed. Scroll to zoom further. | Players only |
 | **🎨 Looks and sound** | | |
 | [Distant Horizons](https://modrinth.com/mod/distanthorizons) | See terrain far past view distance 32 | Server and players |
 | [Iris Shaders](https://modrinth.com/mod/iris) | Shaders | Players only |
@@ -78,7 +79,7 @@ Use this page as context when answering questions about the mods on this server.
 | [Chunky](https://modrinth.com/mod/chunky) | Pregenerates the world | Server only |
 | [spark](https://modrinth.com/mod/spark) | Performance reports | Server only |
 
-Libraries, installed automatically for the mods above: 5555ff-lib, Architectury API, Balm, Cloth Config API, Collective, CreativeCore, Cristel Lib, FAUNA Engine, Fragmentum, Fzzy Config, Geckolib, GlitchCore, JamLib, Kotlin for Forge, libIPN, Lithostitched, MezzConfig, Paxi, Puzzles Lib, Resourceful Config, Searchables, Sophisticated Core, TCDCommons API, TerraBlender, YetAnotherConfigLib (YACL), YUNG's API.
+Libraries, installed automatically for the mods above: 5555ff-lib, Architectury API, Balm, Cloth Config API, Collective, CreativeCore, Cristel Lib, FAUNA Engine, Fragmentum, Fzzy Config, Geckolib, GlitchCore, JamLib, Konkrete, Kotlin for Forge, libIPN, Lithostitched, MezzConfig, Paxi, Puzzles Lib, Resourceful Config, Searchables, Sophisticated Core, TCDCommons API, TerraBlender, YetAnotherConfigLib (YACL), YUNG's API.
 
 ## Mod details
 
@@ -2649,6 +2650,71 @@ For manual configuration using an external text editor all files are found at .m
 &emsp;&emsp;
 
 © 2026 @heyitsfuzs. All rights reserved. This page was last edited on 11 September 2026, at 06:44 (UTC).
+
+### Just Zoom
+Quality of life. Players only. https://modrinth.com/mod/just-zoom
+
+*Lots of new features and improvements for the Spyglass, plus a standalone zooming mode!*
+
+**Just Zoom** adds lots of new features and improvements to the Spyglass, and also adds a standalone zooming mode that does not require the Spyglass to work.
+
+#### What The Mod Gives You
+
+- **Full Spyglass Integration**: All of Just Zoom's features are available for both the Spyglass and the standalone zoom (can be disabled in settings).
+- **Mouse Wheel Zooming**: Adjust the zoom level by using your mouse wheel!
+- **Increased Zoom Level**: Zoom in a _looooot_ further than with the Vanilla Spyglass!
+- **Zooming in Third-Person**: Normally you can't zoom while in third-person, but Just Zoom got your back!
+- **Hiding the HUD While Zooming**: You probably never noticed, but the HUD stays visible while zooming. Now that you will constantly notice and be annoyed by it, install Just Zoom to get back your peace of mind.
+- **Just Works, But Also Highly Customizable**: It doesn't matter if you want a mod that simply _works_ out of the box, or if you want to customize the hell out of your zooming experience, Just Zoom works for both types of people.
+- **Settings That Make Sense**: Unlike other mods, Just Zoom explains all its settings in a way that everyone understands, and it uses common everyday-units like seconds and percentage, instead of over-complicated stuff like "zoom scaling multipliers".
+- **Removing The Spyglass Overlay**: ..or adding it to the standalone zoom. No matter what your preferences are, you can do it with Just Zoom.
+- **Making the Spyglass Shut Up**: _Click-click-click, clack-clack-clack_, or simply no sound at all, if you don't feel like it right now.
+- **And much more!**
+
+_And yes, it also allows you to zoom in on your face and the back of your head, if you, for some reason, want that._
+
+#### How to Use
+
+Grab a **Spyglass** and zoom in, that's it. Nothing to configure, if you just need a better zooming experience.
+
+Use your **mouse wheel** to adjust the zoom level.
+
+Or press **Z** by default (**Y** on some keyboard layouts), for the **standalone zoom**.
+
+If you want to configure the mod, press **B** by default, to open the mod's settings. You can also open the settings via Mod Menu in Fabric, and via the Mods menu on (Neo)Forge.
+
+#### Disabling Standalone Zoom on Servers
+
+Server owners can turn off zooming with the zoom key, so players can only zoom with a spyglass.
+
+1. Install Just Zoom (3.1.0 or newer) and Konkrete on your server.
+2. Start the server once, then stop it.
+3. Open `config/justzoom/config.json` and set `allow_standalone_zoom` to `false`.
+4. Start the server again. Changes only apply after a restart.
+
+Players who press the zoom key now get a chat message telling them to use a spyglass instead. Zooming with a spyglass keeps working as usual.
+
+Just Zoom stays optional: players without the mod can still join your server, and players with the mod can still join servers without it, where all zoom features work normally.
+
+For singleplayer and LAN worlds, the same option in your own game's `config/justzoom/config.json` applies.
+
+#### Copyright & Licensing
+
+Just Zoom Copyright © 2021-2026 Keksuccino.
+
+Just Zoom is licensed under DSMSLv3.1 (DON'T SNATCH MA STUFF LICENSE V3.1).
+
+See LICENSE.md for more information about the license.
+
+Both the logo and the icon are made by a real human artist. They are not AI-generated.
+
+#### Server Needed?
+
+Looking to play Minecraft with friends but setting up a server is just too time-consuming?
+
+No worries! Simply rent a pre-configured server and start playing _in a snap_.
+
+Just click the image below and use code **keksuccino** to enjoy a **25% discount** on your first month! You can also click the code itself if your ad blocker hides the banner.
 
 ### Distant Horizons
 Looks and sound. Server and players. https://modrinth.com/mod/distanthorizons
