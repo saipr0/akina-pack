@@ -9,6 +9,11 @@ file = "config/defaultoptions/keybindings.txt"
 hash = "3fefdc88a044bc55673ed9e08dd400787b78f5b8229b59c766154f3324b87ae7"
 
 [[files]]
+file = "config/inventoryprofilesnext/inventoryprofiles.json"
+hash = "df7e9157ed34630ccee23de498187884a8d6df34c238872be9518fbd779e03c0"
+preserve = true
+
+[[files]]
 file = "config/paxi/resourcepacks/enchant-icons-countxd.pw.toml"
 hash = "bb2b6a511327bc8782c7c12c6be81c11fa3fcb7fa4fd10d4093a5170862e1ad5"
 metafile = true
@@ -27,6 +32,21 @@ metafile = true
 file = "config/paxi/resourcepacks/slightly-improved-font.pw.toml"
 hash = "4a398f98def6d9bafed27b9c7b89f45994bebbb0da79b7bbebeee04efbcd7f3b"
 metafile = true
+
+[[files]]
+file = "config/xaero/minimap/profiles/default.cfg"
+hash = "197793c83019f36fbb43bd11e06a0e2d67a36844375e3cfa1699a7f99be9cc96"
+preserve = true
+
+[[files]]
+file = "config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json"
+hash = "b9cdea7f2ac33dce516f7449da967e5a7f0362c4ee9a4bb828779e361fc3cd38"
+preserve = true
+
+[[files]]
+file = "config/xaero/world-map/profiles/default.cfg"
+hash = "fb3f5544812f1b7460ca63d7207a816d7d881259f9ad9a1256a5c629a5541274"
+preserve = true
 
 [[files]]
 file = "mods/ambientsounds.pw.toml"

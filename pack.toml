@@ -1,11 +1,11 @@
 name = "akina"
-version = "1.2.1"
+version = "1.2.2"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "fc0afc96a18b6ab087df4966c5662124913840b2c6c9fc96c4c71e25d7e70950"
+hash = "0e9849488a6edc15531bec52c2ee0675196c5a9be5547ef9456109dd09a6f55c"
 
 [versions]
 minecraft = "1.21.1"
