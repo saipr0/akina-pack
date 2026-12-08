@@ -58,6 +58,7 @@ Use this page as context when answering questions about the mods on this server.
 | [Easy Shulker Boxes](https://modrinth.com/mod/easy-shulker-boxes) | Use shulker boxes and ender chests right from your inventory, without placing them. | Server and players |
 | [Just Zoom](https://modrinth.com/mod/just-zoom) | Zoom in with a key, no spyglass needed. Scroll to zoom further. | Players only |
 | [Cut Through](https://modrinth.com/mod/cut-through) | Hit mobs through tall grass and flowers without breaking them first. | Players only |
+| [Cubes Without Borders](https://modrinth.com/mod/cubes-without-borders) | Borderless fullscreen, so you can switch windows without the game minimizing. | Players only |
 | **🎨 Looks and sound** | | |
 | [Distant Horizons](https://modrinth.com/mod/distanthorizons) | See terrain far past view distance 32 | Server and players |
 | [Iris Shaders](https://modrinth.com/mod/iris) | Shaders | Players only |
@@ -2788,6 +2789,167 @@ For manual configuration using an external text editor all files are found at .m
 &emsp;&emsp;
 
 © 2026 @heyitsfuzs. All rights reserved. This page was last edited on 11 September 2026, at 06:44 (UTC).
+
+### Cubes Without Borders
+Quality of life. Players only. https://modrinth.com/mod/cubes-without-borders
+
+*Allows you to play Minecraft in a borderless fullscreen window.*
+
+#### Cubes Without Borders
+
+A mod that allows you to play Minecraft in a borderless fullscreen window. This means you can keep the game open while interacting with other applications on a different monitor, or even directly on top of Minecraft itself, without the game being minimized.
+
+Unlike other "borderless fullscreen" mods, **Cubes Without Borders** is highly configurable, does not hinder your input latency, and explicitly supports all major platforms - Linux, macOS, and even Windows - instead of providing a passable experience for only one group of players while making it seem as though others do not exist.
+
+----
+
+#### Usage
+
+To enable non-exclusive fullscreen, go to the `Video Settings` tab, where you would typically find the `Fullscreen` setting, and switch it to one of the newly added options: `Borderless` or `Windowed` - whichever works best for you.
+
+Depending on whether you have Sodium installed, you may find these options in one of the following locations:
+
+|  |  |
+| - | - |
+
+Additionally, the mod introduces two new startup flags, `--borderless` and `--windowed`, which force the game to launch in borderless or windowed fullscreen mode, respectively, regardless of your current settings.
+
+----
+
+#### FAQ
+
+I'm a Windows user and...
+
+That is a problem indeed, my friend! In all seriousness, though, if you are having issues with borderless fullscreen, you can switch to windowed fullscreen and see which one works better for you.
+
+Additionally, it's generally recommended to use CWB alongside Sodium, as it fixes many hardware- and driver-specific issues that might otherwise hinder your experience.
+
+On Windows, my cursor becomes invisible in inventories when fullscreen is enabled.
+
+As mentioned earlier, you can switch to windowed fullscreen in Video Settings, as proper fullscreen mode does not seem to work correctly on your system.
+
+It's worth noting, however, that what you are experiencing is not a problem with the mod, but rather an issue with your system that you might be able to fix. People commonly report their cursor becoming invisible in games on Windows in the following scenarios:
+
+- When using Medal
+- When using OBS on Windows 11 with the "Windows 10+ Capturing Method" enabled for the source
+- When the "Display pointer trails" option is enabled in the Control Panel
+- Due to your usual causes, such as broken and/or outdated drivers
+
+The mod doesn't seem to work with Sodium.
+
+Please, make sure you have the latest versions of both Sodium and CWB installed, and verify that the `Fullscreen Mode` option in Sodium's settings provides four options: `Off`, `Exclusive`, `Borderless`, and `Windowed`. If any of them are missing, or if the setting itself is but a simple toggle, you are using outdated versions of the mods.
+
+No worries, though! Even if you are unable to update, you can always access vanilla Video Settings from Sodium's custom screen by pressing Ctrl + Shift + P - there you'll be able to find the modified Fullscreen setting.
+
+In fact, if you simply toggle fullscreen by pressing F11, for example, you should immediately jump straight into the borderless mode, as it's set as your preferred fullscreen mode by default.
+
+On Linux, I want to keep a Picture-in-Picture window opened by my browser on top of the game. However, it always goes behind the game window when I switch my focus back to Minecraft.
+
+Due to the stacking order defined by the FreeDesktop specification, conforming desktop environments like KDE Plasma *(rare GNOME W)* place PiP windows behind focused fullscreen applications. Thankfully, you can always change the layer assigned to the window you want to keep above your game by using window rules. Here's an example of how to do this for Firefox:
+
+----
+
+#### Config
+
+The mod provides a simple configuration screen that can be accessed if you have `YACL` or `Cloth Config` installed:
+
+Otherwise, you can configure it by directly editing the `cwb.json` file, stored in your mod loader's default configuration directory:
+
+```jsonc
+{
+    // Specifies whether the game should start in windowed, exclusive fullscreen,
+    // borderless fullscreen, or windowed fullscreen mode.
+    //
+    // Should be one of: "OFF", "EXCLUSIVE", "BORDERLESS", or "WINDOWED".
+    "fullscreenMode": "OFF",
+
+    // Specifies whether the game should enter exclusive or borderless fullscreen mode
+    // when a player attempts to switch to fullscreen using a keybinding (e.g., F11).
+    //
+    // Should be either "EXCLUSIVE", "BORDERLESS", or "WINDOWED".
+    "preferredFullscreenMode": "BORDERLESS",
+
+    // Specifies whether to postpone entering fullscreen mode until Minecraft is fully loaded.
+    //
+    // Enabling this option may result in a smoother startup sequence and can fix rare issues
+    // on systems with faulty drivers that do not immediately allow certain windows to enter
+    // fullscreen mode at a resolution that differs from the default one.
+    "useDelayedFullscreen": true,
+
+    // Specifies whether to use a full-resolution framebuffer on platforms where
+    // screen coordinates can be scaled relative to pixel coordinates, such as
+    // macOS and Wayland (Linux).
+    //
+    // Disabling this option may lead to a significant performance boost
+    // at the cost of image quality.
+    "useScaledFramebuffer": true,
+
+    // On supported platforms (e.g., macOS), specifies whether to automatically
+    // hide the dock in non-exclusive fullscreen modes, so it can be revealed by
+    // moving the mouse to the edge of the screen, instead of disabling it entirely.
+    "autoHideDock": false,
+
+    // On supported platforms (e.g., macOS), specifies whether to automatically
+    // hide the menu bar in non-exclusive fullscreen modes, so it can be revealed by
+    // moving the mouse to the edge of the screen, instead of disabling it entirely.
+    "autoHideMenuBar": false,
+
+    // When "pauseOnLostFocus" is enabled, specifies whether its effect should
+    // also apply to multiplayer sessions, where the game cannot be truly paused.
+    //
+    // Note: "pauseOnLostFocus" is a vanilla option, and should be
+    // looked for in the standard "options.txt" file.
+    "pauseOnLostFocusDuringMultiplayer": true,
+
+    // Controls which fullscreen mode is enabled when
+    // "fullscreenMode" is set to "EXCLUSIVE".
+    "exclusiveFullscreenType": "@default",
+
+    // Controls which fullscreen mode is enabled when
+    // "fullscreenMode" is set to "BORDERLESS".
+    "borderlessFullscreenType": "@borderless",
+
+    // Controls which fullscreen mode is enabled when
+    // "fullscreenMode" is set to "WINDOWED".
+    "windowedFullscreenType": "@windowed",
+
+    // Provides configuration overrides for the Linux operating system.
+    // Properties defined within this section take precedence over
+    // their top-level counterparts.
+    "linux": {
+        "exclusiveFullscreenType": "minecraft:default",
+        "borderlessFullscreenType": "linux:borderless",
+        "windowedFullscreenType": "minecraft:maximized"
+    },
+
+    // Provides configuration overrides for the macOS operating system.
+    // Properties defined within this section take precedence over
+    // their top-level counterparts.
+    "macos": {
+        "exclusiveFullscreenType": "minecraft:default",
+        "borderlessFullscreenType": "macos:borderless",
+        "windowedFullscreenType": "macos:windowed"
+    },
+
+    // Provides configuration overrides for the Windows operating system.
+    // Properties defined within this section take precedence over
+    // their top-level counterparts.
+    "windows": {
+        "exclusiveFullscreenType": "minecraft:default",
+        "borderlessFullscreenType": "minecraft:windowed",
+        "windowedFullscreenType": "windows:windowed"
+    }
+}
+```
+
+#### Fullscreen Types
+
+| Name | Description |
+|------|-------------|
+| `minecraft:default` | Minecraft's default exclusive fullscreen mode.
+
+
+(trimmed; full page: https://modrinth.com/mod/cubes-without-borders)
 
 ### Distant Horizons
 Looks and sound. Server and players. https://modrinth.com/mod/distanthorizons

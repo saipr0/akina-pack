@@ -60,6 +60,7 @@ Minecraft 1.21.1 with NeoForge 21.1.268. Server: mc.saipr.dev.
 | [Easy Shulker Boxes](https://modrinth.com/mod/easy-shulker-boxes) | Use shulker boxes and ender chests right from your inventory, without placing them. | Server and players |
 | [Just Zoom](https://modrinth.com/mod/just-zoom) | Zoom in with a key, no spyglass needed. Scroll to zoom further. | Players only |
 | [Cut Through](https://modrinth.com/mod/cut-through) | Hit mobs through tall grass and flowers without breaking them first. | Players only |
+| [Cubes Without Borders](https://modrinth.com/mod/cubes-without-borders) | Borderless fullscreen, so you can switch windows without the game minimizing. | Players only |
 | **🎨 Looks and sound** | | |
 | [Distant Horizons](https://modrinth.com/mod/distanthorizons) | See terrain far past view distance 32 | Server and players |
 | [Iris Shaders](https://modrinth.com/mod/iris) | Shaders | Players only |
