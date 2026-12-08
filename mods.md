@@ -45,12 +45,16 @@ Use this page as context when answering questions about the mods on this server.
 | [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks) | Faster item dragging | Players only |
 | [Inventory Profiles Next](https://modrinth.com/mod/inventory-profiles-next) | Sort your inventory | Players only |
 | [Controlling](https://modrinth.com/mod/controlling) | Search the key bindings | Players only |
+| [Horseman](https://modrinth.com/mod/horseman) | Better horses: tie them to fences while riding, call yours with a copper horn, and they can swim. | Server and players |
 | **🎨 Looks and sound** | | |
 | [Distant Horizons](https://modrinth.com/mod/distanthorizons) | See terrain far past view distance 32 | Server and players |
 | [Iris Shaders](https://modrinth.com/mod/iris) | Shaders | Players only |
 | [Sound Physics Remastered](https://modrinth.com/mod/sound-physics-remastered) | Real echoes in caves | Players only |
 | [AmbientSounds](https://modrinth.com/mod/ambientsounds) | Nature and cave sounds | Players only |
 | [Particle Rain](https://modrinth.com/mod/particle-rain) | Nicer rain and snow | Players only |
+| [Subtle Effects](https://modrinth.com/mod/subtle-effects) | Lots of small particles and sounds: sparks from fire, dust when running, a heartbeat when low on health. | Server and players |
+| [Cave Dust Rethinking](https://modrinth.com/mod/cave-dust-rethinking) | Floating white dust in caves. | Players only |
+| [Fusion (Connected Textures)](https://modrinth.com/mod/fusion-connected-textures) | Glass blocks join into one clean pane, with no lines between them. | Players only |
 | **⚡ Performance** | | |
 | [Sodium](https://modrinth.com/mod/sodium) | More frames per second | Players only |
 | [Lithium](https://modrinth.com/mod/lithium) | Faster game logic | Server and players |
@@ -64,7 +68,7 @@ Use this page as context when answering questions about the mods on this server.
 | [Chunky](https://modrinth.com/mod/chunky) | Pregenerates the world | Server only |
 | [spark](https://modrinth.com/mod/spark) | Performance reports | Server only |
 
-Libraries, installed automatically for the mods above: Architectury API, Balm, Cloth Config API, Collective, CreativeCore, Cristel Lib, FAUNA Engine, Fragmentum, Geckolib, GlitchCore, JamLib, Kotlin for Forge, libIPN, Lithostitched, MezzConfig, Puzzles Lib, Resourceful Config, Searchables, Sophisticated Core, TerraBlender, YetAnotherConfigLib (YACL), YUNG's API.
+Libraries, installed automatically for the mods above: Architectury API, Balm, Cloth Config API, Collective, CreativeCore, Cristel Lib, FAUNA Engine, Fragmentum, Fzzy Config, Geckolib, GlitchCore, JamLib, Kotlin for Forge, libIPN, Lithostitched, MezzConfig, Paxi, Puzzles Lib, Resourceful Config, Searchables, Sophisticated Core, TerraBlender, YetAnotherConfigLib (YACL), YUNG's API.
 
 ## Mod details
 
@@ -1961,6 +1965,162 @@ It is fine to use this mod in a modpack! Just don't ask me about it!
 
 **This project is sponsored by Nodecraft. Use code JARED for 30% off your first month of service!**
 
+### Horseman
+Quality of life. Server and players. https://modrinth.com/mod/horseman
+
+*Improved horses: faster hitching, smooth riding, QOL features and more...*
+
+#### Riding horses sometimes annoys you? Wait, what do you mean by "No"? 
+#### Well, then this mods adds horse improvements you haven't thought you needed.
+
+#### Features:
+
+#### Fastest Lead In the West
+
+When mounted, clicking on a fence will leash the horse to it. Requires Lead in the special slot that's added to horse inventory.
+
+When the leash is removed or broken - Lead will not drop and will remain in the slot.
+
+  How it looks:
+
+  Your browser does not support the video.
+
+#### Loudest Horn in the East 
+*1.21+*
+
+Copper Horn is back. And it can be used to summon a horse from any location in the world.
+- Firstly you need to bind the horse to your instrument with [Sneak+Use].
+- Then you can call your horse by just tooting the horn.
+- Different players can use the same sound for different horses, because the animal can tell who toots the horn somehow.
+  - Probably due to slight differences in horn use (it would be hard to toot exactly like the other person).
+- The horse remembers it's owner, so you can't bind the horse that's already bound to another player.
+
+*Note: you bind the horse to the sound, not to the horn itself. If you lose the horn, you can call the horse with new one, provided it has the same instrument.*
+
+*1.21.10+*
+*No longer has instruments - horn has single unique sound instead. Binds only one horse.*
+
+#### Sink Rate, Pull Up!
+*Up to 1.21.11*
+
+Ridden horses can swim now. Press jump (spacebar) when in water.
+
+Camels, Skeleton and Zombie horses are exceptions, by default. Configurable with *'#horseman:cannot_swim'* entity tag.
+
+  How it looks:
+
+  Your browser does not support the video.
+
+#### Get In a Boat and Set Course With a Horse
+
+Horses now fit in boats.
+
+  How it looks:
+
+#### Trees? What do you mean there's trees out there?
+
+*1.21+*
+
+Makes traversing forests easier by tweaking Leaves collision. You'll get stuck on leaves much less now. Or you can turn off all leaves collision when mounted, if you hate them that much.
+
+#### What Are You Doing, Step-Height?
+
+Increases horse step height by 10%. Allows riding up a path to a full block and not get stuck.
+
+  How it looks:
+
+  Your browser does not support the video.
+
+#### Experienced Miner
+
+When mounted, your mining speed will remain the same as on ground. Removes 80% block break speed penalty when mounted.
+
+  How it looks:
+
+  Your browser does not support the video.
+
+#### Get Rotated, Horse
+
+Keeps player's looking direction when mounting a horse. Rotates horse instead of you.
+
+#### Look Around
+
+When horse is not moving, player can move the camera independently of the ridden horse, up to 100 degrees (after which horse will follow the rotation).
+
+#### Keep Your Speed
+
+Reduces slowdown when riding down blocks (looks like opposite of step-up).
+
+Keeps greater portion of horse's ground speed when airborne. Improves horizontal jump distance.
+
+#### Moved Correctly
+
+Fixes jitter and reset back when riding up blocks (especially stairs). Mojang bug: MC-100830
+
+#### Patient Horse
+
+Saddled horse will not go too far from where it was left by it's owner. Limits horse wandering distance.
+
+Default radius is 16, to not make hitching obsolete.
+
+#### Magic Trick
+
+Makes horse disappear (almost) when rider is looking down. Watch your step!
+
+  How it looks:
+
+  Your browser does not support the video.
+
+#### Inventory Switcheroo
+
+Adds a button and a hotkey to switch between horse inventory and yours.
+
+  How it looks:
+
+#### Heads Up (Display)
+
+Improves GUI when mounted: Jumping meter will only show up when jumping; Makes hunger bar always visible;
+
+  How it looks:
+
+#### Heads Down
+
+Slightly improves visibility by lowering horse head position as well as rotating it forward.
+
+#### Stop Killing Horses To Make Chests
+
+Using Shears on a Donkey, Mule or Llama with a chest attached will remove the chest and drop it's contents.
+
+#### Look a Gift Horse in the Mouth
+
+*1.21+*
+
+Tooltip with horse stats will show when holding a food item that horse likes.
+
+#### Other
+
+- Fixes horizontal camera lag when mounted. MC-259512.
+- Using saddle on a horse when in creative mode will instantly tame it.
+- Jump meter will not fill up when swimming.
+- Horses "jeb_" will become the rainbow. _(Up to 1.21.8)_
+- Leather Horse Armor allows walking on Powder Snow.
+- Dismount in the looking direction.
+- Backported Leash Knot sounds from 1.21.6.
+
+#### Everything is, of horse, configurable.
+
+#### Did you know that Donkeys, Mules, Llamas and Camels are **Abstract Horses**?
+
+At least they a considered as such in Minecraft's code. 
+
+That means that most of the features of Horseman are applicable to these creatures as well.
+
+#### Some of the features in Horseman are ported or adapted from the mod **Horse Buff**.
+
+Author of Horse Buff is stopping development on it, and asked me if I want to include their features in my mod.
+
+#### Enjoying the mod? Your support would allow me to continue working on it and on other mods!
+
 ### Distant Horizons
 Looks and sound. Server and players. https://modrinth.com/mod/distanthorizons
 
@@ -2242,6 +2402,237 @@ Particle effects can use any texture provided in the particles folder in your pa
 
 You can create or edit particles with the in-game menu, and copy-paste the `particles.json` from 
 `config/particlerain` into your resource pack once you're done!
+
+### Subtle Effects
+Looks and sound. Server and players. https://modrinth.com/mod/subtle-effects
+
+*Adding many new subtle details through particles and a few sounds*
+
+#### **📘 Description**
+Adding many new subtle details through particles and a few sounds. All of which can be toggled, and some can be further customized. The mod also comes with built-in particle culling and a particle render distance. This mod was designed to be mainly client-sided, but there are a few features that require server access to work, see the FAQ for more details.
+
+**✨ Some Key Features**
+- Particle culling
+- Particle render distance
+- Fire-related blocks (fire, campfires, candles, torches, etc) have sparks
+- Villagers and players snore and have Z particles
+- Slimes leave a trail of slime
+- Glowstone and redstone blocks emit dust particles
+- Allay and Vexes emit magic
+- Shearing a sheep drops fluff
+- Burning entities have sparks, smoke, and flames
+- Vanilla smoke has been replaced with updated textures similar to campfire smoke
+- Players with 3 hearts or less have a heartbeat
+- Players with 3 hunger or less have stomach growling
+- Wearing a mob head will apply the spectator shader for that mob (currently only for the creeper head and Enderman head from Supplemenaries)
+- Players and a few mobs have running dust clouds
+- Mobs have dust clouds when they hit the ground
+- And much more...
+
+A full list of features can be found on the wiki.
+
+Requires Fzzy Config.
+
+📜 Terms of Use
+
+**You may**
+
+✅ Use this mod as a reference to understand and or create something of your own, as long as it is not a copy or recreation
+
+✅ Use this mod in modpacks with credit and one or more links to any of the project pages*
+
+✅ Edit for personal use
+
+✅ Use this mod for/in YouTube videos or streams with credit and one or more links to any of the project pages*
+
+✅ Create resource packs, data packs, and addon mods for this mod
+
+**You may not**
+
+❌ Reupload/publish this mod to any website without explicit permission from me and one or more links
+to any of the project pages*
+
+❌ Redistribute edited or unedited assets** from this mod without permission from me and credit
+
+\* Project pages include CurseForge, Modrinth, Planet Minecraft, GitHub
+
+\** Assets include logos, banners, textures, models, etc
+
+---
+
+#### 📚 F.A.Q
+
+**Q:** Can *{XYZ}* feature be disabled?
+
+**A:** Yes, all features can be disabled in the config menu. If you find that a feature/change cannot be disabled, please report it as a bug
+
+**Q:** How to disable Dust Clouds?
+
+**A:** The configs for dust clouds are located in the `Entities/Dust Clouds` config section
+
+**Q:** How to disable dropped item particles?
+
+**A:** The configs for dropped item particles are located in the `Items/Item Rarity` config section and can be disabled by changing `Particle Display Type` to `OFF`
+
+**Q:** Will you support Forge?
+
+**A:** Absolutely not, Forge 1.20.1 is the only version I will support Forge on.
+
+**Q:** What game environment does the mod run in?
+
+**A:** The mod was designed to run client side, however, some extra features and details only work if the mod is also installed on the server. If installed on the server, all clients, including those running on LAN servers, will need the mod installed to join. For a list of features that require server access, visit the wiki.
+Note: Forge 1.20.1 does NOT support the mod running client side only.
+
+**Q:** Does this mod work with Fancy Block Particles, Particle Core, Visuality, Effective, 
+Effectual, or Particular?
+
+**A:** Yes
+
+**Q:** Do you take suggestions/feature requests?
+
+**A:** Yes, suggestions and feedback in general are much appreciated. You can provide feedback/suggestions in a GitHub issue, the CurseForge comments, or on my Discord Server. Please keep your suggestions somewhat Minecraft-y, e.g.
+
+**Q:** The mod isn't working/no particles are appearing.
+
+**A:** Check your `Video Settings` to make sure that the Particles setting is not set to minimal
+
+**Q:** Will you support Forge beyond 1.20.1?
+
+**A:** Absolutely not
+
+---
+
+#### **💬 Translations**
+Feel free to translate this mod into any language or update existing translations. To get your translation into the mod, make a pull request on GitHub with the translated language file.
+
+All translators are credited in the list below.
+- Simplified Chinese: kuhananxianglai
+- Traditional Chinese: OutlinedArc217
+- Literal Chinese: OutlinedArc217
+- Japanese: gohkenytp, Kazumadness, KAGUYA-1137
+- Mexican Spanish: TheLegendofSaram
+- Korean: sunbatheproductions
+- Russian: Det-rovv
+- Ukrainian: sunbatheproductions
+
+---
+
+#### **📢 Addtional Credit**
+Stomach Growling Sound Effect, licensed under CC0
+
+---
+
+Want to play with your friends on a server? Get 15% off your first month with code `einstein`.
+Click here or on the banner below to get started!
+
+### Cave Dust Rethinking
+Looks and sound. Players only. https://modrinth.com/mod/cave-dust-rethinking
+
+*Adds the white ash particles from the Basalt Deltas biome to caves.*
+
+Original mod - Cave Dust by LizIsTired
+
+#### What is different from the original?
+
+Cave Dust Rethinking keeps the atmosphere and core dust-generation behavior of the original mod while improving performance and reliability.
+
+- Dust no longer appears inside solid blocks or fluids.
+- The default particle density has been rebalanced from 25 to 14, keeping caves visibly dusty with a smaller FPS impact.
+- Particle processing has been optimized to reduce unnecessary calculations.
+- Configuration values are checked to prevent invalid settings from causing problems.
+- Compatible with particle optimization mods such as AsyncParticles, Smart Particles, and Particle Core.
+- Support has been added for newer Minecraft versions and additional mod loaders.
+
+The particle density can still be adjusted in the configuration if you prefer more or less dust.
+
+### Fusion (Connected Textures)
+Looks and sound. Players only. https://modrinth.com/mod/fusion-connected-textures
+
+*Fusion allows resource packs to use additional texture and model types such as connected textures!*
+
+#### Fusion Connected Textures
+
+Fusion is a library for both Forge and Fabric which adds additional resource pack features such as connected textures and custom entity models to be used in resource packs and other mods!
+Integration with Fusion can be done optionally for a soft dependency.
+
+#### 📖 Wiki
+#### For resource pack developers:
+https://github.com/SuperMartijn642/Fusion/wiki#for-resource-packs
+#### For mod developers:
+https://github.com/SuperMartijn642/Fusion/wiki#for-mod-developers
+
+####   
+
+#### Resource packs
+
+Here's a list of resource packs available for Fusion.
+
+**Official resource packs:**
+-  Fusion Block Transitions
+-  Fusion Connected Blocks
+-  Fusion Connected Glass
+-  Fusion Emissive Ores
+-  Fusion Stacking Items
+-  Fusion 3D Items
+
+**Third-party resource packs:**
+-  Connected Bricks (Fusion)
+-  Connected Paths (Fusion)
+-  Connected Rocks (Fusion)
+-  Deep Origins Overlays
+-  Glowing Emissive Ores - Fusion
+-  Immersive Snowy Leaves (Bushy Leaves)
+-  Midnighttigger's Better Grass & Snow
+-  Midnighttigger's Default Connected Textures
+-  Midnighttigger's Connected Textures Addons
+-  Snow Side Texture
+
+#### _(This is not a comprehensive list. If you made a resource pack which is compatible with Fusion and would like it listed here, feel free to send me a message on Discord.)_
+
+You can also see all resource packs on Modrinth that use Fusion using the following link: https://modrinth.com/discover/resourcepacks?dep=required,optional:p19vrgc2
+
+####   
+
+#### Connecting textures
+
+Connected textures are textures with a special layout which allows them to connect to other blocks when combined with the connecting model type. Fusion offers 7 different connecting texture layouts for different situations.  
+Here are examples of the full and compact layouts:  
+
+####   
+
+#### Scrolling textures
+Scrolling textures are a type of animated texture which scrolls over an image. The scrolling can occur from any corner to any other corner of the texture, even diagonal!
+Here is an example of a conveyor belt:
+
+####   
+
+#### Continuous textures
+Continuous textures allow creating textures which span multiple blocks!
+
+####   
+
+#### 📐 Block overlays
+Using the features provided by the connecting model and connecting texture type, you can also create block overlays!  
+
+####   
+
+#### Custom entity models
+Custom entity models and entity model modifiers allow resource packs to change entity models and textures randomly or depending various conditions such altitude, biome, dimension, age, etc.
+
+####   
+
+#### FAQ
+#### Can I use Fusion in my modpack?
+Yes, you are allowed use Fusion in your modpack
+#### Do I need to install Fusion on the server?
+No, Fusion is only required on the client and does nothing when installed on a server
+#### Why does Fusion not work with Sodium?
+If you are using a version of Sodium older than 0.6, you will also have to install Indium. Sodium replaces the vanilla rendering with their own which ignores the Fabric Rendering API. Indium patches Sodium to support the Fabric Rendering API
+
+####   
+
+#### Discord
+For future content, upcoming mods, and discussion, feel free to join the SuperMartijn642 discord server!
 
 ### Sodium
 Performance. Players only. https://modrinth.com/mod/sodium

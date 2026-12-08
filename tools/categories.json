@@ -61,7 +61,8 @@
         "jei": "Look up any recipe",
         "mouse-tweaks": "Faster item dragging",
         "inventory-profiles-next": "Sort your inventory",
-        "controlling": "Search the key bindings"
+        "controlling": "Search the key bindings",
+        "horseman": "Better horses: tie them to fences while riding, call yours with a copper horn, and they can swim."
       }
     },
     {
@@ -72,7 +73,10 @@
         "iris": "Shaders",
         "sound-physics-remastered": "Real echoes in caves",
         "ambientsounds": "Nature and cave sounds",
-        "particle-rain": "Nicer rain and snow"
+        "particle-rain": "Nicer rain and snow",
+        "subtle-effects": "Lots of small particles and sounds: sparks from fire, dust when running, a heartbeat when low on health.",
+        "cave-dust-rethinking": "Floating white dust in caves.",
+        "fusion-connected-textures": "Glass blocks join into one clean pane, with no lines between them."
       }
     },
     {
@@ -115,6 +119,8 @@
     "terrablender",
     "yacl",
     "yungs-api",
-    "puzzles-lib"
+    "puzzles-lib",
+    "fzzy-config",
+    "paxi"
   ]
 }
