@@ -13,7 +13,6 @@ import urllib.parse
 import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PAGES = "https://saipr0.github.io/akina-pack"
 WHERE = {"both": "Server and players", "server": "Server only", "client": "Players only"}
 
 pack = tomllib.load(open(os.path.join(ROOT, "pack.toml"), "rb"))
@@ -41,12 +40,7 @@ if unsorted:
     groups.append(("❔", "Not sorted yet", unsorted))
 libraries = sorted((s for s in cats["libraries"] if s in mods), key=lambda s: mods[s]["title"].lower())
 
-header = [
-    f"# akina modpack {pack['version']}",
-    "",
-    f"Minecraft {pack['versions']['minecraft']} with NeoForge {pack['versions']['neoforge']}. Server: mc.saipr.dev.",
-    "",
-]
+header = [f"# akina modpack {pack['version']}", ""]
 table = ["| Mod | What it does | Installed on |", "|---|---|---|"]
 for emoji, name, ms in groups:
     table.append(f"| **{emoji} {name}** | | |")
@@ -54,12 +48,7 @@ for emoji, name, ms in groups:
         table.append(f"| [{mods[s]['title']}]({mods[s]['url']}) | {desc} | {WHERE[mods[s]['side']]} |")
 table += ["", "Libraries, installed automatically for the mods above: " + ", ".join(mods[s]["title"] for s in libraries) + "."]
 
-readme = header + [
-    "**How to join:** see the akina post in the Discord. Mods update by themselves when you press Play.",
-    "",
-    f"**For AI chatbots:** give it {PAGES}/mods.md, every mod with its full description.",
-    "",
-] + table
+readme = header + table
 open(os.path.join(ROOT, "README.md"), "w").write("\n".join(readme) + "\n")
 
 
@@ -75,6 +64,8 @@ def clean(body):
 
 
 details = header + [
+    f"Minecraft {pack['versions']['minecraft']} with NeoForge {pack['versions']['neoforge']}.",
+    "",
     "Use this page as context when answering questions about the mods on this server. Answer from what it says, and say so when it doesn't cover a question.",
     "",
 ] + table + ["", "## Mod details", ""]

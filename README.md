@@ -1,10 +1,4 @@
-# akina modpack 1.3.0
-
-Minecraft 1.21.1 with NeoForge 21.1.268. Server: mc.saipr.dev.
-
-**How to join:** see the akina post in the Discord. Mods update by themselves when you press Play.
-
-**For AI chatbots:** give it https://saipr0.github.io/akina-pack/mods.md, every mod with its full description.
+# akina modpack 1.3.1
 
 | Mod | What it does | Installed on |
 |---|---|---|
@@ -33,6 +27,7 @@ Minecraft 1.21.1 with NeoForge 21.1.268. Server: mc.saipr.dev.
 | [Waystones](https://modrinth.com/mod/waystones) | Teleport between waystones you have found | Server and players |
 | [Xaero's Minimap](https://modrinth.com/mod/xaeros-minimap) | Minimap | Players only |
 | [Xaero's World Map](https://modrinth.com/mod/xaeros-world-map) | Full world map | Players only |
+| [Map Distance Fix](https://modrinth.com/mod/map-distance-fix) | Paper and treasure maps keep your arrow when you're off the map | Players only |
 | **🎒 Quality of life** | | |
 | [Sophisticated Backpacks](https://modrinth.com/mod/sophisticated-backpacks) | Backpacks you can upgrade | Server and players |
 | [GraveStone Mod](https://modrinth.com/mod/gravestone-mod) | Your items wait in a grave when you die | Server and players |
@@ -47,7 +42,6 @@ Minecraft 1.21.1 with NeoForge 21.1.268. Server: mc.saipr.dev.
 | [Stylish Effects](https://modrinth.com/mod/stylish-effects) | Smaller effect icons, and your effects show in other menus too. | Players only |
 | [Just Enough Items (JEI)](https://modrinth.com/mod/jei) | Look up any recipe | Players only |
 | [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks) | Faster item dragging | Players only |
-| [Inventory Profiles Next](https://modrinth.com/mod/inventory-profiles-next) | Sort your inventory | Players only |
 | [Controlling](https://modrinth.com/mod/controlling) | Search the key bindings | Players only |
 | [Horseman](https://modrinth.com/mod/horseman) | Better horses: tie them to fences while riding, call yours with a copper horn, and they can swim. | Server and players |
 | [Freecam (Fair Play)](https://modrinth.com/mod/legacyfreecam) | Detach the camera and look around freely. No flying through blocks or using things from the camera. | Server and players |
@@ -63,6 +57,7 @@ Minecraft 1.21.1 with NeoForge 21.1.268. Server: mc.saipr.dev.
 | [Cubes Without Borders](https://modrinth.com/mod/cubes-without-borders) | Borderless fullscreen, so you can switch windows without the game minimizing. | Players only |
 | [Screenshot Viewer](https://modrinth.com/mod/screenshot-viewer) | Browse your screenshots in game. | Players only |
 | [Curios API](https://modrinth.com/mod/curios) | Extra equipment slots: wear your backpack on your back with a chestplate on | Server and players |
+| [Cherished Worlds](https://modrinth.com/mod/cherished-worlds) | Pin favorite worlds and servers to the top of the list | Players only |
 | **🎨 Looks and sound** | | |
 | [Distant Horizons](https://modrinth.com/mod/distanthorizons) | See terrain far past view distance 32 | Server and players |
 | [Iris Shaders](https://modrinth.com/mod/iris) | Shaders | Players only |
@@ -72,7 +67,10 @@ Minecraft 1.21.1 with NeoForge 21.1.268. Server: mc.saipr.dev.
 | [Subtle Effects](https://modrinth.com/mod/subtle-effects) | Lots of small particles and sounds: sparks from fire, dust when running, a heartbeat when low on health. | Server and players |
 | [Cave Dust Rethinking](https://modrinth.com/mod/cave-dust-rethinking) | Floating white dust in caves. | Players only |
 | [Fusion (Connected Textures)](https://modrinth.com/mod/fusion-connected-textures) | Glass blocks join into one clean pane, with no lines between them. | Players only |
-| [Modefite - Item Definition Backport](https://modrinth.com/mod/modefite-item-definition-backport) | Lets the optional Enchantment Glows texture pack work on this Minecraft version. | Players only |
+| [Modefite - Item Definition Backport](https://modrinth.com/mod/modefite-item-definition-backport) | Lets the Enchantment Glows and Re-covered book texture packs work on this Minecraft version. | Players only |
+| [Not Enough Animations](https://modrinth.com/mod/not-enough-animations) | Players visibly eat, drink, hold maps and climb in third person | Players only |
+| [3D Skin Layers](https://modrinth.com/mod/3dskinlayers) | Skin details like jackets, hats and hair stand out in 3D | Players only |
+| [Chat Heads](https://modrinth.com/mod/chat-heads) | Shows each sender's face next to their chat messages | Players only |
 | **⚡ Performance** | | |
 | [Sodium](https://modrinth.com/mod/sodium) | More frames per second | Players only |
 | [Lithium](https://modrinth.com/mod/lithium) | Faster game logic | Server and players |
@@ -85,5 +83,7 @@ Minecraft 1.21.1 with NeoForge 21.1.268. Server: mc.saipr.dev.
 | [Clumps](https://modrinth.com/mod/clumps) | Merges XP orbs | Server only |
 | [Chunky](https://modrinth.com/mod/chunky) | Pregenerates the world | Server only |
 | [spark](https://modrinth.com/mod/spark) | Performance reports | Server only |
+| [Better Block Entities](https://modrinth.com/mod/better-block-entities) | Faster chests, signs, beds and banners, animations kept | Players only |
+| [BadOptimizations](https://modrinth.com/mod/badoptimizations) | Skips work the game repeats for nothing, for a few more FPS | Players only |
 
-Libraries, installed automatically for the mods above: 5555ff-lib, Architectury API, Balm, Cloth Config API, Collective, CreativeCore, Cristel Lib, Default Options, FAUNA Engine, Fragmentum, Fzzy Config, Geckolib, GlitchCore, JamLib, Konkrete, Kotlin for Forge, libIPN, Lithostitched, MezzConfig, Paxi, Puzzles Lib, Resourceful Config, Searchables, Sophisticated Core, TCDCommons API, TerraBlender, YetAnotherConfigLib (YACL), YUNG's API.
+Libraries, installed automatically for the mods above: 5555ff-lib, Architectury API, Balm, Cloth Config API, Collective, CreativeCore, Cristel Lib, Default Options, FAUNA Engine, Fragmentum, Fzzy Config, Geckolib, GlitchCore, JamLib, Konkrete, Kotlin for Forge, LibJF, Lithostitched, MezzConfig, Paxi, Puzzles Lib, Resourceful Config, Respackopts, Searchables, Sophisticated Core, TCDCommons API, TerraBlender, YetAnotherConfigLib (YACL), YUNG's API.

@@ -42,7 +42,8 @@
         "exposure": "Film camera: take, develop and print photos",
         "waystones": "Teleport between waystones you have found",
         "xaeros-minimap": "Minimap",
-        "xaeros-world-map": "Full world map"
+        "xaeros-world-map": "Full world map",
+        "map-distance-fix": "Paper and treasure maps keep your arrow when you're off the map"
       }
     },
     {
@@ -62,7 +63,6 @@
         "stylish-effects": "Smaller effect icons, and your effects show in other menus too.",
         "jei": "Look up any recipe",
         "mouse-tweaks": "Faster item dragging",
-        "inventory-profiles-next": "Sort your inventory",
         "controlling": "Search the key bindings",
         "horseman": "Better horses: tie them to fences while riding, call yours with a copper horn, and they can swim.",
         "legacyfreecam": "Detach the camera and look around freely. No flying through blocks or using things from the camera.",
@@ -77,7 +77,8 @@
         "cut-through": "Hit mobs through tall grass and flowers without breaking them first.",
         "cubes-without-borders": "Borderless fullscreen, so you can switch windows without the game minimizing.",
         "screenshot-viewer": "Browse your screenshots in game.",
-        "curios": "Extra equipment slots: wear your backpack on your back with a chestplate on"
+        "curios": "Extra equipment slots: wear your backpack on your back with a chestplate on",
+        "cherished-worlds": "Pin favorite worlds and servers to the top of the list"
       }
     },
     {
@@ -92,7 +93,10 @@
         "subtle-effects": "Lots of small particles and sounds: sparks from fire, dust when running, a heartbeat when low on health.",
         "cave-dust-rethinking": "Floating white dust in caves.",
         "fusion-connected-textures": "Glass blocks join into one clean pane, with no lines between them.",
-        "modefite-item-definition-backport": "Lets the optional Enchantment Glows texture pack work on this Minecraft version."
+        "modefite-item-definition-backport": "Lets the Enchantment Glows and Re-covered book texture packs work on this Minecraft version.",
+        "not-enough-animations": "Players visibly eat, drink, hold maps and climb in third person",
+        "3dskinlayers": "Skin details like jackets, hats and hair stand out in 3D",
+        "chat-heads": "Shows each sender's face next to their chat messages"
       }
     },
     {
@@ -109,7 +113,9 @@
         "structure-layout-optimizer": "Faster generation of new land",
         "clumps": "Merges XP orbs",
         "chunky": "Pregenerates the world",
-        "spark": "Performance reports"
+        "spark": "Performance reports",
+        "better-block-entities": "Faster chests, signs, beds and banners, animations kept",
+        "badoptimizations": "Skips work the game repeats for nothing, for a few more FPS"
       }
     }
   ],
@@ -126,7 +132,6 @@
     "glitchcore",
     "jamlib",
     "kotlin-for-forge",
-    "libipn",
     "lithostitched",
     "mezzconfig",
     "resourceful-config",
@@ -141,6 +146,8 @@
     "lib-5555ff",
     "tcdcommons",
     "konkrete",
-    "default-options"
+    "default-options",
+    "respackopts",
+    "libjf"
   ]
 }

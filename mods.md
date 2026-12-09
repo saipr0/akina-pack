@@ -1,6 +1,6 @@
-# akina modpack 1.3.0
+# akina modpack 1.3.1
 
-Minecraft 1.21.1 with NeoForge 21.1.268. Server: mc.saipr.dev.
+Minecraft 1.21.1 with NeoForge 21.1.268.
 
 Use this page as context when answering questions about the mods on this server. Answer from what it says, and say so when it doesn't cover a question.
 
@@ -31,6 +31,7 @@ Use this page as context when answering questions about the mods on this server.
 | [Waystones](https://modrinth.com/mod/waystones) | Teleport between waystones you have found | Server and players |
 | [Xaero's Minimap](https://modrinth.com/mod/xaeros-minimap) | Minimap | Players only |
 | [Xaero's World Map](https://modrinth.com/mod/xaeros-world-map) | Full world map | Players only |
+| [Map Distance Fix](https://modrinth.com/mod/map-distance-fix) | Paper and treasure maps keep your arrow when you're off the map | Players only |
 | **🎒 Quality of life** | | |
 | [Sophisticated Backpacks](https://modrinth.com/mod/sophisticated-backpacks) | Backpacks you can upgrade | Server and players |
 | [GraveStone Mod](https://modrinth.com/mod/gravestone-mod) | Your items wait in a grave when you die | Server and players |
@@ -45,7 +46,6 @@ Use this page as context when answering questions about the mods on this server.
 | [Stylish Effects](https://modrinth.com/mod/stylish-effects) | Smaller effect icons, and your effects show in other menus too. | Players only |
 | [Just Enough Items (JEI)](https://modrinth.com/mod/jei) | Look up any recipe | Players only |
 | [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks) | Faster item dragging | Players only |
-| [Inventory Profiles Next](https://modrinth.com/mod/inventory-profiles-next) | Sort your inventory | Players only |
 | [Controlling](https://modrinth.com/mod/controlling) | Search the key bindings | Players only |
 | [Horseman](https://modrinth.com/mod/horseman) | Better horses: tie them to fences while riding, call yours with a copper horn, and they can swim. | Server and players |
 | [Freecam (Fair Play)](https://modrinth.com/mod/legacyfreecam) | Detach the camera and look around freely. No flying through blocks or using things from the camera. | Server and players |
@@ -61,6 +61,7 @@ Use this page as context when answering questions about the mods on this server.
 | [Cubes Without Borders](https://modrinth.com/mod/cubes-without-borders) | Borderless fullscreen, so you can switch windows without the game minimizing. | Players only |
 | [Screenshot Viewer](https://modrinth.com/mod/screenshot-viewer) | Browse your screenshots in game. | Players only |
 | [Curios API](https://modrinth.com/mod/curios) | Extra equipment slots: wear your backpack on your back with a chestplate on | Server and players |
+| [Cherished Worlds](https://modrinth.com/mod/cherished-worlds) | Pin favorite worlds and servers to the top of the list | Players only |
 | **🎨 Looks and sound** | | |
 | [Distant Horizons](https://modrinth.com/mod/distanthorizons) | See terrain far past view distance 32 | Server and players |
 | [Iris Shaders](https://modrinth.com/mod/iris) | Shaders | Players only |
@@ -70,7 +71,10 @@ Use this page as context when answering questions about the mods on this server.
 | [Subtle Effects](https://modrinth.com/mod/subtle-effects) | Lots of small particles and sounds: sparks from fire, dust when running, a heartbeat when low on health. | Server and players |
 | [Cave Dust Rethinking](https://modrinth.com/mod/cave-dust-rethinking) | Floating white dust in caves. | Players only |
 | [Fusion (Connected Textures)](https://modrinth.com/mod/fusion-connected-textures) | Glass blocks join into one clean pane, with no lines between them. | Players only |
-| [Modefite - Item Definition Backport](https://modrinth.com/mod/modefite-item-definition-backport) | Lets the optional Enchantment Glows texture pack work on this Minecraft version. | Players only |
+| [Modefite - Item Definition Backport](https://modrinth.com/mod/modefite-item-definition-backport) | Lets the Enchantment Glows and Re-covered book texture packs work on this Minecraft version. | Players only |
+| [Not Enough Animations](https://modrinth.com/mod/not-enough-animations) | Players visibly eat, drink, hold maps and climb in third person | Players only |
+| [3D Skin Layers](https://modrinth.com/mod/3dskinlayers) | Skin details like jackets, hats and hair stand out in 3D | Players only |
+| [Chat Heads](https://modrinth.com/mod/chat-heads) | Shows each sender's face next to their chat messages | Players only |
 | **⚡ Performance** | | |
 | [Sodium](https://modrinth.com/mod/sodium) | More frames per second | Players only |
 | [Lithium](https://modrinth.com/mod/lithium) | Faster game logic | Server and players |
@@ -83,8 +87,10 @@ Use this page as context when answering questions about the mods on this server.
 | [Clumps](https://modrinth.com/mod/clumps) | Merges XP orbs | Server only |
 | [Chunky](https://modrinth.com/mod/chunky) | Pregenerates the world | Server only |
 | [spark](https://modrinth.com/mod/spark) | Performance reports | Server only |
+| [Better Block Entities](https://modrinth.com/mod/better-block-entities) | Faster chests, signs, beds and banners, animations kept | Players only |
+| [BadOptimizations](https://modrinth.com/mod/badoptimizations) | Skips work the game repeats for nothing, for a few more FPS | Players only |
 
-Libraries, installed automatically for the mods above: 5555ff-lib, Architectury API, Balm, Cloth Config API, Collective, CreativeCore, Cristel Lib, Default Options, FAUNA Engine, Fragmentum, Fzzy Config, Geckolib, GlitchCore, JamLib, Konkrete, Kotlin for Forge, libIPN, Lithostitched, MezzConfig, Paxi, Puzzles Lib, Resourceful Config, Searchables, Sophisticated Core, TCDCommons API, TerraBlender, YetAnotherConfigLib (YACL), YUNG's API.
+Libraries, installed automatically for the mods above: 5555ff-lib, Architectury API, Balm, Cloth Config API, Collective, CreativeCore, Cristel Lib, Default Options, FAUNA Engine, Fragmentum, Fzzy Config, Geckolib, GlitchCore, JamLib, Konkrete, Kotlin for Forge, LibJF, Lithostitched, MezzConfig, Paxi, Puzzles Lib, Resourceful Config, Respackopts, Searchables, Sophisticated Core, TCDCommons API, TerraBlender, YetAnotherConfigLib (YACL), YUNG's API.
 
 ## Mod details
 
@@ -1130,7 +1136,9 @@ It can be used in Survival Mode, for Adventure Maps or on Multiplayer Servers as
 
 This mod requires Balm, which must be installed alongside the mod.
 
-On Minecraft 26.1 and above, it also requires Shogi, which powers the highly configurable warp requirements and many other rule-based configurations across my mods.
+On Minecraft 26.1, 26.2 and 26.3, it also requires Shogi, which powers the highly configurable warp requirements and many other rule-based configurations across my mods.
+
+On Minecraft 26.4, Shogi becomes optional - you only need to install it if you'd like to customize the warp requirements beyond the tuning values offered by Waystones.
 
 #### 
 
@@ -1259,6 +1267,157 @@ The mod sends a chat command to teleport you to specific coordinates, which is _
 
 
 (trimmed; full page: https://modrinth.com/mod/xaeros-world-map)
+
+### Map Distance Fix
+Exploring. Players only. https://modrinth.com/mod/map-distance-fix
+
+*A simple mod that shows a player indicator instead of a white dot when outside map boundaries.*
+
+#### MapDistanceFix
+
+A very simple Minecraft mod that fixes map player indicators to always show the player's position and direction, even when outside map boundaries, making it much easier to navigate treasure maps and other map items.
+
+#### Thanks everyone for 1 million downloads!!
+
+---
+
+> **Note for Minecraft 26.3+:** Mojang officially added directional off-map player indicators to vanilla Minecraft in 26.3! Because of this, there are no current plans to update the mod beyond 26.2. Existing versions (1.17 to 26.2) will remain available, and if you run into a bug or would like the distance counter ported to newer versions, feel free to open an issue on GitHub.
+
+---
+
+#### Why This Mod?
+
+In vanilla Minecraft, when you're far from a map's boundaries, the player indicator either disappears entirely or shows as a generic "player\_off\_map" and "player_off_limits" decorations without directional information. This mod fixes that by:
+
+1.  Converting off-map player decorations to regular player decorations
+2.  Maintaining correct rotation to show which direction you're facing
+3.  Ensuring the player is always visible for better navigation
+
+---
+
+#### Features
+
+*   **Always Visible Player**: Ensures the player icon is always visible on maps, even when far outside the map boundaries
+*   **Correct Direction**: Shows the player's actual facing direction instead of a generic off-map indicator
+*   **Distance Display**: Shows the distance from the player to the map center or to the nearest structure, helping you navigate to your destination
+*   **Configurable**: Customize distance display settings via a JSON config file or in-game GUI using cloth config
+*   **In-Game Commands**: Reload config and check status without restarting the game
+*   **Server-Side Only**: No client modifications required if the mod is installed on the server
+
+---
+
+#### Optional Dependencies
+
+*   **Cloth Config** - Enables in-game configuration GUI
+*   **Mod Menu** - Provides access to the config screen from the mod list
+
+Both mods are optional. Without them, you can still configure the mod by editing the JSON config file directly or via in-game commands
+
+---
+
+#### Configuration
+
+The mod creates a configuration file at `config/mapdistancefix.json` with the following options:
+
+| Option | Default | Description |
+|--------|---------|-------------|
+| `showDistance` | `true` | Enable or disable distance display |
+| `showDistanceWhenOffMap` | `true` | Show distance when the player is outside the map boundaries |
+| `showDistanceInsideBoundaries` | `false` | Show distance even when the player is inside the map boundaries |
+| `showStructureDistances` | `true` | Show the distance to the nearest structure in the map |
+| `distanceFormat` | `%dm` | Format string for distance (use `%d` for the distance value) |
+| `useShortUnits` | `true` | Use short format like "1.2k" for large distances |
+| `shortUnitThreshold` | `1000` | Distance threshold (in blocks) for switching to short units |
+
+#### In-Game Configuration
+
+If you have **Cloth Config** and **Mod Menu** installed, you can access the configuration screen by:
+1. Opening the game menu
+2. Clicking "Mods" (added by Mod Menu)
+3. Finding "Map Distance Fix" in the list
+4. Clicking the configuration button
+
+or if you don't have these mods, you can use commands:
+
+#### Commands
+
+*   `/mapdistancefix config  set/reset/get` or `/mdf config  set/reset/get` - Change configs in-game
+*   `/mapdistancefix status` or `/mdf status` - Display current configuration settings
+*   `/mapdistancefix reload` or `/mdf reload` - Reload the configuration file if modified (no need to run if using /mdf config command)
+
+---
+
+#### Compatibility
+
+*   **JAVA Compatibilty**: Java 21 is required for Minecraft versions above 1.20.5, Java 17 is required for Minecraft versions above 1.19.3 till 1.20.1.
+*   **Server Compatibility**: Does not work on vanilla servers. But if the mod is installed on the server, its not required to install on the client.
+*   **Other Mods**: Should be compatible with most other mods that don't heavily modify maps.
+
+---
+
+#### Troubleshooting
+
+#### Common Issues
+
+**Config screen not appearing**
+
+*   Make sure you have both Cloth Config and Mod Menu (for fabric) installed
+*   Check that the versions are compatible with your Minecraft version
+
+**Distance text looks weird with shaders**
+
+*   This is a known issue with some shader packs. The distance text background may appear transparent or glitchy.
+*   If this bothers you, disable the distance display by setting `showDistance` to `false` in the config file or through the in-game config screen (if Cloth Config is installed).
+
+#### Getting Help
+
+If you encounter issues:
+
+1.  Check the latest logs for error messages
+2.  Verify that Fabric API is correctly installed
+3.  Try with minimal mods to isolate conflicts
+4.  Report issues on the GitHub Issues page
+
+---
+
+#### Contributing
+
+Contributions are welcome! Here's how you can help:
+
+#### Pull Requests
+
+*   Follow existing code style and conventions
+*   Add appropriate comments and documentation
+*   Test thoroughly before submitting
+*   Update README if adding new features
+
+#### Bug Reports
+
+*   Use the GitHub Issues page
+*   Include Minecraft version, mod version, and log files
+*   Describe steps to reproduce the issue
+
+---
+
+#### License
+
+This project is licensed under the MIT License.
+Feel free to use this mod in your modpacks without asking for permission. But please do not redistribute the jar files anywhere else!
+
+---
+
+#### Acknowledgments
+
+*   **mappings.dev** for the huge help with finding proper functions
+*   **Fabric Team** for the excellent modding framework
+*   **Minecraft Community** for inspiration and feedback
+*   **Contributors** who help improve this mod
+
+**Made with ❤️ by MrErenK for the Minecraft community**
+
+_For questions, suggestions, or support, feel free to open an issue on GitHub!_
+
+_Have a question, modpack integration inquiry, version request or quick feedback? Reach out on Discord: @mrerenk_
 
 ### Sophisticated Backpacks
 Quality of life. Server and players. https://modrinth.com/mod/sophisticated-backpacks
@@ -2074,68 +2233,6 @@ If your GUI isn't based on `GuiContainer`, or if you want to improve compatibili
 #### Modpacks
 
 Feel free to include Mouse Tweaks in modpacks.
-
-### Inventory Profiles Next
-Quality of life. Players only. https://modrinth.com/mod/inventory-profiles-next
-
-*Take control over your inventory. Sort. Move matching Items. Throw all. Locked slots. Gear sets! And much more.*
-
-This mod will:
-
-- Help you keep your inventory sorted
-- Replace your quasi-broken tool
-- Dump everything in that chest with one click
-- Move the items you have that are also already in the chest&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-- Lock item slots in place so that sorting ignores them
-- Keep locked slots empty
-- Allow you to press R+C to set your shortcuts
-- Be pure client-side, so that it works everywhere
-
-Join us on Discord
-
-This mod **IS NOT** drop in replacement of **Inventory Tweaks**
-
-- It is not possible to make **Inventory Profiles Next** work as **Inventory Tweaks**
-- If you come from **Inventory Tweaks** you will need to learn how to use **Inventory Profiles Next**
-- If you can't do the above you can use InvTweaks Emu for IPN to emulate
-some shortcuts "Inventory Tweaks" used.
-
-#### Like the mod? Consider buying me a coffee.
-
-#### How-To
-
-#### Dependencies
-
-#### Fabric
-* Fabric API
-* Fabric Language Kotlin
-* libIPN
-* Mod Menu
-
-#### Forge
-* Kotlin For Forge
-* libIPN
-
-#### WARNING
-
-Due to multiple Quilt specific crashes and one item duplication Quilt support is now defined as fallows:
-
-```
-This mod will work on Quilt using the offered Fabric compatibility.
-Any problems that are not reproducible on Fabric will be addressed with very low priority.
-```
-
-#### Contributing
-
-If something doesn't work, please file an issue here
-
-If you speak another language and would like to help to translate it, you can do so here
-
-If you're a Kotlin developer and want to contribute, please see the source
-
-#### License
-
-This mod is distributed under AGPL v3 license
 
 ### Controlling
 Quality of life. Players only. https://modrinth.com/mod/controlling
@@ -2994,6 +3091,41 @@ Curios is a flexible and expandable accessory/equipment API for users and develo
 * Commands
 * Legacy Documentation for 1.19.x and Below
 
+### Cherished Worlds
+Quality of life. Players only. https://modrinth.com/mod/cherished-worlds
+
+*Favorite/pin/bookmark certain worlds, which will always be at the top of the list and cannot be deleted.*
+
+Cherished Worlds is a mod that adds the ability to favorite/pin/bookmark certain worlds.
+
+When installed, empty star icons will appear next to every world on the select screen. Players can bookmark worlds by clicking on the star next to the world icon.
+
+Bookmarking worlds will force them to always show up at the top of the world selection list and removes the ability to delete them until they are unmarked. Players can bookmark as many worlds as they want. If there are multiple bookmarked worlds, they will internally be ordered by last played date.
+
+**This mod is client-side only.**
+
+#### Features
+
+#### Single Player Worlds
+
+#### Multiplayer Worlds
+
+#### Support
+
+Please report all bugs, issues, and feature requests to the issue tracker.
+
+For non-technical support and questions, join the developer's Discord.
+
+#### License
+
+All source code and assets are licensed under LGPL 3.0.
+
+#### Donations
+
+Donations to the developer can be sent through Ko-fi.
+
+#### Affiliates
+
 ### Distant Horizons
 Looks and sound. Server and players. https://modrinth.com/mod/distanthorizons
 
@@ -3547,6 +3679,131 @@ Another goal is to add the `special` type to Modefite; although the priority is 
 Type, `budle/selected_item` will most likely be added to the 1.21.2/1.21.3 version of Modefite, as the ability to do this with bundles was introduced in those versions. 
 
 Eventually I'd like to perhaps add some more custom properties for resource pack creators, and port Modefite and these properties to newer versions so creators can use them.
+
+### Not Enough Animations
+Looks and sound. Players only. https://modrinth.com/mod/not-enough-animations
+
+*Bringing first-person animations to the third-person*
+
+#### Not Enough Animations is an official partner of Shockbyte. Click the banner or here and use code 'tr7zw' to get a 25% discount for your Minecraft Server and to support future development of the mod.
+
+This mod brings a lot of missing third-person animations from the first-person or modifies them to be better representative to how they should look like or look like in the first-person. This mod was created as an expansion for the First-Person Mod, but works completely on its own and is fully vanilla/3rd party server compatible(since it's all just visual).
+
+#### All features can be enabled/disabled individually in an ingame config screen! (Accessible via the ModList/ModMenu)
+
+Added/fixed animations:
+
+- Eating/Drinking
+
+- Maps(Yes you can see the map content if your client has been sent the map by holding it once/seeing it in an item frame)
+
+- Shield placement(you block where you look, not where the body is rotated to. So this will rotate the body with the head while blocking)
+
+- Don't show items during two-handed animations(Hide the offhand item while using a bow/crossbow)
+
+- Boat rowing(No longer sitting there and staring at the self-moving Paddles)
+
+- Horses(at least act like you're holding the reins)
+
+- Looking at a compass/clock(this one is actually more eye candy for the First-person Mod to make the compass better usable, but won't hurt outside of that, can be modified in the config file to extend to more items)
+
+- Ladder/climbing animation
+
+- Crawling animation, replacing the swimming one while out of water
+
+- Smooth arm movement and transitions
+
+### 3D Skin Layers
+Looks and sound. Players only. https://modrinth.com/mod/3dskinlayers
+
+*Render the player skin layer in 3d!*
+
+**Replaces the normally flat second layer of player skins with a fully 3D-modeled version.**  
+The mod automatically switches back to vanilla-style 2D rendering when players are more than 12 blocks away, helping maintain high framerates. It also supports transparent elements - perfect for glasses, visors, or other cosmetic details!
+
+Since this mod is purely visual and entirely client-side, **it doesn't need to be installed on servers** and works seamlessly in any environment.
+
+Give your player skin the depth it deserves—with style and performance in mind.
+
+#### 3D Extruded Skin Layer
+- Replaces the flat second skin layer with a full 3D model
+- Adds visual depth to cosmetic details like jackets, sleeves, or hats
+- Fully supports transparency for glasses, visors, etc.
+- Also applies to player head items
+
+#### Performance-Aware Rendering
+- Automatically switches to vanilla 2D rendering beyond 12 blocks
+- Maintains FPS even in multiplayer or crowded areas
+- Fully client-side and requires no server installation
+
+| Minecraft    | Loader                 | Status          | Version  | Note                                                 |
+| ------------ | ---------------------- | --------------- | -------- | ---------------------------------------------------- |
+| 1.16.5+      | Fabric/Forge*/NeoForge | ✅ Supported     | Latest   |                                                      |
+| *1.16.5      | Forge                  | ⚠️ Unsupported   | Outdated | Unsupported, until it gets support for JarInJar mods |
+| 1.12.2/1.8.9 | Forge                  | ❌ Not supported | Outdated | Might get new updates at some point                  |
+
+| Mod                       | Status            | Note                                                                                      |
+| ------------------------- | ----------------- | ----------------------------------------------------------------------------------------- |
+| Essential                 | ✅ Supported       |                                                                                           |
+| Shoulder Surfing Reloaded | ✅ Supported       |                                                                                           |
+| Player Animator           | ✅ Supported       | This means mods that use it like Better Combat and Emotecraft                             |
+| CustomSkinLoader          | ⚠️ Partial support | Requires this helper mod |
+| Lunar Client              | ❌ Not supported   | Will never get support!                                                                   |
+
+- Because the outer layer is slightly larger than the player model, some skins may not align perfectly in 3D.
+- ZigZag patterns around corners will join up. This down to the math of making it 3d, but it can be somewhat prevented by placing slightly transparent pixels into the holes.
+- With shaders, some body part layer sides have weird shadows. I am trying to get this resolved.
+
+#### Does this need to be installed on the server?
+
+No. This is a fully client-side mod and does **not** need to be installed on the server.
+
+#### Does this work with HD Skins?
+
+No. Since the pixels wouldn't have the correct shape, this is not possible.
+
+#### The layers stick through the modded armor
+
+Some modded armor is closer to the body than vanilla. Turn down the 3d size in the mod settings till it fits.
+
+#### The layers are flying offset to the body
+
+You are probably using a ETF/EMF resourcepack. Make sure you update it, fitting to the Minecraft version.
+
+#### Help the layers are gone! / The mod doesn't work!
+
+A few things to check before asking for help:
+- Check under Options > Skin Customization that you didn't accidentally disable your skin layers.
+- Check in the mod settings, that the features are turned on.
+- Does the mod show up in the modlist at all?
+- The skin should be loaded via Mojang, other skin loaders might not be supported.
+- Make sure your skin actually has things on the second layer. The mod can't magically invent layers.
+
+#### I'm having issues with my cracked version of Minecraft
+
+Please buy the game, illegal copies of the game are not supported.
+
+👤 Thanks to the awesome translators and contributors on Github! 
+
+📄 License: tr7zw Protective License 
+
+Feel free to use this mod in your Modrinth/Curseforge hosted modpacks without asking for permission. Do not redistribute the jar files anywhere else!
+
+### Chat Heads
+Looks and sound. Players only. https://modrinth.com/mod/chat-heads
+
+*See who you're chatting with!*
+
+This clientside mod adds player heads next to chat messages, as seen on the screenshot above.
+It makes telling various people in chat apart a bit easier, and it looks *hella* nice.
+
+Based on a request from Hugman on the Fabric Discord.
+
+Cloth Config (and Mod Menu for Fabric) is needed to access the settings, but the mod works without it, using the default settings.
+
+**Note**: The default settings might not work on some servers. In this case try using the "Heuristic only" sender detection mode. Note that this might put wrong chat heads on some messages.
+
+**Note**: Incompatible with newer versions of OptiFine (~1.20.1), use Sodium and co instead.
 
 ### Sodium
 Performance. Players only. https://modrinth.com/mod/sodium
@@ -4235,4 +4492,117 @@ If you’d like help analysing a profiling report, or just want to chat, feel fr
 There are a few small "guides" available in the docs, covering the following topics.
 * The tick loop
 * Finding the cause of lag spikes
+
+### Better Block Entities
+Performance. Players only. https://modrinth.com/mod/better-block-entities
+
+*A Minecraft optimization mod for Fabric-Sodium that improves framerates by improving block entity rendering via a hybrid renderer*
+
+#### Our Media
+
+#### 
+
+#### Better Block Entities
+
+BBE is a **client side** mod that drastically improves block entity rendering, and we aim to improve and regularly update the mod between Minecraft versions.
+
+**Will I lose animations like FastChest and similar mods?**
+No you won’t, that’s the neat part. You get the **HUGE** performance increase without compromising animations! (If you want, you can turn this off if you don’t like it)
+On top of that, we also optimize more than only chests, like:
+
+- Shulker Boxes
+- Signs
+- Decorated Pots
+- Beds
+- Bells
+- Chests (ender, trapped, and all the new copper variants)
+- Banners
+- Copper Golem Statues
+
+**We are planning on adding even more block entities to that list in the future!**
+
+#### How does the mod work?
+
+The mod works by rendering certain supported block entities conditionally in the regular terrain or in “meshes.” The mod switches between using Minecraft’s intended path of rendering for block entities when they are animating, and statically meshing them into the terrain when they are not. This improves FPS by a lot and scales depending on how many block entities you have. Expect at least a **3× increase!** We also offer options to turn off certain optimizations for each individual supported block through our config screen.
+
+**Some added benefits :**
+- Being able to see these block entities from much further away (just like regular blocks)
+- Much nicer looking lighting / Ambient Occlusion (Smooth Lighting)
+
+#### Mod Compatibility
+Currently, Sodium is a dependency, but we plan on making it optional in the future. *¹Fabric API is not a dependency as of Minecraft 1.21.11.
+
+**Mod Support:** We aim to support as many mods as possible, but as many other developers know, it’s hard to support them all and incompatibilities will occur. If your mod does not work with BBE and you feel like it should, please reach out to us in our Discord server.
+Out of the box we support nearly all your favorite optimization mods like:
+
+- Sodium
+- Lithium
+- Nvidium
+- ImmediatelyFast
+- C2ME
+
+As of 1.3.0 Release Candidate 1 BBE is compatible with EMF/ETF (**SEE EMF DISCLAIMER**). You are also now able to load resource packs that change block entity models through block model files (packs like Redstone Tweaks, (Bee's) Cozier Beds, etc...), meaning you can have BBE's FPS boost and 3D models/animations at the same time, without sacrificing one or the other.
+
+**EMF DISCLAIMER**
+The compatibility with EMF is still being worked on and will only be available for 1.21.11 versions and above. Certain packs may cause models to render slightly out of place or rotated weirdly. Not all EMF packs will work by default and it will be up to the pack creator to make sure compatibility with BBE if they want their pack models to render correctly.
+
+#### Before and Afters
+
+#### FAQ and Help
+**For the fastest and most interactive support possible we suggest you bring up your issue in our Discord server**
+
+**Q- What Minecraft versions will the mod be supporting?**                                       
+A- Minecraft versions from 1.21.6 and above.
+
+**Q- Are backports planned?**                                                                              
+A- No backports are planned.
+
+**Q- What other mods/dependencies do I need?**                                                                    
+A- For now, Fabric API and Sodium. *¹
+
+**Q- Are other mod loaders going to be supported?**                                                        
+A- Yes, a NeoForge variant is planned.
+
+**Q- Is BBE compatible with resource packs and shaders?**                                           
+A- Yes! You can use Resource Packs and Shaders with BBE no problem. Check the "Mod Compatibility" section above for more info on EMF/ETF.
+
+### BadOptimizations
+Performance. Players only. https://modrinth.com/mod/badoptimizations
+
+*Optimization mod that focuses on things other than rendering*
+
+#### BadOptimizations
+A collection of mostly micro optimizations that add up to something bigger!
+
+#### What does it do?
+Multiple things:
+
+- **Avoid updating lightmap**
+  Updating lightmap textures are one of the most expensive parts of the client tick. During each tick, the client will do vector math to calculate lightmaps for blocks and the sky, then upload that new texture to the GPU. However, this can be completely avoided and cached if nothing affecting block brightness has changed. This mod will cancel lightmap updates if nothing that changes block brightness (e.g. gamma slider, potion effects, dimension) has changed. 
+- **Don't do debug logic if we don't need to**
+  Minecraft has four debug renderers that can be activated with a debug server: bees, game events, game test and villager AI. Even if there's nothing to process, the logic for these debug renderers are still executed. This mod will only execute them if debug is enabled and there is data from the server to process.
+- **Sky color calculation optimizations** (1.21.10 and below)
+  Minecraft uses a cubic color sampler every frame to calculate the current sky color. This function loops 216 times to factor in surrounding biomes, even if all surrounding biomes are identical or have identical sky colors. This mod makes the color sampler only used if you are between biomes with different sky colors, and caches it for each tick. Otherwise, a shorter, simpler and faster sky color calculation is used.
+
+That's a few of them, at least.
+You can disable any optimization in the config file if you need to.
+
+#### How much does it help?
+Depends on your system and luck, but on my own PC, an RTX 3060, intel i7 12700 and 4GB of allocated ram on Fabulously Optimized:
+Without toasts, it goes from *1926-1955 FPS*:
+
+To 2008-2023 FPS:
+
+And with toasts, it goes from *1351-1384 FPS*:
+
+To *1414-1458 FPS*:
+
+#### My mod is incompatible!
+You can mark your mod as incompatible with specific BadOptimizations options. If your mod is present, BadOptimizations will automatically disable the specific options you specify.  
+You can also add hooks that tell BadOptimizations when the lightmap or sky color needs to be updated instead of adding a hard incompatibility to the caching optimizations.
+
+#### Dependencies?
+None.
+
+*(Also available on CurseForge, if that's your thing.)*
 
