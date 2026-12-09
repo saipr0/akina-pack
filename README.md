@@ -1,4 +1,4 @@
-# akina modpack 1.3.3
+# akina modpack 1.3.4
 
 | Mod | What it does | Installed on |
 |---|---|---|
