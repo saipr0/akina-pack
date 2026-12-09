@@ -65,7 +65,7 @@ preserve = true
 
 [[files]]
 file = "config/xaero/world-map/profiles/default.cfg"
-hash = "fb3f5544812f1b7460ca63d7207a816d7d881259f9ad9a1256a5c629a5541274"
+hash = "010e4ddaded1e149b6ed3a76e9a2a13d75000faef23aceeef5e05534896e0625"
 preserve = true
 
 [[files]]

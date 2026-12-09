@@ -1,4 +1,4 @@
-# akina modpack 1.3.1
+# akina modpack 1.3.2
 
 Minecraft 1.21.1 with NeoForge 21.1.268.
 

@@ -26,7 +26,7 @@ for path in glob.glob(os.path.join(ROOT, "mods", "*.pw.toml")):
 ids = json.dumps([m["id"] for m in mods.values()])
 req = urllib.request.Request(
     "https://api.modrinth.com/v2/projects?ids=" + urllib.parse.quote(ids),
-    headers={"User-Agent": "akina-pack-modlist"},
+    headers={"User-Agent": f"{pack['name']}-pack-modlist"},
 )
 projects = {p["id"]: p for p in json.load(urllib.request.urlopen(req))}
 for m in mods.values():
@@ -40,7 +40,7 @@ if unsorted:
     groups.append(("❔", "Not sorted yet", unsorted))
 libraries = sorted((s for s in cats["libraries"] if s in mods), key=lambda s: mods[s]["title"].lower())
 
-header = [f"# akina modpack {pack['version']}", ""]
+header = [f"# {pack['name']} modpack {pack['version']}", ""]
 table = ["| Mod | What it does | Installed on |", "|---|---|---|"]
 for emoji, name, ms in groups:
     table.append(f"| **{emoji} {name}** | | |")
