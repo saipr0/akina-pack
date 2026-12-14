@@ -1,4 +1,4 @@
-# akina modpack 1.7.0
+# akina modpack 1.8.0
 
 | Mod | What it does | Installed on |
 |---|---|---|
@@ -25,8 +25,8 @@
 | **📷 Exploring** | | |
 | [Exposure](https://modrinth.com/mod/exposure) | Film camera: take, develop and print photos | Server and players |
 | [Waystones](https://modrinth.com/mod/waystones) | Teleport between waystones you have found | Server and players |
-| [Xaero's Minimap](https://modrinth.com/mod/xaeros-minimap) | Minimap | Players only |
-| [Xaero's World Map](https://modrinth.com/mod/xaeros-world-map) | Full world map | Players only |
+| [Xaero's Minimap](https://modrinth.com/mod/xaeros-minimap) | Minimap | Server and players |
+| [Xaero's World Map](https://modrinth.com/mod/xaeros-world-map) | Full world map | Server and players |
 | [Map Distance Fix](https://modrinth.com/mod/map-distance-fix) | Paper and treasure maps keep your arrow when you're off the map | Server and players |
 | **🎒 Quality of life** | | |
 | [Sophisticated Backpacks](https://modrinth.com/mod/sophisticated-backpacks) | Backpacks you can upgrade | Server and players |
